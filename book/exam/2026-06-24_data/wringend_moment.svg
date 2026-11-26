@@ -195,11 +195,11 @@
 		</g>
 		<g id="shape1115-101" v:mID="1115" v:groupContext="shape" transform="translate(100.768,-67.362)">
 			<title>Blad.1115</title>
-			<desc>270 kN</desc>
+			<desc>920 kN</desc>
 			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
 			<v:textRect cx="25.5118" cy="127.406" width="51.03" height="19.8425"/>
 			<rect x="0" y="117.485" width="51.0236" height="19.8425" class="st6"/>
-			<text x="7.68" y="131.01" class="st7" v:langID="1043"><v:paragraph v:horizAlign="1"/><v:tabList/>270 kN</text>		</g>
+			<text x="7.68" y="131.01" class="st7" v:langID="1043"><v:paragraph v:horizAlign="1"/><v:tabList/>920 kN</text>		</g>
 		<g id="shape1116-104" v:mID="1116" v:groupContext="shape" transform="translate(154.93,133.214) rotate(153.435)">
 			<title>Blad.1116</title>
 			<path d="M0 137.33 L4.25 137.33" class="st8"/>
@@ -272,10 +272,10 @@
 		</g>
 		<g id="shape1130-159" v:mID="1130" v:groupContext="shape" transform="translate(162.04,-26.4013)">
 			<title>Blad.1130</title>
-			<desc>76.5 kNm</desc>
+			<desc>246 kNm</desc>
 			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
 			<v:textRect cx="32.5984" cy="127.406" width="65.2" height="19.8425"/>
 			<rect x="0" y="117.485" width="65.1969" height="19.8425" class="st6"/>
-			<text x="8.6" y="131.01" class="st7" v:langID="1043"><v:paragraph v:horizAlign="1"/><v:tabList/>76.5 kNm</text>		</g>
+			<text x="10.1" y="131.01" class="st7" v:langID="1043"><v:paragraph v:horizAlign="1"/><v:tabList/>246 kNm</text>		</g>
 	</g>
 </svg>

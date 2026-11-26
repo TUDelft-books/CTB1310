@@ -1,5 +1,8 @@
 # Changelog 🔖
 
+## 2026-11-26: v2025.23.1
+- Aanpassing tweede en derde vraag van [](./exam/2026-06-24.md)
+
 ## 2026-06-25: v2025.23.0
 - Toegevoegd [](./exam/2026-06-24.md)
 
