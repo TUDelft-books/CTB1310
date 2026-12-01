@@ -2,6 +2,9 @@
 
 Gegeven is de volgende constructie:
 
+:::::{admonition} Voorbeeld
+:class: sticky-margin, example
+
 ::::{grid} 1 1 2 2
 :class-container: center-grid
 
@@ -12,7 +15,6 @@ Gegeven is de volgende constructie:
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
 :number:
-:figclass: sticky-margin
 :name: voorbeeld_1
 ```
 
@@ -25,7 +27,6 @@ Gegeven is de volgende constructie:
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
 :number:
-:figclass: sticky-margin
 :name: voorbeeld_2
 ```
 
@@ -33,11 +34,9 @@ Gegeven is de volgende constructie:
 
 ::::
 
-:::{container} sticky-margin
-
 Bepaal het schuifspanningsverloop op een positieve snede in $\rm{D}$.
 
-:::
+:::::
 
 ::::::::::{steps}
 :::::::::{step} Bereken de dwarskracht.
@@ -103,7 +102,7 @@ I_{zz} &= \cfrac{b \, h^3}{12} \\
 \end{align*}
 $$
 
-Daarmee kunnen we de maximale schuifspanning bepalen:
+Daarmee kunnen we de absolute waarde van de maximale schuifspanning bepalen:
 
 $$
 \begin{align*}

@@ -203,6 +203,10 @@ Met:
 
 ::::::
 
+:::{note}
+De formule wordt ook wel eens gepresenteerd zonder $b$: $s = -\cfrac{V_{z} \, S_{z}^{\rm{a}} }{I_{zz}}$. $s$ is dan de schuifstroom per eenheid van lengte.
+:::
+
 ::::::{admonition} Volledige afleiding
 :class: proposition, dropdown
 
@@ -225,7 +229,7 @@ $$
 
 **Beperkingen en aannames**
 
-- In de afleiding zijn alleen krachten bekeken die werken in de $z$-richting of zorgen vooor buiging in de $z$-richting.
+- In de afleiding zijn alleen krachten bekeken die werken in de $z$-richting of zorgen voor buiging in de $z$-richting.
 
     ::::::::{prf:assumption-start}
     :nonumber: true
@@ -233,8 +237,6 @@ $$
     De krachten in de $y$-richting worden buiten beschouwing gelaten. Als er ook nog krachten in de y-richting zouden werken zouden er ook schuifspanningen in de $y$-richting optreden, waarvoor een gelijkwaardige afleiding kan worden gedaan.
     :::::::{prf:assumption-end}
     ::::::::
-
-- De formule wordt ook wel eens gepresenteerd zonder $b$: $s = -\cfrac{V_{z} \, S_{z}^{\rm{a}} }{I_{zz}}$. $s$ is dan de schuifstroom per eenheid van lengte.
 
 - In de afleiding is $\sigma_{zx} \left( x,y\right)$ vervangen door $\sigma_{zx,\rm{gem}}$, dit is een aanname die niet altijd geldig is:
 
@@ -349,8 +351,11 @@ $$
 
     ::::{grid-item-card} Afschuivend deel loodrecht op randen van de doorsnede met een uniforme schuifspanning
 
-    :::{fetch} {ref}`hgroterdanb_spanningen`
-    :::
+    ```{figure} ./instructie_data/constant_wel.svg
+    :align: center
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
+    :number:
+    ```
 
     ::::
 

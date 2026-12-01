@@ -100,11 +100,11 @@ I_{zz} &= \cfrac{b \, h^3}{12} \\
 \end{align*}
 $$
 
-Daarmee kunnen we de maximale schuifspanning bepalen:
+Daarmee kunnen we de absolute waarde van de maximale schuifspanning bepalen:
 
 $$
 \begin{align*}
-\tau_{\rm{max}} &= \cfrac{\left|V_{z} \, S_{z}^{\rm{a}}\right|}{b \, I_{zz}} \\
+\left| \tau_{\rm{max}} \right| &= \cfrac{\left|V_{z} \, S_{z}^{\rm{a}}\right|}{b \, I_{zz}} \\
 &= \cfrac{\left| 30000 \, \cdot -379687.5 \right|}{125 \cdot 60750000} \\
 &= 1.5 \, \rm{MPa}
 \end{align*}
@@ -144,11 +144,11 @@ I_{zz} &= \cfrac{b \, h^3}{12} \\
 \end{align*}
 $$
 
-Daarmee kunnen we de maximale schuifspanning bepalen:
+Daarmee kunnen we de absolute waarde van de maximale schuifspanning bepalen:
 
 $$
 \begin{align*}
-\tau_{\rm{max}} &= \cfrac{\left|V_{z} \, S_{z}^{\rm{a}}\right|}{b \, I_{zz}} \\
+\left| \tau_{\rm{max}} \right| &= \cfrac{\left|V_{z} \, S_{z}^{\rm{a}}\right|}{b \, I_{zz}} \\
 &= \cfrac{\left| 30000 \, \cdot 96187.5 \right|}{125 \cdot 60750000} \\
 &= 0.38 \, \rm{MPa}
 \end{align*}
