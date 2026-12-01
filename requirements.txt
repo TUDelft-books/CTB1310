@@ -6,4 +6,4 @@ git+https://github.com/TeachBooks/TeachBooks-Favourites
 sphinx-tudelft-theme
 sphinx-apa-references
 sphinx-reredirects
-git+https://github.com/TeachBooks/sphinxcontrib-katex@CORS #to be taken into favourites, waiting for merge of https://github.com/TeachBooks/sphinxcontrib-katex/pull/2
+git+https://github.com/TeachBooks/TeachBooks-KaTeX

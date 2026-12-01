@@ -1,0 +1,131 @@
+.bugdrop-dialog {
+  box-sizing: border-box;
+  width: min(90vw, 35rem);
+  max-width: none;
+  max-height: 90vh;
+  padding: 1.5rem;
+  border: 1px solid var(--pst-color-border, #d1d5da);
+  border-radius: 0.75rem;
+  background: var(--pst-color-background, #fff);
+  color: var(--pst-color-text-base, #222832);
+  font-family: inherit;
+  box-shadow: 0 8px 28px rgb(15 23 42 / 20%);
+}
+
+.bugdrop-dialog::backdrop {
+  background: rgb(15 23 42 / 56%);
+}
+
+.bugdrop-dialog h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.bugdrop-dialog p {
+  margin: 0 0 1.25rem;
+}
+
+.bugdrop-category-dialog fieldset {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.bugdrop-category-dialog legend {
+  margin-bottom: 0.5rem;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.bugdrop-category-options {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.bugdrop-category-options label {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0.75rem;
+  border: 1px solid var(--pst-color-border, #d1d5da);
+  border-radius: 0.5rem;
+  background: var(--pst-color-surface, #f3f4f5);
+  cursor: pointer;
+}
+
+.bugdrop-category-options label:has(input:checked) {
+  border-color: var(--pst-color-primary, #00a6d6);
+  box-shadow: 0 0 0 1px var(--pst-color-primary, #00a6d6);
+}
+
+.bugdrop-category-options input {
+  width: 1.125rem;
+  height: 1.125rem;
+  margin: 0.2rem 0 0;
+  accent-color: #0076a3;
+}
+
+.bugdrop-category-options strong,
+.bugdrop-category-options label span span {
+  display: block;
+}
+
+.bugdrop-category-options label span span {
+  font-size: 0.875rem;
+}
+
+.bugdrop-dialog-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+
+.bugdrop-dialog-actions button,
+.bugdrop-dialog-actions a,
+.bugdrop-fallback-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  padding: 0.625rem 1rem;
+  border: 1px solid var(--pst-color-border, #d1d5da);
+  border-radius: 0.5rem;
+  background: var(--pst-color-background, #fff);
+  color: var(--pst-color-text-base, #222832);
+  font: inherit;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.bugdrop-dialog-actions .bugdrop-category-continue,
+.bugdrop-dialog-actions .bugdrop-dialog-primary,
+.bugdrop-fallback-button {
+  border-color: #0076a3;
+  background: #0076a3;
+  color: #fff;
+}
+
+.bugdrop-dialog-actions .bugdrop-category-continue:hover,
+.bugdrop-dialog-actions .bugdrop-dialog-primary:hover,
+.bugdrop-fallback-button:hover {
+  border-color: #005e82;
+  background: #005e82;
+  color: #fff;
+}
+
+.bugdrop-dialog :focus-visible,
+.bugdrop-fallback-button:focus-visible {
+  outline: 3px solid var(--pst-color-primary, #00a6d6);
+  outline-offset: 3px;
+}
+
+.bugdrop-fallback-button {
+  position: fixed;
+  right: 1rem;
+  bottom: 1rem;
+  z-index: 1000;
+}
