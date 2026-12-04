@@ -136,7 +136,7 @@ $$\begin{align*}
 Wat is de locatie van het zwaartepunt van het gekromde gedeelte en van het geheel?
 ---
 MRPE[8 / \pi;0.025;5]
-MRP[2.1464;0.025]
+MRP[2.1526;0.025]
 ^^^
 ?
 $ \bar z_{\rm{N.C.}} \, \rm{gekromde} \, \rm{gedeelte} = $ {gap} $ \, \rm{m} $
@@ -152,8 +152,8 @@ $ \bar z_{\rm{N.C.}} \, \rm{gehele} \, \rm{doorsnede} \approx $ {gap} $ \, \rm{m
 
 $$
 \begin{align*}
-\bar z_{\rm{N.C.} \, \rm{gekromde} \, \rm{gedeelte}} &= \frac{0.08\sqrt{2}}{0.01\sqrt{2}\pi} = \frac{8}{\pi} \approx 2.5465 \, \rm{m} \\
-\bar z_{\rm{N.C.} \, \rm{gehele} \, \rm{doorsnede}} &= 0.079375 + \frac{0.08\sqrt{2}}{2(0.25 \cdot 0.01) + 4 \cdot 0.01 + 0.01\sqrt{2}\pi} \approx 2.1527 \, \rm{m}
+\bar z_{\rm{N.C.} \, \rm{gekromde} \, \rm{gedeelte}} &= \cfrac{0.08\sqrt{2}}{0.01 \cdot \cfrac{ 2 \cdot \pi \cdot 2 \sqrt{2}{4}}} = \cfrac{0.08 \sqrt{2}}{0.01 \cdot \pi \cdot \sqrt{2}} = \cfrac{8}{\pi} \approx 2.5465 \, \rm{m} \\
+\bar z_{\rm{N.C.} \, \rm{gehele} \, \rm{doorsnede}} &= \cfrac{2 \cdot \left(0.25 \cdot 0.01 \right) \cdot \left( 1.75 + \cfrac{0.25}{2}\right) + 4 \cdot 0.01 \cdot 1.75 + 0.08\sqrt{2}}{2 \cdot \left(0.25 \cdot 0.01 \right) + 4 \cdot 0.01 + 0.01\sqrt{2}\pi} \approx 2.1527 \, \rm{m}
 \end{align*}
 $$
 
@@ -171,7 +171,7 @@ $$
 
 Op eenzelfde manier is $I_{zz}$ te berekenen voor het gekromde gedeelte. Ten opzichte van het zwaartepunt van de gehele doorsnede zoals bepaald in de vorige opgave geeft dat: $I_{zz}^{\rm{gekromde} \, \rm{gedeelte}} = 96.41\,\mathrm{dm}^4$. Bepaal $I_{zz}$ in $\rm{dm}^4$ van de gehele doorsnede.
 ---
-MAP[169;0.5]
+MAP[165;0.5]
 ---
 
 :::::
@@ -183,7 +183,7 @@ $$
 \begin{align*}
 I_{zz} &= 96.41 + 2 \cdot \left( \frac{0.01 \cdot 0.25^3}{12} + 0.25 \cdot 0.01 \cdot (1.875 - 2.1527)^2 \right) \\
 &\quad + \frac{4 \cdot 0.01^3}{12} + 4 \cdot 0.01 \cdot (1.75 - 2.1527)^2 \\
-&= 0.01654 \, \rm{m}^4 = 165 \, \rm{dm}^4
+&= 0.0165 \, \rm{m}^4 = 165 \, \rm{dm}^4
 \end{align*}
 $$
 
@@ -199,8 +199,8 @@ $$
 
 Bepaal de normaalspanning in punt $\rm{E}$ net rechts van $\rm{D}$.
 ---
-MAP[-0.15;0.005]
-MAP[-0.07;0.005]
+MAP[-0.1527;0.005]
+MAP[-0.0723;0.005]
 ^^^
 ?
 $ z_{\rm{E}} \approx $ {gap} $ \, \rm{m} $
@@ -232,8 +232,8 @@ $$
 
 $$
 \begin{align*}
-\sigma_{\rm{E}} &= \frac{7.83 \cdot 10^6 \cdot (-150)}{0.01654 \cdot 10^{12}} \\
-&\approx -0.07 \, \rm{MPa}
+\sigma_{\rm{E}} &= \frac{7.83 \cdot 10^6 \cdot (-152.7)}{0.01654 \cdot 10^{12}} \\
+&\approx -0.0723 \, \rm{MPa}
 \end{align*}
 $$
 
@@ -249,9 +249,9 @@ $$
 
 Bepaal de schuifspanning op een positieve doorsnede in punt $\rm{E}$ net rechts van $\rm{D}$ ten gevolge van de dwarskracht.
 ---
-MAP[93;0.5]
-MAP[17;0.5]
-MAP[-5;0.5]
+MAP[93.2;0.5]
+MAP[17.5;0.5]
+MAP[-4.93;0.5]
 ^^^
 ?
 $ V_{\rm{D}}^{\rm{DB}} \approx $ {gap} $ \, \rm{kN} \positiveshear $
@@ -274,7 +274,7 @@ $ \tau_{\rm{E}} \approx $ {gap} $ \, \rm{MPa} $ (Geef een positief antwoord voor
 
 Bepaal de totale schuifspanning op een positieve doorsnede in punt $\rm{E}$ net rechts van $\rm{D}$ ten gevolge van de kromming en verwringing.
 ---
-MAP[17;0.5]
+MAP[7.43;0.5]
 DS[{omhoog};omlaag]
 ^^^
 ? De totale spanning is {gap} $\rm{MPa}$ {gap}.

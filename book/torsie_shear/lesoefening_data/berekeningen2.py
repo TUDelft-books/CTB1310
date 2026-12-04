@@ -79,7 +79,7 @@ print('Sz=',Sz.evalf()) #bij omhoog positief is dit inderdaad een min getal. Als
 tau2 = V_D * 1000 * Sz * 1e9 / Izz / 1e12 / (t * 2 * 1e3)
 print('tau2=',tau2.evalf())
 
-tau_tot = tau + tau2/1e6 #bij een negatieve wringing is dit dus ook anders
+tau_tot = tau + tau2 #bij een negatieve wringing is dit dus ook anders
 print('tau_tot=',tau_tot.evalf())
 
 
