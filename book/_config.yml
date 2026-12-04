@@ -130,7 +130,7 @@ sphinx:                                              # Options passed on to the 
     - sphinx_apa_references
     - sphinx_tudelft_theme
     - sphinx_reredirects
-    - teachbooks-katex
+    - teachbooks_katex
 
 teachbooks:
   attribution_color: attributiongrey
