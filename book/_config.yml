@@ -75,7 +75,6 @@ sphinx:                                              # Options passed on to the 
       {
         trust: true,
         macros: {
-          "\\class": "\\htmlClass{#1}{#2}",
           "\\positiveshear": "\\left(\\overline{\\phantom{I}}|{\\underline{\\phantom{I}}}\\right)",
           "\\negativeshear": "\\left({\\underline{\\phantom{I}}}|\\overline{\\phantom{I}}\\right)"
         }
@@ -131,7 +130,7 @@ sphinx:                                              # Options passed on to the 
     - sphinx_apa_references
     - sphinx_tudelft_theme
     - sphinx_reredirects
-    - sphinxcontrib.katex
+    - teachbooks-katex
 
 teachbooks:
   attribution_color: attributiongrey
