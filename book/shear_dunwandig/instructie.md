@@ -23,12 +23,7 @@ Hieronder zijn twee voorbeelden getoond van dunwandige doorsneden waar de schuif
 :number:
 ```
 
-Ook in de uiteindes van de flenzen  
-en in de knooppunten tussen flens  
-en lijf kunnen schuifspanningen  
-worden bepaald terwijl bij een  
-dikwandige doorsnede hier complexe  
-spanningsverdelingen optreden.
+Ook in de uiteindes van de flenzen en in de knooppunten tussen flens en lijf kunnen schuifspanningen worden bepaald terwijl bij een dikwandige doorsnede hier complexe spanningsverdelingen optreden.
 
 :::
 
@@ -41,11 +36,7 @@ spanningsverdelingen optreden.
 :number:
 ```
 
-Ook in de de hoekpunten kunnen de  
-schuifspanningen worden bepaald  
-terwijl bij een dikwandige  
-doorsnede hier complexe  
-spanningsverdelingen optreden.
+Ook in de de hoekpunten kunnen de schuifspanningen worden bepaald terwijl bij een dikwandige doorsnede hier complexe spanningsverdelingen optreden.
 
 
 :::
@@ -73,13 +64,7 @@ Hieronder zijn twee voorbeelden getoond waarin de richting van de schuifspanning
 :number:
 ```
 
-In het lijf moet de schuifspanning  
-naar beneden lopen als er een  
-dwarskracht omlaag werkt. Om een  
-symmetrisch stroom te krijgen moet  
-de schuifspanningen in de bovenste  
-flenzen naar binnen en in de  
-onderste flenzen naar buiten lopen.
+In het lijf moet de schuifspanning naar beneden lopen als er een dwarskracht omlaag werkt. Om een symmetrisch stroom te krijgen moet de schuifspanningen in de bovenste flenzen naar binnen en in de onderste flenzen naar buiten lopen.
 
 :::
 
@@ -92,15 +77,7 @@ onderste flenzen naar buiten lopen.
 :number:
 ```
 
-In het linker lijf kan de grootste  
-verticale kracht optreden (ter hoogte  
-van het normaalkrachtencentrum), dus  
-bij een dwarskracht omlaag moet de  
-schuifspanning in dat lijf naar  
-beneden lopen. De richting van de  
-schuifspanningen in de flenzen en in  
-het rechter lijf volgt dan uit de  
-stroming van de schuifspanning.
+In het linker lijf kan de grootste verticale kracht optreden (ter hoogte van het normaalkrachtencentrum), dus bij een dwarskracht omlaag moet de schuifspanning in dat lijf naar beneden lopen. De richting van de schuifspanningen in de flenzen en in het rechter lijf volgt dan uit de stroming van de schuifspanning.
 
 :::
 
@@ -125,6 +102,7 @@ Gegeven is de volgende constructie en doorsnede:
 
 ```{figure-start} ./instructie_data/constructie.svg
 :align: center
+:class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
 :number:
 ```
@@ -139,6 +117,7 @@ Gegeven is de volgende constructie en doorsnede:
 
 ```{figure-start} ./instructie_data/doorsnede.svg
 :align: center
+:class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
 :number:
 ```
@@ -207,8 +186,10 @@ Afschuifvlak ter hoogte van het normaalkrachtencentrum.
 
 
 $$
-S_{z}^{\rm{a}} = 4 \cdot \left(150 - 45 \right) \cdot \cfrac{\left(150 - 45 \right)}{2} = 22050 \, \rm{mm^3} \\
-\tau = \cfrac{\left| V \, S_{z}^{\rm{a}} \right| }{I_{zz} \, t} \approx \cfrac{\left| 9900 \cdot 22050\right|}{4 \cdot  4.95 \cdot 10^6 } \approx 11 \, \rm{MPa}
+\begin{align*}
+S_{z}^{\rm{a}} &= 4 \cdot \left(150 - 45 \right) \cdot \cfrac{\left(150 - 45 \right)}{2} = 22050 \, \rm{mm^3} \\
+\tau &= \cfrac{\left| V \, S_{z}^{\rm{a}} \right| }{I_{zz} \, t} \approx \cfrac{\left| 9900 \cdot 22050\right|}{4 \cdot  4.95 \cdot 10^6 } \approx 11 \, \rm{MPa}
+\end{align*}
 $$
 
 Vervolgens net onder de aansluiting van het lijf met de flens, waarbij wederom één van de twee lijven wordt doorgesneden:
@@ -221,8 +202,10 @@ Afschuifvlak net onder de aansluiting van het lijf met de flens.
 ```
 
 $$
-S_{z}^{\rm{a}} = 4 \cdot 150 \cdot \left(\cfrac{150}{2}-45\right) = 18000 \, \rm{mm^3} \\
-\tau = \cfrac{\left| V \, S_{z}^{\rm{a}} \right| }{I_{zz} \, t} \approx \cfrac{\left| 9900 \cdot 18000\right|}{4 \cdot  4.95 \cdot 10^6 } \approx 9.0 \, \rm{MPa}
+\begin{align*}
+S_{z}^{\rm{a}} &= 4 \cdot 150 \cdot \left(\cfrac{150}{2}-45\right) = 18000 \, \rm{mm^3} \\
+\tau &= \cfrac{\left| V \, S_{z}^{\rm{a}} \right| }{I_{zz} \, t} \approx \cfrac{\left| 9900 \cdot 18000\right|}{4 \cdot  4.95 \cdot 10^6 } \approx 9.0 \, \rm{MPa}
+\end{align*}
 $$
 
 Vervolgens nemen we een afschuifvlak net links van de linker aansluiting van het lijf met de flens, waarbij nu de flens wordt doorgesneden:
@@ -235,8 +218,10 @@ Afschuifvlak net links van de linker aansluiting van het lijf met de flens.
 ```
 
 $$
-S_{z}^{\rm{a}} = 4 \cdot 50 \cdot \left(-45\right) = -9000 \, \rm{mm^3} \\
-\tau = \cfrac{\left| V \, S_{z}^{\rm{a}} \right| }{I_{zz} \, t} \approx \cfrac{\left| 9900 \cdot -9000\right|}{4 \cdot  4.95 \cdot 10^6 } \approx 4.5 \, \rm{MPa}
+\begin{align*}
+S_{z}^{\rm{a}} &= 4 \cdot 50 \cdot \left(-45\right) = -9000 \, \rm{mm^3} \\
+\tau &= \cfrac{\left| V \, S_{z}^{\rm{a}} \right| }{I_{zz} \, t} \approx \cfrac{\left| 9900 \cdot -9000\right|}{4 \cdot  4.95 \cdot 10^6 } \approx 4.5 \, \rm{MPa}
+\end{align*}
 $$
 
 En tot slot het afschuifvlak net rechts van de linker aansluiting van het lijf met de flens, wederom met de flens doorgesneden:
@@ -249,8 +234,10 @@ Afschuifvlak net rechts van de linker aansluiting van het lijf met de flens.
 ```
 
 $$
-S_{z}^{\rm{a}} = 18000-9000 = 9000 \, \rm{mm^3} \\
-\tau = \cfrac{\left| V \, S_{z}^{\rm{a}} \right| }{I_{zz} \, t} \approx \cfrac{\left| 9900 \cdot 9000\right|}{4 \cdot  4.95 \cdot 10^6 } \approx 4.5 \, \rm{MPa}
+\begin{align*}
+S_{z}^{\rm{a}} &= 18000-9000 = 9000 \, \rm{mm^3} \\
+\tau &= \cfrac{\left| V \, S_{z}^{\rm{a}} \right| }{I_{zz} \, t} \approx \cfrac{\left| 9900 \cdot 9000\right|}{4 \cdot  4.95 \cdot 10^6 } \approx 4.5 \, \rm{MPa}
+\end{align*}
 $$
 
 Dit geeft dus het volgende schuifspanningsverloop:
@@ -264,11 +251,11 @@ Schuifspanningsverloop
 
 ::::::
 
+```{hide-sticky-margin}
+```
+
 ## Meer voorbeelden
 In hoofdstuk 5.4.2 en 5.4.3 van het boek Mechanica, spanningen, vervormingen en verplaatsingen {cite:p}`Hartsuijker2013` worden meer voorbeelden gegeven van het bepalen van schuifspanningen in verschillende situaties.
 
 ## Instructies in collegevorm
-Dit onderwerp is [in les 7](https://collegeramavideoportal.tudelft.nl/catalogue/ctb1310/presentation/a7b001c63c244295b23a03f6ebf77b2e1d?academicYear=2025-2026-ctb1310) gepresenteerd in collegevorm van 16:40 tot 53:50.
-
-## Oefeningen
-[Opgaves 5.33 - 5.46 in hoofdstuk 5 van het boek Mechanica, spanningen, vervormingen en verplaatsingen](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/files/TM2vraagstukkenbundel.pdf) {cite:p}`Hartsuijker2013`. Antwoorden zijn [hier](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/vol2/Chapter5/) beschikbaar.
+Dit onderwerp is [in les 7](https://collegerama.tudelft.nl/Mediasite/Channel/public-ctb1310/watch/a7b001c63c244295b23a03f6ebf77b2e1d) gepresenteerd in collegevorm van 16:40 tot 53:50.
