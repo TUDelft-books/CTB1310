@@ -1,23 +1,58 @@
 # Begeleide oefening 1
 
-In [](./instructie.md) is het schuifspanningsverloop op een positieve snede in doorsnede $\rm{D}$ gevonden voor de volgende constructie:
+In [het voorbeeld](./voorbeeld.md) is het schuifspanningsverloop op een positieve snede in doorsnede $\rm{D}$ gevonden voor de volgende constructie:
 
-```{figure} ./instructie_data/voorbeeld.svg
+::::{grid} 1 1 2 2
+:class-container: center-grid
+
+:::{grid-item}
+:columns: auto
+
+```{figure} ./instructie_data/voorbeeld_1.svg
 :align: center
-:class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
 :number:
+:figclass: sticky-margin
 ```
 
-:::::{exercise}
-:nonumber: true
+:::
 
-Wat zijn de schuifspanningen op een aantal andere punten?
+:::{grid-item}
+:columns: auto
 
-```{h5p} https://tudelft.h5p.com/content/1292769916977998897/embed
+```{figure} ./instructie_data/voorbeeld_2.svg
+:align: center
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
+:number:
+:figclass: sticky-margin
 ```
 
-:::::
+:::
+
+::::
+
+::::{question} Opgave
+:type: short-answer
+:variant: gaps
+:admonition:
+:class: exercise
+:nocaption:
+
+---
+M[1.5]
+M[-0.38]
+^^^
+?
+Wat zijn de schuifspanningen op de volgende punten:
+
+- $\tau_{\rm{D, \, negatieve \, snede}} \left( y = +15 \, \rm{mm}, z = -45 \, \rm{mm} \right) = $ {gap} $\rm{MPa} \, \left(\downarrow\right)$
+- $\tau_{\rm{net \, links \, van \, C, \, positieve \, snede}} \left( y = -40 \, \rm{mm}, z = +81 \, \rm{mm} \right) = $ {gap} $\rm{MPa} \, \left(\uparrow\right)$
+---
+
+::::
+
+
+% solution_start
 
 ::::{admonition} Uitwerking
 :class: solution, dropdown
@@ -65,11 +100,11 @@ I_{zz} &= \cfrac{b \, h^3}{12} \\
 \end{align*}
 $$
 
-Daarmee kunnen we de maximale schuifspanning bepalen:
+Daarmee kunnen we de absolute waarde van de maximale schuifspanning bepalen:
 
 $$
 \begin{align*}
-\tau_{\rm{max}} &= \cfrac{\left|V_{z} \, S_{z}^{\rm{a}}\right|}{b \, I_{zz}} \\
+\left| \tau_{\rm{max}} \right| &= \cfrac{\left|V_{z} \, S_{z}^{\rm{a}}\right|}{b \, I_{zz}} \\
 &= \cfrac{\left| 30000 \, \cdot -379687.5 \right|}{125 \cdot 60750000} \\
 &= 1.5 \, \rm{MPa}
 \end{align*}
@@ -109,11 +144,11 @@ I_{zz} &= \cfrac{b \, h^3}{12} \\
 \end{align*}
 $$
 
-Daarmee kunnen we de maximale schuifspanning bepalen:
+Daarmee kunnen we de absolute waarde van de maximale schuifspanning bepalen:
 
 $$
 \begin{align*}
-\tau_{\rm{max}} &= \cfrac{\left|V_{z} \, S_{z}^{\rm{a}}\right|}{b \, I_{zz}} \\
+\left| \tau_{\rm{max}} \right| &= \cfrac{\left|V_{z} \, S_{z}^{\rm{a}}\right|}{b \, I_{zz}} \\
 &= \cfrac{\left| 30000 \, \cdot 96187.5 \right|}{125 \cdot 60750000} \\
 &= 0.38 \, \rm{MPa}
 \end{align*}
@@ -122,3 +157,5 @@ $$
 Aangezien de dwarskracht naar beneden wijst in de positieve doorsnede is de richting van de schuifspanning ook naar beneden.
 
 ::::
+
+% solution_end

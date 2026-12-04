@@ -20,7 +20,7 @@ sphinx:                                              # Options passed on to the 
     redirects:
       shear_rect/les: ./instructie.html
       shear/les: ./instructie.html
-      shear_dunwandig/les: ./theorie.html
+      shear_dunwandig/les: ./instructie.html
       shear_force_center/les: ./instructie.html
       torsie_krachten/les: ./instructie.html
       torsie_model/les: ./instructie.html
@@ -47,10 +47,11 @@ sphinx:                                              # Options passed on to the 
       announcement: "<p>This book is not the version shared with students. That one is available here <a href='https://oit.tudelft.nl/CTB1310' style='color: cyan;'>oit.tudelft.nl/CTB1310</a></p>"
 # START REMOVE-FROM-RELEASE
     keep_warnings: true
+    html_linkcheck_enabled: false
 # END REMOVE-FROM-RELEASE
-    html_linkcheck_enabled: true 
     linkcheck_ignore:
       - '^https?://icozct\.tudelft\.nl(?:[/:?#]|$)' #disable temporarily as TU Delft servers are down
+      - 'https://www.linkedin.com/in/tom-van-woudenberg/'
     nitpicky: true                                   # Enables warnings for all references where the target cannot be found, configuration part of Sphinx (https://www.sphinx-doc.org/en/master/usage/configuration.html#confval-nitpicky)
     myst_enable_extensions:                          # Sets extensions to enable in the myst parser, configuration part of MyST parser (https://myst-parser.readthedocs.io/en/latest/syntax/optional.html)
       - attrs_block
@@ -71,15 +72,10 @@ sphinx:                                              # Options passed on to the 
     html_last_updated_fmt: ''                        # Adds the date of the last update to the footer
     katex_prerender: true
     katex_inherit_font: true
-    katex_options: |
-      {
-        trust: true,
-        macros: {
-          "\\class": "\\htmlClass{#1}{#2}",
-          "\\positiveshear": "\\left(\\overline{\\phantom{I}}|{\\underline{\\phantom{I}}}\\right)",
-          "\\negativeshear": "\\left({\\underline{\\phantom{I}}}|\\overline{\\phantom{I}}\\right)"
-        }
-      }
+    katex_options:
+      macros:
+        "\\positiveshear": "\\left(\\overline{\\phantom{I}}|{\\underline{\\phantom{I}}}\\right)"
+        "\\negativeshear": "\\left({\\underline{\\phantom{I}}}|\\overline{\\phantom{I}}\\right)"
     tippy_enable_mathjax: false
     named_colors_custom_colors: {'attributiongrey':[150,150,150]} # Custom colour for the attribution admonitions
     sphinx_codex_name: "Voorbeeld"
@@ -131,7 +127,7 @@ sphinx:                                              # Options passed on to the 
     - sphinx_apa_references
     - sphinx_tudelft_theme
     - sphinx_reredirects
-    - sphinxcontrib.katex
+    - teachbooks_katex
 
 teachbooks:
   attribution_color: attributiongrey
