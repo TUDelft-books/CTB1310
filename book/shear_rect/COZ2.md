@@ -46,13 +46,3 @@ Bepaal de minimaal benodigde balkbreedte $b$ zodat de maximale schuifspanning in
 
 ::::
 
-% solution_start
-
-::::{admonition} Uitwerking
-:class: solution, dropdown
-
-...
-
-::::
-
-% solution_end
