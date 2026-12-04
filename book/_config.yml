@@ -71,14 +71,10 @@ sphinx:                                              # Options passed on to the 
     html_last_updated_fmt: ''                        # Adds the date of the last update to the footer
     katex_prerender: true
     katex_inherit_font: true
-    katex_options: |-
-      {
-        trust: true,
-        macros: {
-          "\\positiveshear": "\\left(\\overline{\\phantom{I}}|{\\underline{\\phantom{I}}}\\right)",
-          "\\negativeshear": "\\left({\\underline{\\phantom{I}}}|\\overline{\\phantom{I}}\\right)"
-        }
-      }
+    katex_options:
+      macros:
+        "\\positiveshear": "\\left(\\overline{\\phantom{I}}|{\\underline{\\phantom{I}}}\\right)"
+        "\\negativeshear": "\\left({\\underline{\\phantom{I}}}|\\overline{\\phantom{I}}\\right)"
     tippy_enable_mathjax: false
     named_colors_custom_colors: {'attributiongrey':[150,150,150]} # Custom colour for the attribution admonitions
     sphinx_codex_name: "Voorbeeld"
