@@ -71,7 +71,7 @@ sphinx:                                              # Options passed on to the 
     html_last_updated_fmt: ''                        # Adds the date of the last update to the footer
     katex_prerender: true
     katex_inherit_font: true
-    katex_options: |
+    katex_options: |-
       {
         trust: true,
         macros: {
