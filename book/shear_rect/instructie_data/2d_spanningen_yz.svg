@@ -9,7 +9,7 @@
 	<style type="text/css">
 	<![CDATA[
 		.st1 {fill:#d8d8d8;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
-		.st2 {marker-start:url(#mrkr5-8);stroke:#31859b;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st2 {marker-end:url(#mrkr5-8);stroke:#31859b;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
 		.st3 {fill:#31859b;fill-opacity:1;stroke:#31859b;stroke-opacity:1;stroke-width:0.34246575342466}
 		.st4 {stroke:#31859b;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
 		.st5 {fill:none;stroke:none;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
@@ -25,9 +25,9 @@
 		<g id="lend5">
 			<path d="M 2 1 L 0 0 L 1.98117 -0.993387 C 1.67173 -0.364515 1.67301 0.372641 1.98465 1.00043 " style="stroke:none"/>
 		</g>
-		<marker id="mrkr5-8" class="st3" v:arrowType="5" v:arrowSize="0" v:setback="4.63" refX="4.63" orient="auto"
+		<marker id="mrkr5-8" class="st3" v:arrowType="5" v:arrowSize="0" v:setback="5.11" refX="-5.11" orient="auto"
 				markerUnits="strokeWidth" overflow="visible">
-			<use xlink:href="#lend5" transform="scale(2.92) "/>
+			<use xlink:href="#lend5" transform="scale(-2.92,-2.92) "/>
 		</marker>
 		<marker id="mrkr5-41" class="st9" v:arrowType="5" v:arrowSize="2" v:setback="7.63" refX="-7.63" orient="auto"
 				markerUnits="strokeWidth" overflow="visible">
@@ -44,7 +44,7 @@
 		</g>
 		<g id="shape4356-3" v:mID="4356" v:groupContext="shape" transform="translate(233.138,16.8385) rotate(90)">
 			<title>Spanning.4356</title>
-			<path d="M3.47 93.84 L3.83 93.84 L9.45 93.84" class="st2"/>
+			<path d="M0 93.84 L5.62 93.84" class="st2"/>
 		</g>
 		<g id="shape4357-9" v:mID="4357" v:groupContext="shape" transform="translate(132.216,-64.0049)">
 			<title>Blad.4357</title>
@@ -64,7 +64,7 @@
 						class="st7" v:baseFontSize="12">gem</tspan> </text>		</g>
 		<g id="shape4360-19" v:mID="4360" v:groupContext="shape" transform="translate(-39.5724,16.8385) rotate(-90) scale(-1,1)">
 			<title>Spanning.4360</title>
-			<path d="M3.47 93.84 L3.83 93.84 L9.45 93.84" class="st2"/>
+			<path d="M0 93.84 L5.62 93.84" class="st2"/>
 		</g>
 		<g id="shape4361-24" v:mID="4361" v:groupContext="shape" transform="translate(61.3497,-64.0049) scale(-1,1)">
 			<title>Blad.4361</title>

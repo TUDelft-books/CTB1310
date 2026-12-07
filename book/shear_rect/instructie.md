@@ -209,12 +209,13 @@ De formule wordt ook wel eens gepresenteerd zonder $b$: $s = -\cfrac{V_{z} \, S_
 
 ::::::{admonition} Volledige afleiding
 :class: proposition, dropdown
+:name: afleiding
 
 $$
 \begin{align*}
 \sum F_x &= 0 \\
--\int_{A^{\rm{a}}_{\rm{links}}} \sigma_{\rm{links}} \, dA^{\rm{a}}_{\rm{links}} + \int_{A^{\rm{a}}_{\rm{rechts}}} \sigma_{\rm{rechts}} \, dA^{\rm{a}}_{\rm{rechts}} + \int_{A^{\parallel}} \sigma_{zx} \left( x,y\right) \, dA^{\parallel} &= 0 \\
-\underbrace{\cancel{-\int_{A^{\rm{a}}_{\rm{links}}} \cfrac{M_z \, z}{I_{zz,\rm{links}}} \, dA^{\rm{a}}_{\rm{links}} + \int_{A^{\rm{a}}_{\rm{rechts}}} \cfrac{M_z \, z}{I_{zz,\rm{rechts}}} \, dA^{\rm{a}}_{\rm{rechts}}}}_{\rm{Als} \, \rm{linker-} \, \rm{en} \, \rm{rechter} \, \rm{afschuivend} \, \rm{vlak} \, \rm{gelijk} \, \rm{zijn} \, \rm{vervallen} \, \rm{deze} \, \rm{termen}} &\\
+- \int_{A^{\rm{a}}_{\rm{links}}} \sigma_{\rm{links}} \, dA^{\rm{a}}_{\rm{links}} + \int_{A^{\rm{a}}_{\rm{rechts}}} \sigma_{\rm{rechts}} \, dA^{\rm{a}}_{\rm{rechts}} + \int_{A^{\parallel}} \sigma_{zx} \left( x,y\right) \, dA^{\parallel} &= 0 \\
+\underbrace{\cancel{- \int_{A^{\rm{a}}_{\rm{links}}} \cfrac{M_z \, z}{I_{zz,\rm{links}}} \, dA^{\rm{a}}_{\rm{links}} + \int_{A^{\rm{a}}_{\rm{rechts}}} \cfrac{M_z \, z}{I_{zz,\rm{rechts}}} \, dA^{\rm{a}}_{\rm{rechts}}}}_{\rm{Als} \, \rm{linker-} \, \rm{en} \, \rm{rechter} \, \rm{afschuivend} \, \rm{vlak} \, \rm{gelijk} \, \rm{zijn} \, \rm{vervallen} \, \rm{deze} \, \rm{termen}} &\\
 + \underbrace{\int_{A^{\rm{a}}} \cfrac{\Delta M_z \,z}{I_{zz}} \, dA^{\rm{a}}}_{\rm{uitgaande} \, \rm{van} \, \rm{gelijk} \, \rm{linker-} \, \rm{en} \, \rm{rechter} \, \rm{afschuivend} \, \rm{vlak}} + \int_{A^{\parallel}} \sigma_{zx} \left( x,y\right) \, dA^{\parallel} &= 0 \\
  \int_{A^{\rm{a}}} \cfrac{\Delta M_z \,z}{I_{zz}} \, dA^{\rm{a}} + \int_{A^{\parallel}} \underbrace{\sigma_{zx} \left( x,y\right)}_{\rm{Als} \, \sigma_{zx} \left( x,y\right) = \sigma_{zx,\rm{gem}} \, \text{kan} \, \rm{deze} \, \rm{uit} \, \rm{de} \, \rm{integraal} \, \rm{worden} \, \rm{gehaald} }  \, dA^{\parallel} &= 0 \\
 \cfrac{\Delta M_z}{I_{zz}} \int_{A^{\rm{a}}} z \, dA^{\rm{a}} + \sigma_{zx,\rm{gem}} \int_{A^{\parallel}} \, dA^{\parallel} &= 0 \\
@@ -224,6 +225,12 @@ $$
 \sigma_{zx,\rm{gem}} &= -\cfrac{V_z \, S_{z}^{\rm{a}}}{b \, I_{zz}}
 \end{align*}
 $$
+
+:::{note}
+
+Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolische waarde. Er werken drukspanningen op het afschuivende deel, maar in de krachtenevenwicht zijn trekspanningen aangenomen. In de vergelijking $\cfrac{M_z \, z}{I_{zz}}$ is de waarde van $z$ negatief, waardoor de normaalspanningen op het afschuivende deel dus drukspanningen zijn. Die komen dus overeenkomen met het [figuur](afschuivend-2).
+
+:::
 
 ::::::
 
@@ -448,10 +455,14 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
 
     :::{grid-item-card} Schuifspanningen in het $y,z$-vlak
 
-    ```{figure} ./instructie_data/2d_spanningen_yz.svg
+    ```{figure-start} ./instructie_data/2d_spanningen_yz.svg
     :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
     :number:
+    ```
+    Positieve doorsnede
+
+    ```{figure-end}
     ```
 
     Merk op dat de schuifspanningen op de langsoppervlakte van het afgeschoven deel in dit vlak niet zichtbaar zijn omdat ze het scherm in gaan.

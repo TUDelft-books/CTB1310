@@ -8,7 +8,7 @@
 
 	<style type="text/css">
 	<![CDATA[
-		.st1 {marker-start:url(#mrkr5-6);stroke:#31859b;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:0.5;stroke-width:0.75}
+		.st1 {marker-end:url(#mrkr5-6);stroke:#31859b;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:0.5;stroke-width:0.75}
 		.st2 {fill:#31859b;fill-opacity:0.5;stroke:#31859b;stroke-opacity:0.5;stroke-width:0.34246575342466}
 		.st3 {stroke:#31859b;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
 		.st4 {stroke:#31859b;stroke-linecap:round;stroke-linejoin:round;stroke-opacity:0.5;stroke-width:0.75}
@@ -20,7 +20,7 @@
 		.st10 {fill:#a5a5a5;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
 		.st11 {marker-end:url(#mrkr5-45);stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
 		.st12 {fill:#000000;fill-opacity:1;stroke:#000000;stroke-opacity:1;stroke-width:0.22935779816514}
-		.st13 {marker-start:url(#mrkr5-97);stroke:#31859b;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st13 {marker-end:url(#mrkr5-97);stroke:#31859b;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
 		.st14 {fill:#31859b;fill-opacity:1;stroke:#31859b;stroke-opacity:1;stroke-width:0.34246575342466}
 		.st15 {baseline-shift:-32.4941%;font-size:0.649882em}
 		.st16 {font-size:1em;font-style:normal}
@@ -37,17 +37,17 @@
 		<g id="lend5">
 			<path d="M 2 1 L 0 0 L 1.98117 -0.993387 C 1.67173 -0.364515 1.67301 0.372641 1.98465 1.00043 " style="stroke:none"/>
 		</g>
-		<marker id="mrkr5-6" class="st2" v:arrowType="5" v:arrowSize="0" v:setback="4.63" refX="4.63" orient="auto"
+		<marker id="mrkr5-6" class="st2" v:arrowType="5" v:arrowSize="0" v:setback="5.11" refX="-5.11" orient="auto"
 				markerUnits="strokeWidth" overflow="visible">
-			<use xlink:href="#lend5" transform="scale(2.92) "/>
+			<use xlink:href="#lend5" transform="scale(-2.92,-2.92) "/>
 		</marker>
 		<marker id="mrkr5-45" class="st12" v:arrowType="5" v:arrowSize="2" v:setback="7.63" refX="-7.63" orient="auto"
 				markerUnits="strokeWidth" overflow="visible">
 			<use xlink:href="#lend5" transform="scale(-4.36,-4.36) "/>
 		</marker>
-		<marker id="mrkr5-97" class="st14" v:arrowType="5" v:arrowSize="0" v:setback="4.63" refX="4.63" orient="auto"
+		<marker id="mrkr5-97" class="st14" v:arrowType="5" v:arrowSize="0" v:setback="5.11" refX="-5.11" orient="auto"
 				markerUnits="strokeWidth" overflow="visible">
-			<use xlink:href="#lend5" transform="scale(2.92) "/>
+			<use xlink:href="#lend5" transform="scale(-2.92,-2.92) "/>
 		</marker>
 		<g id="lend4">
 			<path d="M 2 1 L 0 0 L 2 -1 L 2 1 " style="stroke:none"/>
@@ -67,7 +67,7 @@
 				v:shadowOffsetY="-8.50394"/>
 		<g id="shape2222-1" v:mID="2222" v:groupContext="shape" transform="translate(159.115,-101.288)">
 			<title>Spanning.2222</title>
-			<path d="M3.47 144.26 L3.83 144.26 L21.26 144.26" class="st1"/>
+			<path d="M0 144.26 L17.43 144.26" class="st1"/>
 		</g>
 		<g id="shape2220-7" v:mID="2220" v:groupContext="shape" transform="translate(127.934,-90.6415)">
 			<title>Blad.2220</title>
@@ -79,7 +79,7 @@
 		</g>
 		<g id="shape2205-13" v:mID="2205" v:groupContext="shape" transform="translate(-30.5004,27.6659) rotate(-90)">
 			<title>Spanning.2205</title>
-			<path d="M3.47 144.26 L3.83 144.26 L21.26 144.26" class="st1"/>
+			<path d="M0 144.26 L17.43 144.26" class="st1"/>
 		</g>
 		<g id="shape2204-18" v:mID="2204" v:groupContext="shape" transform="translate(-13.0993,-67.3142) rotate(-26.5651)">
 			<title>Blad.2204</title>
@@ -144,11 +144,11 @@
 		</g>
 		<g id="shape2099-58" v:mID="2099" v:groupContext="shape" transform="translate(-73.0201,55.3036) rotate(-90)">
 			<title>Spanning.2099</title>
-			<path d="M3.47 144.26 L3.83 144.26 L21.26 144.26" class="st1"/>
+			<path d="M0 144.26 L17.43 144.26" class="st1"/>
 		</g>
 		<g id="shape2100-63" v:mID="2100" v:groupContext="shape" transform="translate(300.542,34.0438) rotate(90)">
 			<title>Spanning.2100</title>
-			<path d="M3.47 144.26 L3.83 144.26 L21.26 144.26" class="st1"/>
+			<path d="M0 144.26 L17.43 144.26" class="st1"/>
 		</g>
 		<g id="shape2101-68" v:mID="2101" v:groupContext="shape" transform="translate(49.9813,-85.4144)">
 			<title>Blad.2101</title>
@@ -184,7 +184,7 @@
 		</g>
 		<g id="shape2111-92" v:mID="2111" v:groupContext="shape" transform="translate(92.2175,-74.6427)">
 			<title>Spanning.2111</title>
-			<path d="M3.47 144.26 L3.83 144.26 L14.17 144.26" class="st13"/>
+			<path d="M0 144.26 L10.34 144.26" class="st13"/>
 		</g>
 		<g id="shape2132-98" v:mID="2132" v:groupContext="shape" transform="translate(184.627,-71.2411)">
 			<title>Blad.2132</title>
@@ -246,7 +246,7 @@
 		</g>
 		<g id="shape2179-142" v:mID="2179" v:groupContext="shape" transform="translate(343.061,4.98871) rotate(90)">
 			<title>Spanning.2179</title>
-			<path d="M3.47 144.26 L3.83 144.26 L21.26 144.26" class="st1"/>
+			<path d="M0 144.26 L17.43 144.26" class="st1"/>
 		</g>
 		<g id="shape2187-147" v:mID="2187" v:groupContext="shape" transform="translate(62.0856,9.6804) rotate(-33.6901)">
 			<title>Blad.2187</title>
@@ -308,7 +308,7 @@
 		</g>
 		<g id="shape2112-190" v:mID="2112" v:groupContext="shape" transform="translate(114.895,-74.6427) rotate(0.000131508)">
 			<title>Spanning.2112</title>
-			<path d="M3.47 144.26 L3.83 144.26 L22.68 144.26" class="st13"/>
+			<path d="M0 144.26 L18.84 144.26" class="st13"/>
 		</g>
 		<g id="shape4111-195" v:mID="4111" v:groupContext="shape" transform="translate(191.457,208.777) rotate(146.31)">
 			<title>Blad.4111</title>

@@ -17,6 +17,7 @@ parts:
     - file: shear_rect/voorbeeld.md
     - file: shear_rect/extra_instructie.md
     - file: shear_rect/lesoefening1.md
+    - file: shear_rect/lesoefening0.md
     - file: shear_rect/lesoefening2.md
     - file: shear_rect/COZ1.md
     - file: shear_rect/COZ2.md

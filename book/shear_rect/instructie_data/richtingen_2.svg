@@ -2,8 +2,8 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <!-- Gegenereerd door Microsoft Visio, SVG Export richtingen_2.svg Pagina-1 -->
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
-		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="4.04377in" height="2.37908in"
-		viewBox="0 0 291.152 171.293" xml:space="preserve" color-interpolation-filters="sRGB" class="st11">
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="3.84692in" height="2.37908in"
+		viewBox="0 0 276.978 171.293" xml:space="preserve" color-interpolation-filters="sRGB" class="st11">
 	<v:documentProperties v:langID="1043" v:metric="true" v:viewMarkup="false"/>
 
 	<style type="text/css">
@@ -53,13 +53,13 @@
 				<rect x="0" y="157.12" width="14.1732" height="14.1732" class="st3"/>
 				<text x="4.75" y="167.81" class="st4" v:langID="1043"><v:paragraph v:horizAlign="1"/><v:tabList/>z</text>			</g>
 		</g>
-		<g id="group1244-12" transform="translate(255.493,-92.3513)" v:mID="1244" v:groupContext="group">
+		<g id="group1244-12" transform="translate(241.32,-92.3513)" v:mID="1244" v:groupContext="group">
 			<title>x-as.1244</title>
 			<g id="shape1245-13" v:mID="1245" v:groupContext="shape" transform="translate(-1.95784E-12,-14.1732)">
 				<title>Blad.1245</title>
 				<path d="M0 171.29 L22.62 171.29" class="st1"/>
 			</g>
-			<g id="shape1246-18" v:mID="1246" v:groupContext="shape" transform="translate(14.1732,2.84217E-14)">
+			<g id="shape1246-18" v:mID="1246" v:groupContext="shape" transform="translate(14.1732,0)">
 				<title>Blad.1246</title>
 				<desc>x</desc>
 				<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
@@ -71,11 +71,11 @@
 			<title>Spanning.1247</title>
 			<path d="M3.47 171.29 L3.83 171.29 L11.34 171.29" class="st5"/>
 		</g>
-		<g id="shape1249-27" v:mID="1249" v:groupContext="shape" transform="translate(201.136,105.497) rotate(126.87)">
+		<g id="shape1249-27" v:mID="1249" v:groupContext="shape" transform="translate(54.7326,24.041) rotate(-53.1301)">
 			<title>Blad.1249</title>
 			<path d="M0 162.37 C11.34 168.04 48.19 179.38 70.87 162.37" class="st7"/>
 		</g>
-		<g id="shape1250-30" v:mID="1250" v:groupContext="shape" transform="translate(201.136,24.041) rotate(53.1301) scale(-1,1)">
+		<g id="shape1250-30" v:mID="1250" v:groupContext="shape" transform="translate(54.7326,105.497) rotate(53.1301) scale(1,-1)">
 			<title>Blad.1250</title>
 			<path d="M0 162.37 C11.34 168.04 48.19 179.38 70.87 162.37" class="st7"/>
 		</g>
@@ -99,7 +99,7 @@
 			<title>Spanning.1255</title>
 			<path d="M3.47 171.29 L3.83 171.29 L11.34 171.29" class="st5"/>
 		</g>
-		<g id="shape1256-58" v:mID="1256" v:groupContext="shape" transform="translate(78.0044,128.026) rotate(41.6335) scale(1,-1)">
+		<g id="shape1256-58" v:mID="1256" v:groupContext="shape" transform="translate(177.864,1.51139) rotate(41.6335) scale(-1,1)">
 			<title>Blad.1256</title>
 			<path d="M0 160.49 C13.65 166.16 66.5 181.67 85.33 160.49" class="st7"/>
 		</g>
@@ -119,7 +119,7 @@
 			<title>Spanning.1261</title>
 			<path d="M3.47 171.29 L3.83 171.29 L17.01 171.29" class="st5"/>
 		</g>
-		<g id="shape1262-81" v:mID="1262" v:groupContext="shape" transform="translate(212.973,-149.044)">
+		<g id="shape1262-81" v:mID="1262" v:groupContext="shape" transform="translate(207.304,-149.044)">
 			<title>Blad.1262</title>
 			<desc>τ(z)rechts</desc>
 			<v:textBlock v:margins="rect(4,4,4,4)" v:tabSpace="42.5197"/>
@@ -131,7 +131,7 @@
 			<title>Blad.1281</title>
 			<path d="M113.39 57.91 L113.39 171.29 L0 171.29 L0 57.91 L113.39 57.91 Z" class="st10"/>
 		</g>
-		<g id="shape1287-89" v:mID="1287" v:groupContext="shape" transform="translate(78.0044,1.51139) rotate(-41.6335)">
+		<g id="shape1287-89" v:mID="1287" v:groupContext="shape" transform="translate(177.864,128.026) rotate(138.366)">
 			<title>Blad.1287</title>
 			<path d="M0 160.49 C13.65 166.16 66.5 181.67 85.33 160.49" class="st7"/>
 		</g>

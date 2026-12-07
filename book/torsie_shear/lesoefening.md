@@ -9,7 +9,6 @@ Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CTS
 
 # Begeleide oefening 1
 
-
 Gegeven is de volgende constructie en doorsnede in $\rm{D}$. Het is een versimpeld model van de [Prinses Amaliabrug, een fietsbrug in Dordrecht](https://www.ad.nl/dordrecht/zes-tips-om-het-hoofd-koel-te-houden~a2c4481b5/).
 
 ::::{grid} 2
