@@ -26,6 +26,7 @@ Welk vrijlichaamsschema is correct?
 :align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
 :number:
+:class: no-zoomies
 ```
 
 [ ] ```{figure} ./lesoefening0/Vz_2.svg
@@ -33,6 +34,7 @@ Welk vrijlichaamsschema is correct?
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
 :number:
 :name: Vz_2
+:class: no-zoomies
 ```
 > Is dit vrijlichaamsschema in evenwicht?
 ---
