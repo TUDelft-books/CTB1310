@@ -46,6 +46,15 @@ Teken de schuifspanningsverdeling op een negatieve snede net links van $\rm{C}$.
 
 ::::
 
+
+
+::::{admonition} Opgave
+:class: exercise
+
+Bepaal de maximale schuifspanning in de balk.
+
+::::
+
 % solution_start
 
 ::::{admonition} Uitwerking
@@ -64,21 +73,3 @@ Teken de schuifspanningsverdeling op een negatieve snede net links van $\rm{C}$.
 
 % solution_end
 
-
-::::{admonition} Opgave
-:class: exercise
-
-Bepaal de maximale schuifspanning in de balk.
-
-::::
-
-% solution_start
-
-::::{admonition} Uitwerking
-:class: solution, dropdown
-
-...
-
-::::
-
-% solution_end
