@@ -87,6 +87,7 @@ sphinx:                                              # Options passed on to the 
     git_last_updated_timezone: 'Europe/Amsterdam'    # Sets local timezone for last updated date, otherwise uses local time zone of build, configuration part of Sphinx-Last-Updated-by-Git (https://github.com/TeachBooks/sphinx-last-updated-by-git)
     git_author_aliases:
       ioskam: Iris Oskam
+      QuirijnS: Quirijn Stegers
     git_author_exclude:
       - 'github-actions[bot]'
       - 'Lanliss'
