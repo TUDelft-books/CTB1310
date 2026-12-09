@@ -71,7 +71,7 @@ $$Oplegreacties $$
 $$A_v = 58,67 $$
 $$B_v = 58,67 $$
 $$C_v = -29,34 $$
-$$\text{C links doorsnijden. richt zich omlaag, dus de spanning links naast C richt zich omhoog (evenwicht).}$$
+$$\text{C links doorsnijden.Cv richt zich omlaag, dus de spanning links naast C richt zich omhoog (evenwicht).}$$
 $$\text{De dwarskracht links van C is gelijk aan Cv. }$$
 
 $$I_{zz} = \frac{1}{12} \cdot 120 \cdot 275^3 = 207968750 \, \rm{mm}^4$$
