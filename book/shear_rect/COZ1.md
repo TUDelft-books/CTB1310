@@ -66,15 +66,15 @@ Bepaal de maximale schuifspanning in de balk.
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_schuif_1
 ```
-$$I_{zz} = \frac{1}{12} \cdot 120 \cdot 275^3 = 207.968.750 \text{ mm}^4$$
+$$I_{zz} = \frac{1}{12} \cdot 120 \cdot 275^3 = 207,968,750 \, \rm{mm}^4$$
 
-$$V = -29\frac{1}{3}\text{ kN} \approx -29,3334\text{ kN}$$
+$$V = -29.\bar{3} \, \rm{kN}$$
 
-$$b = 120\text{ mm}$$
+$$b = 120\, \rm{mm}$$
 
-$$S_z^a = 120 \cdot 143,75 \cdot 68,75 = 1.134.375 \text{ mm}^3$$
+$$S_z^a = 120 \cdot 143.75 \cdot 68.75 = 1,134,375 \, \rm{mm}^3$$
 
-$$\tau = \frac{V_z \cdot S_z^a}{b \cdot I_{zz}} = \frac{29.3334 \cdot 1.134.375}{120 \cdot 207.968.750} = 1,333\text{ MPa}$$
+$$\tau = \frac{V_z \cdot S_z^a}{b \cdot I_{zz}} = \frac{29.\bar{3} \cdot 1,134,375}{120 \cdot 207,968,750} = 1.333\, \rm{MPa}$$
 ...
 
 ::::
