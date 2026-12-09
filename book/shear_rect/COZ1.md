@@ -60,29 +60,30 @@ Bepaal de maximale schuifspanning in de balk.
 ::::{admonition} Uitwerking
 :class: solution, dropdown
 
+Oplegreacties:
+
+- $A_{\rm{v}} = 58.67 $ (↑)
+- $B_{\rm{v}} = 58.67 $ (↑)
+- $C_{\rm{v}} = 29.34 $ (↓)
+
+De dwarskracht net links van $\rm{C}$ is gelijk aan $C_{\rm{v}}$, met dit vervormingsteken: $\positiveshear$
+
+$$I_{zz} = \frac{1}{12} \cdot 120 \cdot 275^3 = 207968750 \ \rm{mm}^4$$
+
+$$b = 120 \ \rm{mm}$$
+
+$$S_z^a = 120 \cdot 137.5 \cdot 68.75 = 1134375 \ \rm{mm}^3$$
+
+$$\tau = \frac{V_z \cdot S_z^a}{b \cdot I_{zz}} = \frac{29.334 \cdot 1134375}{120 \cdot 207968750} = 1.333\ \rm{MPa}$$
+
+Omdat $V$ omhoog gaat gaat de spanning ook omhoog:
+
 ```{figure} ./COZ1_data/spanningen.svg
 :align: center
 :number:
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_schuif_1
 ```
-
-$$Oplegreacties $$
-$$A_v = 58,67 $$
-$$B_v = 58,67 $$
-$$C_v = -29,34 $$
-$$\text{C links doorsnijden.Cv richt zich omlaag, dus de spanning links naast C richt zich omhoog (evenwicht).}$$
-$$\text{De dwarskracht links van C is gelijk aan Cv. }$$
-$$I_{zz} = \frac{1}{12} \cdot 120 \cdot 275^3 = 207968750 \ \rm{mm}^4$$
-
-$$V = -29.334 \ \rm{kN}$$
-
-$$b = 120\ \rm{mm}$$
-
-$$S_z^a = 120 \cdot 137.5 \cdot 68.75 = 1134375 \ \rm{mm}^3$$
-
-$$\tau = \frac{V_z \cdot S_z^a}{b \cdot I_{zz}} = \frac{29.334 \cdot 1134375}{120 \cdot 207968750} = 1.333\ \rm{MPa}$$
-...
 
 ::::
 
