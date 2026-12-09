@@ -51,8 +51,40 @@ Bepaal de minimaal benodigde balkbreedte $b$ zodat de maximale schuifspanning in
 ::::{admonition} Uitwerking
 :class: solution, dropdown
 
-...
+Oplegreacties:
+
+- $A_{\rm{v}} = 13,5 $ (↑)
+- $B_{\rm{v}} = 40,5 $ (↑)
+
+De maximale spanning bevindt zich op de locatie met de maximale dwarskracht.
+Om de maximale dwarskracht te bepalen, tekenen we een dwarskrachtenlijn.
+
+```{figure} ./COZ2_data/Dwarskrachten.svg
+:align: center
+:number:
+:figclass: sticky-margin
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_shear_rect
+```
+De maximale dwarskracht blijkt gelijk te zijn aan:
+$$V_m = 22.5kN $$
+
+Er geldt als eis: 
+
+$$\tau < 0.6$$
+
+Hieruit volgt: 
+
+$$\tau_{\max} = \frac{\left|V_z \cdot b \cdot \frac{1}{2}h \cdot \frac{1}{4}h\right|}{b \cdot \frac{1}{12}bh^3} = 0.6$$
+
+B wegstrepen en vereenvoudigen: 
+
+$$\tau_{\max} = \frac{V_z \cdot \frac{1}{8}h^2}{\frac{1}{12}bh^3} = \frac{3|V_z|}{2bh} $$
+
+$$\frac{3|V_z|}{2bh} = 0.6$$
+$$b = \frac{3|V_z|}{2h \cdot \tau_{\max}}$$
+$$b = \frac{3 \cdot 22500}{2 \cdot 450 \cdot 0.6} = 125$$
 
 ::::
 
 % solution_end
+
