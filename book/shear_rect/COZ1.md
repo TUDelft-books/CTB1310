@@ -66,6 +66,14 @@ Bepaal de maximale schuifspanning in de balk.
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_schuif_1
 ```
+
+$$Oplegreacties
+$$A_v = 58,67
+$$B_v = 58,67
+$$C_v = -29,34
+$$C links doorsnijden. C richt zich omlaag, dus de spanning links naast C richt zich omhoog (evenwicht). 
+$$De dwarskracht links van C is gelijk aan C_v. 
+
 $$I_{zz} = \frac{1}{12} \cdot 120 \cdot 275^3 = 207968750 \, \rm{mm}^4$$
 
 $$V = -29.\bar{3} \, \rm{kN}$$
