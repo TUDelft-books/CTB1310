@@ -81,7 +81,6 @@ Omdat $V$ omhoog gaat gaat de spanning ook omhoog:
 ```{figure} ./COZ1_data/spanningen.svg
 :align: center
 :number:
-:figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_schuif_1
 ```
 
