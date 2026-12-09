@@ -82,7 +82,7 @@ $$b = 120\, \rm{mm}$$
 
 $$S_z^a = 120 \cdot 137.5 \cdot 68.75 = 1134375 \, \rm{mm}^3$$
 
-$$\tau = \frac{V_z \cdot S_z^a}{b \cdot I_{zz}} = \frac{29.\bar{3} \cdot 1134375}{120 \cdot 207968750} = 1.333\, \rm{MPa}$$
+$$\tau = \frac{V_z \cdot S_z^a}{b \cdot I_{zz}} = \frac{29.\bar{3} \cdot 1134375}{120 \cdot 207968750} = 1.333\ \rm{MPa}$$
 ...
 
 ::::
