@@ -70,7 +70,7 @@ $$V_m = 22.5kN $$
 
 Er geldt als eis: 
 
-$$\tau < 0.6MPa$$
+$$\tau \le 0.6\text{ MPa}$$
 
 Hieruit volgt: 
 
