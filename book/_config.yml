@@ -91,7 +91,7 @@ sphinx:                                              # Options passed on to the 
     git_author_exclude:
       - 'github-actions[bot]'
       - 'Lanliss'
-    git_exclude_commits: []
+    git_exclude_commits: ['07871015722ce86279d679c71d11026da8586d10']
     myst_links_external_new_tab: true
     metadata_figure_settings:
       source:
