@@ -70,7 +70,7 @@ $$V_m = 22.5kN $$
 
 Er geldt als eis: 
 
-$$\tau < 0.6$$
+$$\tau < 0.6MPa$$
 
 Hieruit volgt: 
 
@@ -82,7 +82,7 @@ $$\tau_{\max} = \frac{V_z \cdot \frac{1}{8}h^2}{\frac{1}{12}bh^3} = \frac{3|V_z|
 
 $$\frac{3|V_z|}{2bh} = 0.6$$
 $$b = \frac{3|V_z|}{2h \cdot \tau_{\max}}$$
-$$b = \frac{3 \cdot 22500}{2 \cdot 450 \cdot 0.6} = 125$$
+$$b = \frac{3 \cdot 22500}{2 \cdot 450 \cdot 0.6} = 125 mm$$
 
 ::::
 
