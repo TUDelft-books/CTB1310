@@ -53,8 +53,8 @@ Bepaal de minimaal benodigde balkbreedte $b$ zodat de maximale schuifspanning in
 
 Oplegreacties:
 
-- $A_{\rm{v}} = 13,5 $ (↑)
-- $B_{\rm{v}} = 40,5 $ (↑)
+- $A_{\rm{v}} = 13.5 \, \rm{kN} $ (↑)
+- $B_{\rm{v}} = 40.5 \, \rm{kN} $ (↑)
 
 De maximale spanning bevindt zich op de locatie met de maximale dwarskracht.
 Om de maximale dwarskracht te bepalen, tekenen we een dwarskrachtenlijn.
@@ -66,6 +66,7 @@ Om de maximale dwarskracht te bepalen, tekenen we een dwarskrachtenlijn.
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_shear_rect
 ```
 De maximale dwarskracht blijkt gelijk te zijn aan:
+
 $$V_m = 22.5kN $$
 
 Er geldt als eis: 
@@ -74,15 +75,15 @@ $$\tau \le 0.6\text{ MPa}$$
 
 Hieruit volgt: 
 
-$$\tau_{\max} = \frac{\left|V_z \cdot b \cdot \frac{1}{2}h \cdot \frac{1}{4}h\right|}{b \cdot \frac{1}{12}bh^3} = 0.6$$
+$$ \begin{align*}
+\cfrac{\left|V_z \cdot \cancel{b} \cdot \frac{1}{2}h \cdot \frac{1}{4}h\right|}{\cancel{b} \cdot \frac{1}{12}bh^3} &\le 0.6 \\
+\cfrac{V_z \cdot \frac{1}{8}h^2}{\frac{1}{12}bh^3} &\le 0.6 \\
+\cfrac{3|V_z|}{2bh} &\le 0.6 \\
+b &\ge \cfrac{3|V_z|}{2h \cdot 0.6} \\
+b &\ge \frac{3 \cdot 22500}{2 \cdot 450 \cdot 0.6} \\
+b &\ge 125 \, \rm{mm}
+\end{align*} $$
 
-B wegstrepen en vereenvoudigen: 
-
-$$\tau_{\max} = \frac{V_z \cdot \frac{1}{8}h^2}{\frac{1}{12}bh^3} = \frac{3|V_z|}{2bh} $$
-
-$$\frac{3|V_z|}{2bh} = 0.6$$
-$$b = \frac{3|V_z|}{2h \cdot \tau_{\max}}$$
-$$b = \frac{3 \cdot 22500}{2 \cdot 450 \cdot 0.6} = 125 mm$$
 
 ::::
 
