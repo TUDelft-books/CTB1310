@@ -15,6 +15,7 @@ sphinx:                                              # Options passed on to the 
     redirect_nav: _ext/
     html_linkcheck: _ext/
     changelog_notifications: _ext/
+    singlehtml_handlers: _ext/
   config:
     language: nl                                     # Set language to Dutch
     redirects:
@@ -97,6 +98,27 @@ sphinx:                                              # Options passed on to the 
       source:
         warn_missing: true
     sd_card_legacy_separators: false
+    ub_directive_presets:
+      opgave:
+        base: admonition
+        argument: Opgave
+        append_options:
+          class: exercise
+      uitwerking:
+        base: admonition
+        argument: Uitwerking
+        append_options:
+          class: solution dropdown
+      stappenplan:
+        base: admonition
+        argument: Stappenplan
+        append_options:
+          class: algorithm
+      volledige-afleiding:
+        base: admonition
+        argument: Volledige afleiding
+        append_options:
+          class: proposition dropdown
     todo_include_todos: true                         # Enables to dos in documentation, configuration part of sphinx.ext.todo (https://www.sphinx-doc.org/en/master/usage/extensions/todo.html)
     myst_enable_extensions:                          # Sets extensions to enable in the myst parser, configuration part of MyST parser (https://myst-parser.readthedocs.io/en/latest/syntax/optional.html)
       - attrs_block
@@ -129,6 +151,7 @@ sphinx:                                              # Options passed on to the 
     - sphinx_tudelft_theme
     - sphinx_reredirects
     - teachbooks_katex
+    - sphinx_ub_directives
 
 teachbooks:
   attribution_color: attributiongrey

@@ -46,8 +46,7 @@ number:
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Optie 3 is correct:
 
@@ -69,8 +68,7 @@ Wat weet je over de vorm van de wringende momentenlijn.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De wringende momentenlijn verloopt tussen de punten $\rm{A}$ en $\rm{B}$, $\rm{B}$ en $\rm{C}$ *linear*: de constante verdeelde belasting treedt op naast het dwarskrachtencentrum, dus dat zorgt voor een lineair verlopende wringende momentenlijn.
 
@@ -94,8 +92,7 @@ Bepaal de wringend momentenlijn.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Het wringend moment halverwege $\rm{C}$ en $\rm{B}$:
 

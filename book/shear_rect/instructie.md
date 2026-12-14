@@ -207,8 +207,7 @@ Met:
 De formule wordt ook wel eens gepresenteerd zonder $b$: $s = -\cfrac{V_{z} \, S_{z}^{\rm{a}} }{I_{zz}}$. $s$ is dan de schuifstroom per eenheid van lengte.
 :::
 
-::::::{admonition} Volledige afleiding
-:class: proposition, dropdown
+::::::{volledige-afleiding}
 :name: afleiding
 
 $$
@@ -491,8 +490,7 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
     :number:
     ```
 
-    ::::::{admonition} Volledige afleiding
-    :class: proposition, dropdown
+    ::::::{volledige-afleiding}
 
     Om het schuifspanningsverloop te bepalen, kunnen we de formule voor de gemiddelde schuifspanning herschrijven door het statisch moment uit te werken voor een constante breedte:
 
@@ -547,8 +545,7 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
 
 Nu we het model vastgesteld hebben, kunnen we de volgende aanpak beschrijven voor het bepalen van het schuifspanningsverloop in een doorsnede:
 
-::::::{admonition} Stappenplan
-:class: algorithm
+::::::{stappenplan}
 
 1. Bereken de dwarskracht: Bereken de snedekracht $V_z$ in de doorsnede.
 2. Bepaal de schuifspanning op een aantal karakteristieke afschuivende delen: Neem een aantal karakteristieke afschuivende delen waarin de schuifspanningen constant zijn en bepaal de schuifspanningen op deze delen. Het afschuivende deel door het normaalkrachtencentrum geeft de maximale schuifspanning en er zijn geen schuifspanningen op vrije oppervlaktes. De schuifspanningen kunnen berekend worden met $ \left| \tau_{\rm{gem}} \right|  = \cfrac{ \left| V_{z} \, S_{z}^{\rm{a}} \right|}{b  \, I_{zz}}$. Hierin is:

@@ -59,8 +59,7 @@ Waarvoor de wringspanningen ten gevolge van verwringing gevraagd zijn net rechts
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ...
 
@@ -127,8 +126,7 @@ Bepaal de oplegreacties.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ...
 
@@ -148,8 +146,7 @@ Bepaal de snedekrachten.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ...
 
@@ -167,8 +164,7 @@ Bepaal de snedekrachten.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ...
 
@@ -186,8 +182,7 @@ Bepaal de snedekrachten.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ...
 

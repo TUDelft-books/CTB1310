@@ -81,8 +81,7 @@ Bepaal de doorsnedegrootheden
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Voor de oppervlakte van de dikwandige ring geldt de volgende formule:
 
@@ -132,8 +131,7 @@ Voorbeeld van een hoek van $-\cfrac{\pi}{4}$.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ...
 
@@ -153,8 +151,7 @@ Bepaal de maximale schuifspanning
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De maximale schuifspanning bevindt zich ter hoogte van het normaalkrachtcentrum in $\rm{z} = 0$.
 
@@ -201,8 +198,7 @@ Waar is de schuifspanning de helft van de maximale waarde uitgedrukt als hoek va
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 We willen de hoek $\alpha$ vinden uit de formule van het statisch moment waarbij de schuifspanning precies gehalveerd is ten opzichte van de maximale schuifspanning. 
 

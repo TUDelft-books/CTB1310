@@ -38,8 +38,7 @@ Gegeven zijn zes mogelijke schuifspanningsverdelingen.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Variant 6 is correct. De dwarskracht werkt in z-richting, dus linear schuifsspanning verloop in y-richting en parabolisch in z-richting. $S_{z}^{\rm{a}}$ is nul voor een snede bij $y=0$ onderin en boven het profiel. De schuifspanning is maximaal ter hoogte van $\rm{N.C.}$
 
@@ -59,8 +58,7 @@ Bepaal de doorsnedegrootheden
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Voor de $I_{zz}$ berekening zijn de schuine delen berekend als trapezium. De lengte in $y$-richting voor de berekening van het eigen traagheidsmoment is dan $7 \cdot \sqrt{10}/3$, zoals wordt uitgelegd met de onderstaande afbeelding:
 
@@ -96,8 +94,7 @@ Bepaal de maximale schuifspanning in de bovenflens, onderflens en het lijf.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Voor de bovenflens geldt:
 

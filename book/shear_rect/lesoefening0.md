@@ -2,9 +2,7 @@
 
 In deze oefening duiken we dieper in de afleiding van het model voor schuifspanningen.
 
-:::::{admonition} Opgave
-:class: exercise
-
+:::::{opgave}
 In de afleiding van het model voor schuifspanningen is er geen verdeelde belasting meegenomen op het infinitesimaal stukje balk. Stel dat is wel zo:
 
 ```{figure} ./lesoefening0/wel_q.svg
@@ -145,9 +143,7 @@ Welk van de volgende is/zijn **geen** aanname(s) die gedaan voor de geldigheid v
 
 ::::
 
-:::::{admonition} Opgave
-:class: exercise
-
+:::::{opgave}
 Stel het assenstelsel wordt $90 \degree$ gedraaid om de $x$-as:
 
 ```{figure} ./lesoefening0/y-richting.svg

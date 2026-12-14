@@ -50,8 +50,7 @@ De dwarskracht net rechts van $\rm{B}$ is {gap} $\rm{kN}$
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Er kan een snede net rechts van $\rm{B}$ worden gemaakt:
 
@@ -93,8 +92,7 @@ De maximale schuifspanning op een negatieve doorsnede net rechts van $\rm{B}$ is
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De maximale schuifspanning vindt plaats ter hoogte van het normaalkrachtencentrum. Dat geeft dit afschuivende deel:
 
@@ -165,8 +163,7 @@ Waar is de absolute schuifspanning maximaal?
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De dwarskracht is de enige parameter voor de schuifspanning die verandert over de lengte van de constructie, dus waar deze het grootst is zal de absolute schuifspanning maximaal zijn. 
 
@@ -202,8 +199,7 @@ De maximale absolute schuifspanning is {gap} $\rm{MPa}$
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De eerder berekende $S_{z}^{\rm{a}}$ en $I_{zz}$ kunnen worden gebruikt om de absolute maximale schuifspanning te vinden in de constructie.
 

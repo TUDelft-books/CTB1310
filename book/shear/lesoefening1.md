@@ -37,8 +37,7 @@ Bepaal de doorsnedegrootheden
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Om de oppervlakte van de doorsnede te bepalen knippen we doorsnede in verschillende stukjes op:
 
@@ -95,8 +94,7 @@ Bepaal de gemiddelde schuifspanning op het horizontale afschuifvlak op $\bar{z} 
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Om de gemiddelde schuifspanning voor een negatieve snede in $\rm{C}$ te kunnen bepalen hebben we eerst de dwarskracht in $\rm{C}$ nodig. Door het berekenen van de opleggingsreacties kan de dwarskracht in $\rm{C}$ worden bepaald:
 

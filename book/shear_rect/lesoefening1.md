@@ -54,8 +54,7 @@ Wat zijn de schuifspanningen op de volgende punten:
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Gevraagd is het schuifspanningsverloop op een negatieve snede in $\rm{D}$.
 

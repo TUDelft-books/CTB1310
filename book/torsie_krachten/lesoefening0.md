@@ -43,8 +43,7 @@ Bepaal de wringend momentenlijn.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Het wringend moment in deel $\rm{BC}$:
 

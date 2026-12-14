@@ -146,8 +146,7 @@ $ \bar z_{\rm{N.C.}} \, \rm{gehele} \, \rm{doorsnede} \approx $ {gap} $ \, \rm{m
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $$
 \begin{align*}
@@ -175,8 +174,7 @@ MAP[165;0.5]
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $$
 \begin{align*}
@@ -210,8 +208,7 @@ $ \sigma_{\rm{E}} \approx $ {gap} $ \, \rm{MPa} $
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $$
 \begin{align*}

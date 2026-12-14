@@ -183,8 +183,7 @@ $$
 
 ::::
 
-::::::{admonition} Volledige afleiding
-:class: notation, dropdown
+::::::{volledige-afleiding}
 
 Het polair traagheidsmoment voor een massieve cirkelvormige doorsnede met straal $R$ kunnen we afleiden door in polaire coördinaten te integreren:
 
@@ -250,8 +249,7 @@ $$
 
 Met voor $A_{\rm{m}}$ het oppervlakte dat wordt ingesloten door door hartlijn van de wanden.
 
-::::::{admonition} Volledige afleiding
-:class: notation, dropdown
+::::::{volledige-afleiding}
 
 Voor de volledige afleiding wordt verwezen naar hoofdstuk 6.3.1 van het boek Mechanica, spanningen, vervormingen en verplaatsingen {cite:p}`Hartsuijker2013`
 
@@ -346,8 +344,7 @@ De theorie en formule voor het wringtraagheidsmoment werkt ook voor gekromde wan
 
 De 'arm' in orde grootte $e_{\rm{m}}$ van de schuifspanningen in deze open dunwandige is vele malen kleiner dan de 'arm' in gesloten doorsnedes in ordegrootte $h$. Hierdoor zouden de spanningen veel groter moeten zijn om hetzelfde wringend moment te kunnen weerstaan. In de praktijk betekent dit dat open dunwandige doorsnedes veel minder goed in staat zijn om wringing te weerstaan dan gesloten dunwandige doorsnedes.
 
-::::::{admonition} Volledige afleiding
-:class: notation, dropdown
+::::::{volledige-afleiding}
 
 Voor de volledige afleiding wordt verwezen naar hoofdstuk 6.3.2 en 6.3.3 van het boek Mechanica, spanningen, vervormingen en verplaatsingen {cite:p}`Hartsuijker2013`
 
@@ -357,7 +354,7 @@ Voor de volledige afleiding wordt verwezen naar hoofdstuk 6.3.2 en 6.3.3 van het
 
 Daarmee kunnen we de volgende aanpak beschrijven voor het bepalen van het schuifspanningsverloop in een doorsnede ten gevolge van wringing:
 
-::::::{prf:algorithm} Bepalen schuifspanningsverloop in een doorsnede ten gevolge van wringing
+::::::{stappenplan}
 :nonumber: true
 
 1. Bereken het inwendig wringend moment $M_t$ in de doorsnede.

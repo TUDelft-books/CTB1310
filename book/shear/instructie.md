@@ -100,8 +100,7 @@ In onderstaande figuur zijn een aantal mogelijke afschuifvlakken getoond, altijd
 
 Voor verticale afschuifvlakken (in horizontale doorsnededelen) geldt dat de schuifspanningen linear verlopen over de 'hoogte' (in horizontale richting) van het constructiedeel, mits de breedte van het afschuifvlak constant blijft. Dit kan op vergelijkbare wijze worden afgeleid als het parabolisch verband wat werd gevonden voor horizontale afschuifvlakken in verticale delen.
 
-::::::{admonition} Volledige afleiding
-:class: notation, dropdown
+::::::{volledige-afleiding}
 
 Om het schuifspanningsverloop te bepalen, kunnen we de formule voor de gemiddelde schuifspanning herschrijven door het statisch moment uit te werken voor een constante breedte:
 

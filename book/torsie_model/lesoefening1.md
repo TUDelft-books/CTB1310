@@ -59,8 +59,7 @@ Bepaal de oplegreacties.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ...
 
@@ -80,8 +79,7 @@ Bepaal de oplegreacties.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ...
 
@@ -99,8 +97,7 @@ Bepaal de oplegreacties.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ...
 
@@ -120,8 +117,7 @@ Bereken de doorsnede als een ring, wat is het polair traagheidsmoment en de schu
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ...
 
@@ -142,8 +138,7 @@ Bereken de doorsnede als een dunwandige niet-ronde gesloten doorsnede (ook als i
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ...
 

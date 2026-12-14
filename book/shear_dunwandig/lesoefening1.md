@@ -32,8 +32,7 @@ Bepaal de snedekrachten in staaf $\rm{CD}$ net links van $\rm{D}$ volgens het as
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Som van de momenten om punt $\rm{A}$ geeft:
 
@@ -80,8 +79,7 @@ Bepaal de doorsnedegrootheden
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $$
 \begin{align*}
@@ -107,8 +105,7 @@ Bepaal de normaalspanning en schuifspanning op een positieve snede in staaf $\rm
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $$
 \begin{align*}

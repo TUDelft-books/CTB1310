@@ -39,8 +39,7 @@ Gegeven is de volgende constructie en doorsnede:
 ::::
 :::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{opgave}
 
 Bepaal de minimaal benodigde balkbreedte $b$ zodat de maximale schuifspanning in de balk niet groter is dan $0.6 \, \rm{MPa}$.
 
@@ -48,8 +47,7 @@ Bepaal de minimaal benodigde balkbreedte $b$ zodat de maximale schuifspanning in
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 ...
 

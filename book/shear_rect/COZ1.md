@@ -39,8 +39,7 @@ Gegeven is de volgende constructie en doorsnede:
 ::::
 :::::
 
-::::{admonition} Opgave
-:class: exercise
+::::{opgave}
 
 Teken de schuifspanningsverdeling op een negatieve snede net links van $\rm{C}$.
 
@@ -48,8 +47,7 @@ Teken de schuifspanningsverdeling op een negatieve snede net links van $\rm{C}$.
 
 
 
-::::{admonition} Opgave
-:class: exercise
+::::{opgave}
 
 Bepaal de maximale schuifspanning in de balk.
 
@@ -57,8 +55,7 @@ Bepaal de maximale schuifspanning in de balk.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Oplegreacties:
 
