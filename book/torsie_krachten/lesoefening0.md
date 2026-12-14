@@ -1,10 +1,6 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
-
+````{bronvermelding}
 Deze pagina is gebaseerd op de [kennisclip 'torsielijn' als onderdeel van het vak 'Constructieve Analyse 3' op de Hogeschool van Amsterdam](https://youtu.be/fqbObUeKPYk) {cite:p}`HvA_torsielijn`
 
-```
 ````
 
 # Begeleide oefening 1
@@ -32,7 +28,6 @@ number:
 Waarvan je de rest van de wringende momentenlijn gaat bepalen.
 
 :::::{exercise}
-:nonumber: true
 
 Bepaal de wringend momentenlijn.
 

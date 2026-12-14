@@ -6,18 +6,15 @@ De vorige keer hebben we gekeken naar [schuifspanningen in rechthoekige doorsned
 
 Onze schuifspanningsmodel is gebaseerd op een aantal aannames om van snedekrachten naar spanningen te komen. Een meer geavanceerde manier om spanningen in constructies te bepalen is met (complexe) elasticiteitstheorie. Vaak wordt die theorie opgelost met computersimulaties, waarmee spanningen op elk punt in de doorsnede kunnen worden bepaald. Deze simulaties kunnen de beperkingen van ons model bevestigen.
 
-:::::{prf:example}
-:nonumber: true
+:::::{example}
 
 Hieronder is een voorbeeld van simulatie getoond op basis van elasticiteitstheorie op doorsnedeniveau. De vectoren geven de richting aan van de schuifspanningen en de kleur en grootte de absolute waarde (donkerblauw lage waarde, donkerrood hoge waarde).
 
 ```{figure} ./instructie_data/RC-B_05_34.png
-:align: center
 :bib: IDEAStatiCa_shear_RCS
 :show: author, license, copyright, source
 :placement: caption
 :name: simulation_shear_stresses
-:number:
 ```
 :::::
 
@@ -29,43 +26,35 @@ Tijdens de afleiding van de schuifspanningsformule had ons model een aantal aann
 
 De eerdere aanname waarmee ons model alleen geldig is als de schuifspanningen evenredig verdeeld zijn over het afschuifvlak is voor niet-rechthoekige doorsnedes ook van belang vanwege de variatie in afschuivende delen. Voor elk afschuivend deel geldt dat het model alleen geldig is als de breedte van de het afschuivend deel veel kleiner is dan de hoogte van de afschuivend deel. Voor niet-rechthoekige doorsneden, die verschillende delen kunnen hebben met verschillende breedte-hoogte verhoudingen, kan deze aanname dus ook zorgen voor een ongeldig model voor een **deel** van de doorsnede. 
 
-:::::{prf:example}
-:nonumber: true
+:::::{example}
 
 In onderstaande doorsnede is het schuifspanningsmodel alleen geldig in het lijf.
 
 ```{figure} ./instructie_data/samengesteld.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 :::::
 
 De overgangen van verschillende delen van een doorsnede zijn echter ook problematisch. Uit elasticiteitstheorie blijkt namelijk dat bij overgangen in breedte de schuifspanningen niet meer evenredig verdeeld.
 
-:::::{prf:example}
-:nonumber: true
+:::::{example}
 
 De getoonde afschuifvlakken in onderstaande figuur zitten dicht bij een (plotselinge) overgang in de breedte van de doorsnede. De schuifspanningen zijn daar dus niet evenredig verdeeld.
 
 ```{figure} ./instructie_data/bsprong.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 :::::
 
 Daarnaast heeft de observatie dat de schuifspanningen dwars op de vrije randen van een doorsnede nul moeten zijn ook invloed op de geldigheid van ons model voor niet-rechthoekige doorsneden. Ons model geeft schuifspanning in de richting loodrecht op het afschuifvlak, maar als de randen van de doorsnede niet in diezelfde lopen loopt een component van de schuifspanning in de richting van de vrije rand. Die component moet daar nul zijn, wat niet gegarandeerd is met ons model.
 
-:::::{prf:example}
-:nonumber: true
+:::::{example}
 
 In onderstaande figuur kunnen de verticale spanningen niet matchen met de eis van nulspanningen loodrecht op de twee schuine vrije randen, waarmee het model dus ongeldig is.
 
 ```{figure} ./instructie_data/randen.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
 
 Links de schuifspanningen volgens ons model met horizontale afschuifvlakken, rechts nulspanningen getoond loodrecht op de vrije randen.
@@ -85,15 +74,12 @@ Als niet aan deze voorwaarden wordt voldaan zou wel een totale kracht kunnen wor
 
 Niet-rechthoekige doorsnedes zouden kunnen voldoen aan alle aannames, maar niet in de $y$- of $z$-richting. Als er een afschuifvlak wordt genomen dat niet loodrecht op de $z$-as staat, bijvoorbeeld een verticaal afschuifvlak in het $y,z$-vlak, dan kan ons schuifspanningsmodel ook worden toegepast. Net zoals voorheen moet het afschuifvlak loodrecht op de randen worden genomen. De schuifspanning die dan wordt berekend is de schuifspanning loodrecht op het snedevlak en evenwijdig aan de rand, maar dus niet per sé in de $z$-richting.
 
-:::::{prf:example}
-:nonumber: true
+:::::{example}
 
 In onderstaande figuur zijn een aantal mogelijke afschuifvlakken getoond, altijd loodrecht op de vrije randen van de doorsnede.
 
 ```{figure} ./instructie_data/nonz.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 :::::
@@ -119,60 +105,48 @@ Het statisch moment is dus niet afhankelijk van $z$, waarmee de spanning alleen 
 
 In plaats van $h \gg b$ geldt voor gekromde delen van de constructie dat $R \gg b$ moet gelden, met $R$ de straal van kromming van het gekromde deel.
 
-:::::{prf:example}
-:nonumber: true
+:::::{example}
 
 In onderstaande figuur is links de kromming te sterk om een evenredige schuifspanningsverdeling te garanderen, terwijl dat rechts wel het geval is.
 
 ```{figure} ./instructie_data/rondingen.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 :::::
 
 In theorie zouden ook niet-vlakke afschuifvlakken kunnen worden genomen, maar dat vereist kennis uit de elasticiteitstheorie om evenredige verdelingen te kunnen garanderen. Daarom beperken we ons tot vlakke afschuifvlakken.
 
-:::::{prf:example}
-:nonumber: true
+:::::{example}
 
 In onderstaande figuur zijn mogelijke gekromde afschuifvlakken getoond.
 
 ```{figure} ./instructie_data/curved.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 :::::
 
 Geknikt afschuifvlakken zijn wel toegestaan, zolang elk vlakdeel maar loodrecht op de randen staat en voldoen aan de andere voorwaarden. Als een symmetrische doorsnede symmetrisch wordt doorgesneden, kunnen we uitgaan van een evenredig verdeelde schuifspanning op elk vlakdeel.
 
-:::::{prf:example}
-:nonumber: true
+:::::{example}
 
 In onderstaande figuur is een mogelijke geknikte afschuifvlak getoond.
 
 ```{figure} ./instructie_data/geknikt.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 :::::
 
 Ongeacht dat de richting van de schuifspanningen en daarmee de richting van het afschuifvlak niet altijd te bepalen zijn, kunnen we vanwege symmetrie op sommige delen van de doorsnede wel de richting bepalen (zonder waarde). In het middel van de getoonde doorsnedes moet de schuifspanning wel verticaal lopen, anders is er geen symmetrisch schuifspanningsverloop mogelijk.
 
-:::::{prf:example}
-:nonumber: true
+:::::{example}
 
 In onderstaande doorsnedes is de richting van de schuifspanningen dus bekend in het midden van de doorsnede vanwege symmetrie.
 
 ```{figure} ./instructie_data/werklijn_bekend.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 :::::
@@ -181,14 +155,11 @@ In onderstaande doorsnedes is de richting van de schuifspanningen dus bekend in 
 
 Het bepalen van de schuifspanningen voor een niet-rechthoekige doorsnede wordt getoond op onderstaande voorbeeld.
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 
 ```{figure} ./instructie_data/voorbeeld.svg
-:align: center
 :class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 Gevraagd is de absolute waarde van schuifspanningen ergens op een positieve doorsnede bij $\rm{A}$.
@@ -196,25 +167,19 @@ Gevraagd is de absolute waarde van schuifspanningen ergens op een positieve door
 Allereerst kunnen we de afschuifvlakken bepalen waar we de schuifspanningen kunnen berekenen. Deze afschuifvlakken moeten loodrecht op de randen worden genomen. Daarnaast mag het afschuifvlak niet genomen worden in de buurt van een overgang in breedte. Dat heeft tot gevolg dat de afschuifvlakken alleen in de getoonde delen kunnen worden genomen. Links zijn afschuifvlakken getoond die niet mogelijk zijn, rechts mogelijke afschuifvlakken.
 
 ```{figure} ./instructie_data/mogelijke_afschuifvlakken.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 We kunnen de schuifspanningen dus alleen bepalen in het diagonale gedeelte en dan niet te dicht bij de hoeken. We kiezen daarom voor een afschuifvlak op een vrij willekeurige hoogte van $\bar{z} = -48 \, \rm{mm}$.
 
 ```{figure} ./instructie_data/snede.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 Nu moeten we eerst de doorsnedegrootheden worden bepaald, beginnend met het oppervlakte $A$.
 
 ```{figure} ./instructie_data/A.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 $$
@@ -224,9 +189,7 @@ $$
 Vervolgens kunnen we het zwaartepunt/normaalkrachtencentrum bepalen. Daarvoor verdelen we de constructie in parallellogrammen en driehoeken, elk met een eigen zwaartepunt ($\rm{C}$)
 
 ```{figure} ./instructie_data/statisch_moment.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 $$
@@ -247,9 +210,7 @@ Nu kan het statisch moment van het afschuivend deel worden bepaald. We kiezen vo
 
 
 ```{figure} ./instructie_data/Sa.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 $$
@@ -270,9 +231,7 @@ Het resultaat is dus een evenredig verdeelde schuifspanning op ons schuifvlak. D
 
 
 ```{figure} ./instructie_data/resultaat.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-:number:
 ```
 
 

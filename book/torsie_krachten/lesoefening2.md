@@ -1,10 +1,6 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
-
+````{bronvermelding}
 Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CT1000S Structural Mechanics op de Technische Universiteit Delft](https://oit.tudelft.nl/CT1000/2024/week_13/session_3/intro.html#exercise-internal-forces-and-displacement-due-to-torsion) {cite:p}`CT1000_2024`.
 
-```
 ````
 
 # Begeleide oefening 3
@@ -27,7 +23,6 @@ Verdeelde belasting grijpt aan op $y=0$
 Waarvan je de wringende momentenlijn moet bepalen.
 
 :::::{exercise}
-:nonumber: true
 
 Gegeven zijn drie 2D-weergaves van de constructie
 
@@ -57,7 +52,6 @@ De verdeelde belasting werkt naast het dwarskrachtencentrum, dus dit veroorzaakt
 % solution_end
 
 :::::{exercise}
-:nonumber: true
 
 Wat weet je over de vorm van de wringende momentenlijn.
 
@@ -81,7 +75,6 @@ Rondom de punten $\rm{A}$ en $\rm{B}$, het wringende moment maakt *een sprong*: 
 % solution_end
 
 :::::{exercise}
-:nonumber: true
 
 Bepaal de wringend momentenlijn.
 

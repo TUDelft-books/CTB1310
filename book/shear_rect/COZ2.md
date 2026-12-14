@@ -14,32 +14,25 @@ Als je nog geen toegang hebt tot deze toets, registreer je dan via [deze link](h
 Gegeven is de volgende constructie en doorsnede:
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure} ./COZ2_data/constructie.svg
-:align: center
-:number:
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_shear_rect
 ```
 
 ::::
 ::::{grid-item}
-:columns: auto
 
 ```{figure} ./COZ2_data/doorsnede.svg
-:align: center
-:number:
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_shear_rect
 ```
 ::::
 :::::
 
-::::{opgave}
+::::{exercise}
 
 Bepaal de minimaal benodigde balkbreedte $b$ zodat de maximale schuifspanning in de balk niet groter is dan $0.6 \, \rm{MPa}$.
 

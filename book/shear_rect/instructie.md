@@ -5,28 +5,21 @@ Tot nu toe hebben we enkel gerekend aan normaalspanningen, en enkel door buiging
 Dit is voor te stellen door twee op elkaar liggende balken te beschouwen die doorbuigen. Als je deze twee balken aan elkaar zou willen lijmen zodat deze werken als één balk, zouden schuifspanningen nodig zijn die de onderliggende afschuiving van de twee afzonderlijke balken door buiging zouden tegengaan:
 
 ::::{grid} 2
-:class-container: center-grid
 
 :::{grid-item}
-:columns: auto
 
 ```{figure} ./instructie_data/stacked_1.svg
-:align: center
 :width: 250px
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 :::
 
 :::{grid-item}
-:columns: auto
 
 ```{figure} ./instructie_data/stacked_2.svg
-:align: center
 :width: 250px
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 :::
@@ -40,16 +33,13 @@ We gaan op zoek naar de relatie tussen snedekrachten en schuifspanningen.
 Voordat we de schuifspanningen kunnen bepalen, moeten we eerst beseffen dat schuifspanningen ook vervormingen veroorzaken, net zoals dat normaalspanningen vervormingen veroorzaakten. Normaalspanningen zorgden voor rek, waarbij schuifspanningen zorgen voor afschuiving:
 
 ::::{grid} 2
-:class-container: center-grid
 :gutter: 1
 :padding: 0
 
 :::{grid-item-card} Rekvervormingen door normaalspanningen
 
 ```{figure} ./instructie_data/afschuiving-2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 :::
@@ -57,9 +47,7 @@ Voordat we de schuifspanningen kunnen bepalen, moeten we eerst beseffen dat schu
 :::{grid-item-card} Afschuifvervormingen door schuifspanningen
 
 ```{figure} ./instructie_data/afschuiving-3.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 :::
@@ -68,8 +56,7 @@ Voordat we de schuifspanningen kunnen bepalen, moeten we eerst beseffen dat schu
 
 Voor normaalspanningen is er een formule afgeleid op basis van het verband tussen de normaalspanningen en de vervormingen door rek van individuele vezels. Anders dan voor de normaalspanningen gaan we voor de schuifspanningen **niet kijken** naar het verband tussen schuifspanningen en de vervormingen door afschuiving. Daarmee volgt onze eerste aanname:
 
-::::::{prf:assumption}
-:nonumber: true
+::::::{assumption}
 
 We gaan de afschuifvervorming  negeren, en baseren ons enkel op de vervormingen door extensie. De schuifspanningen en afschuifvervorming zijn dus niet één-op-één gerelateerd in ons model, waar dat bij normaalspanningen wel het geval was.
 
@@ -85,17 +72,13 @@ We beginnen dus met:
 Voor het bepalen van schuifspanningen kijken we naar het evenwicht van een infinitesimaal (oneindig kleine afmetingen) stukje van een balk als lijn van lengte $\Delta x$ met daarop snedekrachten $V_z$ en $M_z$, volgens het gegeven assenstelsel. Het moment op de rechterkant is mogelijk $\Delta M_z$ groter dan dat op de linkerkant.
 
 ```{figure} ./instructie_data/beam_section.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 We kunnen de spanningen bepalen op de dwarsdoorsnedes: hoe de spanningen verdeeld over de dwarsdoorsnede zijn in plaats van enkel de resultaten snedekracht. Daarvoor kijken we naar dezelfde lengte $\Delta x$, maar nu een vrijlichaamsschema van de volledige dwarsdoorsnede in plaats van het lijnmodel. Deze snede heeft nu dus ook nog een breedte $b$ en hoogte $b$ (niet infinitesimaal!).
 
 ````{figure-start} ./instructie_data/snede_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 :name: snede_1
 ````
 
@@ -107,16 +90,13 @@ Het blauwe vlak is vlak waardoor we de balk hebben doorgesneden.
 De verdeling van schuifspanningen op onze dwarsdoorsnedes zijn nog onbekend (dus onbekende functie van $y$ en $z$), maar voor de normaalspanningen geldt de eerder afgeleide formule $\sigma = \cfrac{M_z \cdot z}{I_{zz}}$, met aan de rechterzijde een moment van $M_z + \Delta M_z$.
 
 ::::{grid} 1 1 2 2
-:class-container: center-grid
 :gutter: 1
 :padding: 0
 
 :::{grid-item-card} Schuifspanningen op volledige dwarsdoorsnede
 
 ```{figure} ./instructie_data/spanningen_section-1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 De schuifspanningen zijn beschreven met index-notatie, waarbij de eerste index de normaalrichting van het vlakje aangeeft waar de spanning op werkt en de tweede index de richting van de werklijn van de spanning.
@@ -126,9 +106,7 @@ De schuifspanningen zijn beschreven met index-notatie, waarbij de eerste index d
 :::{grid-item-card} Normaalspanningen op volledige dwarsdoorsnede
 
 ```{figure} ./instructie_data/spanningen_section-2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 :::
@@ -144,25 +122,20 @@ De normaalspanningen zijn al eerder afgeleid. In dat model hebben we een aantal 
 Nu stellen we een vrijlichaamsschema op met spanningen voor een deel van de dwarsdoorsnede, het zogenaamde afschuivende deel. Hiervoor maken we een langssnede (in de lengterichting $x$) en bekijken we het bovenste afgeschoven gedeelte. $A^{\rm{a}}$ is het dwarsoppervlakte van de linker- en rechterkant van het afgeschoven deel, $A^{\parallel}$ is het langsoppervlakte van onderkant van het afgeschoven deel.
 
 ```{figure} ./instructie_data/snede_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 De spanningen op dit afschuivende deel kunnen ook worden aangegeven in het vrijlichaamsschema. Op de onderkant van dit afgeschoven deel werkt mogelijk een schuifspanning met onbekend verloop (dus als functie van $x$ en $y$), maar geen normaalspanningen:
 
 ::::{grid} 1 1 2 2
-:class-container: center-grid
 :gutter: 1
 :padding: 0
     
 :::{grid-item-card} Schuifspanningen op afschuivend deel
 
 ```{figure} ./instructie_data/spanningen_afschuivend-1.svg
-:align: center
 :name: afschuivend-1
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 :::
@@ -170,10 +143,8 @@ De spanningen op dit afschuivende deel kunnen ook worden aangegeven in het vrijl
 :::{grid-item-card} Normaalspanningen op afschuivend deel
 
 ```{figure} ./instructie_data/spanningen_afschuivend-2.svg
-:align: center
 :name: afschuivend-2
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 :::
@@ -253,7 +224,6 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
     Voor afschuivende vlakken blijkt deze gemiddelde schuifspanning terecht als de breedte van het deel van de doorsnede waar de schuifspanningen worden bepaald veel kleiner is dan de hoogte deze doorsnede.
 
     :::::::{grid} 1 1 2 2
-    :class-container: center-grid
     :gutter: 1
     :padding: 0
 
@@ -262,9 +232,7 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
     Voor de volgende doorsnede is de hoogte veel groter dan de breedte:
 
     ```{figure} ./instructie_data/hgroterdanb.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
 
     :::
@@ -272,9 +240,7 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
     In dit geval is de schuifspanning op het afschuivende vlak constant en dus gelijk aan de gemiddelde schuifspanning:
 
     ```{figure} ./instructie_data/hgroterdanb_spanningen.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     :name: hgroterdanb_spanningen
     ```
 
@@ -285,9 +251,7 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
     Voor de volgende doorsnede is de hoogte niet veel groter dan de breedte:
 
     ```{figure} ./instructie_data/hnietgroterdanb.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
 
     :::
@@ -295,9 +259,7 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
     In dit geval zijn de schuifspanningen op het afschuivende vlak niet constant en dus niet gelijk aan de gemiddelde schuifspanning.
 
     ```{figure} ./instructie_data/hnietgroterdanb_spanningen.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
 
     ::::::
@@ -309,22 +271,18 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
 
 - Daarnaast zijn in de afleiding een aantal termen weggevallen en vereenvoudigd waarbij er aangenomen is dat de doorsnede aan de linker- en rechterzijde gelijk zijn (en dus ook dezelfde doorsnedegrootheden $I_{zz}$ en $A^{\rm{a}}$): er is een aanname gedaan van een prismatische balk.
 
-    ::::::{prf:assumption}
-    :nonumber: true
+    ::::::{assumption}
 
     De doorsnede moet zijn prismatisch zijn. Hieronder is een voorbeeld getoond van een wel- en niet-prismatische balk (hier met afwijkende $I_{zz}$ en $A^{\rm{a}}$ in de linker en rechter doorsnede). Voor de tweede doorsnede is de schuifspanningsformule niet geldig.
 
     :::::{grid} 2
-    :class-container: center-grid
     :gutter: 1
     :padding: 0
 
     ::::{grid-item-card} Prismatische doorsnede
 
     ````{figure} ./instructie_data/snede_1.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ````
 
     ::::
@@ -332,9 +290,7 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
     ::::{grid-item-card} Niet-prismatische doorsnede
 
     ```{figure} ./instructie_data/niet_prismatisch.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
 
     ::::
@@ -345,22 +301,18 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
 
 - Tot slot moet het afschuivend vlak zo worden gekozen dat deze loodrecht is op de randen van de doorsnede.
 
-    ::::::{prf:assumption}
-    :nonumber: true
+    ::::::{assumption}
 
     Alleen als het afschuivend vlak loodrecht staat op de randen van de doorsnede is de schuifspanning uniform over het afschuivend vlak en dus gelijk aan de gemiddelde schuifspanning. Zonder deze aanname is de schuifspanning niet uniform over het afschuivend vlak en is de schuifspanningsformule dus niet geldig.
 
     :::::{grid} 2
-    :class-container: center-grid
     :gutter: 1
     :padding: 0
 
     ::::{grid-item-card} Afschuivend deel loodrecht op randen van de doorsnede met een uniforme schuifspanning
 
     ```{figure} ./instructie_data/constant_wel.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
 
     ::::
@@ -368,9 +320,7 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
     ::::{grid-item-card} Afschuivend deel niet loodrecht op randen van de doorsnede met een uniform schuifspanning
 
     ```{figure} ./instructie_data/constant_niet.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
 
     ::::
@@ -386,25 +336,19 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
 De formule die we net hebben afgeleid gaf de gemiddelde schuifspanningen op het afschuivende langsoppervlakte $A^{\parallel}$. We zagen echter dat er ook schuifspanningen optreden op het dwarsoppervlakte $A^{\rm{a}}$, waarvan we nog niet weten hoe deze verdeeld zijn:
 
 ```{figure} ./instructie_data/dwars_langs.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 We kunnen deze spanningen aan elkaar relateren door het evenwicht van een infinitesimaal blokje te bekijken ergens uit de constructie. Ditmaal infinitesimaal in alle richtingen:
 
 ```{figure} ./instructie_data/blokje_snede.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 Op het vrijlichaamsschema van dit infinitesimale blokje kunnen we het momentenevenwicht loslaten rondom de $y$-as door het midden van het blokje.
 
 ```{figure} ./instructie_data/blokje.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 ```{attention}
@@ -430,24 +374,19 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
 -   Omdat de schuifspanningen in de doorsnederichting gelijk zijn aan de schuifspanningen in de langsrichting, kunnen we deze ook wel aangeduid met een algemene $\tau$ in plaats van $\sigma_{zx}$ en $\sigma_{xz}$:
 
     ```{figure} ./instructie_data/conclusie_afschuivend.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
 
 -   Aangezien de spanningen constant zijn over de breedte kunnen we de spanningen daarom in het $x,z$-vlak of $y,z$-vlak tekenen in plaats van in 3D:
 
     ::::{grid} 2
-    :class-container: center-grid
     :gutter: 1
     :padding: 0
 
     :::{grid-item-card} Schuifspanningen in het $x,z$-vlak
 
     ```{figure} ./instructie_data/2d_spanningen.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
 
     :::
@@ -455,9 +394,7 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
     :::{grid-item-card} Schuifspanningen in het $y,z$-vlak
 
     ```{figure-start} ./instructie_data/2d_spanningen_yz.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
     Positieve doorsnede
 
@@ -475,9 +412,7 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
     In het onderstaande voorbeeld is voor een rechthoekige doorsnede de nulspanning $\sigma_{zx}$ expliciet aangegeven, waarmee ook de spanning in het doorsnedevlak $\sigma_{xz}$ nul is.
 
     ```{figure} ./instructie_data/randen.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
 
 -   Voor de vorm van het schuifspanningsverloop in de doorsnede is af te leiden dat bij een doorsnede met constante breedte de schuifspanning maximaal is ter hoogte van het normaalkrachtencentrum.
@@ -485,9 +420,7 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
     Daarnaast verloopt deze, specifiek voor rechthoekige delen van doorsnedes, parabolisch.
 
     ```{figure} ./instructie_data/parabolisch.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
 
     ::::::{volledige-afleiding}
@@ -512,14 +445,11 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
     Hieronder is een voorbeeld getoond van een stuk balk met dwarskrachten en een verdeelde belasting. De richting van de (resultante van de) schuifspanningen in de doorsnede moet overeenkomen met de richting van de dwarskracht.
 
     ::::{grid} 1 1 2 2
-    :class-container: center-grid
 
     :::{grid-item}
 
     ```{figure} ./instructie_data/richtingen_1.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
 
     :::
@@ -527,9 +457,7 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
     :::{grid-item}
 
     ```{figure} ./instructie_data/richtingen_2.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
 
     :::
@@ -550,6 +478,7 @@ Nu we het model vastgesteld hebben, kunnen we de volgende aanpak beschrijven voo
 1. Bereken de dwarskracht: Bereken de snedekracht $V_z$ in de doorsnede.
 2. Bepaal de schuifspanning op een aantal karakteristieke afschuivende delen: Neem een aantal karakteristieke afschuivende delen waarin de schuifspanningen constant zijn en bepaal de schuifspanningen op deze delen. Het afschuivende deel door het normaalkrachtencentrum geeft de maximale schuifspanning en er zijn geen schuifspanningen op vrije oppervlaktes. De schuifspanningen kunnen berekend worden met $ \left| \tau_{\rm{gem}} \right|  = \cfrac{ \left| V_{z} \, S_{z}^{\rm{a}} \right|}{b  \, I_{zz}}$. Hierin is:
     :::::{grid}
+
     ::::{grid-item}
     :columns: 12 12 8 8
     - $\tau_{\rm{gem}} $: de gemiddelde schuifspanning op het afschuivende langsoppervlakte $A^{\parallel}$ én in de dwarsdoorsnede op dezelfde hoogte.
@@ -561,9 +490,7 @@ Nu we het model vastgesteld hebben, kunnen we de volgende aanpak beschrijven voo
     ::::{grid-item}
     :columns: 12 12 4 4
     ```{figure} ./instructie_data/stappenplan.svg
-    :align: center
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-    :number:
     ```
     :::::
 4. Leid het teken van de schuifspanningen af aan de hand van de richting van de snedekracht.

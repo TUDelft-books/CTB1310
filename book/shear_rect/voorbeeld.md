@@ -6,27 +6,20 @@ Gegeven is de volgende constructie:
 :class: sticky-margin, example
 
 ::::{grid} 1 1 2 2
-:class-container: center-grid
 
 :::{grid-item}
-:columns: auto
 
 ```{figure} ./instructie_data/voorbeeld_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 :name: voorbeeld_1
 ```
 
 :::
 
 :::{grid-item}
-:columns: auto
 
 ```{figure} ./instructie_data/voorbeeld_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 :name: voorbeeld_2
 ```
 
@@ -44,9 +37,7 @@ Bepaal het schuifspanningsverloop op een positieve snede in $\rm{D}$.
 Allereerst bepalen we de dwarskracht in doorsnede $\rm{D}$. Daarvoor bepalen we eerst de oplegreacties:
 
 ```{figure} ./instructie_data/oplegreacties.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 $$
@@ -56,9 +47,7 @@ $$
 Daarmee kunnen we de dwarskracht in $\rm{D}$ bepalen op een positieve snede:
 
 ```{figure} ./instructie_data/FBD_D.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 $$
@@ -77,9 +66,7 @@ Aangezien we een rechthoekige doorsnede hebben weten we dat het schuifspanningsv
 De afschuivende deel van de doorsnede is dus het volgende (getekend op het dwarsvlak $y,z$, met nog onbekende spanningen):
 
 ```{figure} ./instructie_data/afschuivend_deel.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 Het statisch moment van het dwarsoppervlakte van dit afschuivende deel is ten opzichte van het normaalkrachtencentrum (precies in het midden):
@@ -123,7 +110,6 @@ Deze schuifspanning moet omhoog lopen, overeenkomend met de richting van de sned
 Dat geeft het volgende schuifspanningsverloop in de doorsnede:
 
 ```{figure} ./instructie_data/antwoord.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
 
 Schuifspanningsverloop op positieve snede in $\rm{D}$.

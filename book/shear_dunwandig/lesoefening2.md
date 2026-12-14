@@ -1,10 +1,6 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
-
+````{bronvermelding}
 Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CTS1000 Structural Mechanics op de Technische Universiteit Delft](https://oit.tudelft.nl/CT1000/2025/week_12/session_1/intro.html) {cite:p}`CT1000_2025`.
 
-```
 ````
 
 # Begeleide oefening 2
@@ -12,23 +8,18 @@ Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CTS
 Gegeven is de volgende constructie en doorsnede:
 
 ```{figure} ./lesoefening2_data/constructie.svg
-:align: center
 :class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_stresses
-:number:
 ```
 
 Gevraagd is de schuifspanningsverdeling op een positieve snede in de ligger.
 
 :::::{exercise}
-:nonumber: true
 
 Gegeven zijn zes mogelijke schuifspanningsverdelingen.
 
 ```{figure} ./lesoefening2_data/varianten.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_stresses
-:number:
 ```
 
 ```{h5p} https://tudelft.h5p.com/content/1292779162260344597/embed
@@ -47,7 +38,6 @@ Variant 6 is correct. De dwarskracht werkt in z-richting, dus linear schuifsspan
 % solution_end
 
 :::::{exercise}
-:nonumber: true
 
 Bepaal de doorsnedegrootheden
 
@@ -63,10 +53,8 @@ Bepaal de doorsnedegrootheden
 Voor de $I_{zz}$ berekening zijn de schuine delen berekend als trapezium. De lengte in $y$-richting voor de berekening van het eigen traagheidsmoment is dan $7 \cdot \sqrt{10}/3$, zoals wordt uitgelegd met de onderstaande afbeelding:
 
 ```{figure} ./lesoefening2_data/Dikte_uitleg.svg
-:align: center
 :width: 50%
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_stresses
-:number:
 ```
 
 De doorsnedegrootheden zijn als volgt berekend:
@@ -83,7 +71,6 @@ $$
 % solution_end
 
 :::::{exercise}
-:nonumber: true
 
 Bepaal de maximale schuifspanning in de bovenflens, onderflens en het lijf.
 

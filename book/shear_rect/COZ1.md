@@ -14,32 +14,25 @@ Als je nog geen toegang hebt tot deze toets, registreer je dan via [deze link](h
 Gegeven is de volgende constructie en doorsnede:
 
 :::::{grid}
-:class-container: center-grid
 
 ::::{grid-item}
-:columns: auto
 
 ```{figure} ./COZ1_data/constructie.svg
-:align: center
-:number:
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_schuif_1
 ```
 
 ::::
 ::::{grid-item}
-:columns: auto
 
 ```{figure} ./COZ1_data/doorsnede.svg
-:align: center
-:number:
 :figclass: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_schuif_1
 ```
 ::::
 :::::
 
-::::{opgave}
+::::{exercise}
 
 Teken de schuifspanningsverdeling op een negatieve snede net links van $\rm{C}$.
 
@@ -47,7 +40,7 @@ Teken de schuifspanningsverdeling op een negatieve snede net links van $\rm{C}$.
 
 
 
-::::{opgave}
+::::{exercise}
 
 Bepaal de maximale schuifspanning in de balk.
 
@@ -76,8 +69,6 @@ $$\tau = \frac{V_z \cdot S_z^a}{b \cdot I_{zz}} = \frac{29.334 \cdot 1134375}{12
 Omdat $V$ omhoog gaat gaat de spanning ook omhoog:
 
 ```{figure} ./COZ1_data/spanningen.svg
-:align: center
-:number:
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_schuif_1
 ```
 

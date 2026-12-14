@@ -99,11 +99,6 @@ sphinx:                                              # Options passed on to the 
         warn_missing: true
     sd_card_legacy_separators: false
     ub_directive_presets:
-      opgave:
-        base: admonition
-        argument: Opgave
-        append_options:
-          class: exercise
       uitwerking:
         base: admonition
         argument: Uitwerking
@@ -119,6 +114,96 @@ sphinx:                                              # Options passed on to the 
         argument: Volledige afleiding
         append_options:
           class: proposition dropdown
+      exercise:
+        base: exercise
+        options:
+          nonumber: true
+      example:
+        base: "prf:example"
+        options:
+          nonumber: true
+      assumption:
+        base: "prf:assumption"
+        options:
+          nonumber: true
+      grid-item:
+        base: grid-item
+        options:
+          columns: auto
+      grid:
+        base: grid
+        options:
+          class-container: center-grid
+      question-short-answer:
+        base: question
+        argument: Opgave
+        options:
+          type: short-answer
+          variant: gaps
+          admonition: true
+          nocaption: true
+        append_options:
+          class: exercise
+      question-long-answer:
+        base: question
+        argument: Opgave
+        options:
+          type: short-answer
+          variant: blocks
+          admonition: true
+          nocaption: true
+        append_options:
+          class: exercise
+      question-multiple-choice:
+        base: question
+        argument: Opgave
+        options:
+          type: multiple-choice
+          admonition: true
+          nocaption: true
+        append_options:
+          class: exercise
+      question-no-input:
+        base: question
+        argument: Opgave
+        options:
+          type: no-input
+          admonition: true
+          nocaption: true
+        append_options:
+          class: exercise
+      question-multiple-choice-inline:
+        base: question
+        options:
+          type: multiple-choice
+          nocaption: true
+      question-short-answer-inline:
+        base: question
+        options:
+          type: short-answer
+          nocaption: true
+      question-no-input-inline:
+        base: question
+        options:
+          type: no-input
+          nocaption: true
+      figure:
+        base: figure
+        options:
+          align: center
+          number: true
+    ub_directive_templates:
+      bronvermelding:
+        markup: md
+        content: true
+        body: |
+          ::::{margin}
+          :::{attributiongrey} Bronvermelding
+          :class: attribution
+
+          {{ body }}
+          :::
+          ::::
     todo_include_todos: true                         # Enables to dos in documentation, configuration part of sphinx.ext.todo (https://www.sphinx-doc.org/en/master/usage/extensions/todo.html)
     myst_enable_extensions:                          # Sets extensions to enable in the myst parser, configuration part of MyST parser (https://myst-parser.readthedocs.io/en/latest/syntax/optional.html)
       - attrs_block

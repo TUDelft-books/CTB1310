@@ -2,20 +2,16 @@
 
 In deze oefening duiken we dieper in de afleiding van het model voor schuifspanningen.
 
-:::::{opgave}
+:::::{exercise}
 In de afleiding van het model voor schuifspanningen is er geen verdeelde belasting meegenomen op het infinitesimaal stukje balk. Stel dat is wel zo:
 
 ```{figure} ./lesoefening0/wel_q.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 :figclass: sticky-margin
 ```
 
-::::{question}
-:type: multiple-choice
+::::{question-multiple-choice-inline}
 :variant: single-select
-:nocaption:
 
 Welk vrijlichaamsschema is correct?
 
@@ -39,10 +35,8 @@ Welk vrijlichaamsschema is correct?
 
 ::::
 
-::::{question}
-:type: multiple-choice
+::::{question-multiple-choice-inline}
 :variant: single-select
-:nocaption:
 :columns: 3
 
 Wat is de waarde van $\Delta V$ in het vrijlichaamsschema?
@@ -65,11 +59,9 @@ $$
 \end{align*}
 $$
 
-::::{question}
-:type: multiple-choice
+::::{question-multiple-choice-inline}
 :variant: single-select
 :columns: 1
-:nocaption:
 
 Wat verandert er aan dit krachtenevenwicht en het eindantwoord voor $\sigma_{zx,\rm{gem}}$?
 
@@ -83,11 +75,9 @@ Wat verandert er aan dit krachtenevenwicht en het eindantwoord voor $\sigma_{zx,
 
 ::::
 
-::::{question}
-:type: multiple-choice
+::::{question-multiple-choice-inline}
 :variant: multiple-select
 :columns: 1
-:nocaption:
 
 Voor het {ref}`vrijlichaamsschema <Vz_2>` zoals je dat eerder opstelde, welke formule(s) is/zijn correct voor de spanningen aan de rechterkant?
 
@@ -104,12 +94,8 @@ Voor het {ref}`vrijlichaamsschema <Vz_2>` zoals je dat eerder opstelde, welke fo
 ```{hide-sticky-margin}
 ```
 
-::::{question} Opgave
-:type: multiple-choice
+::::{question-multiple-choice}
 :variant: multiple-select
-:class: exercise
-:admonition:
-:nocaption:
 :columns: 1
 
 Welk van de volgende is/zijn **geen** aanname(s) die gedaan voor de geldigheid van ons model $\sigma_{zx,\rm{gem}} = -\cfrac{V_z \, S_{z}^{\rm{a}}}{b \, I_{zz}}$?
@@ -143,28 +129,22 @@ Welk van de volgende is/zijn **geen** aanname(s) die gedaan voor de geldigheid v
 
 ::::
 
-:::::{opgave}
+:::::{exercise}
 Stel het assenstelsel wordt $90 \degree$ gedraaid om de $x$-as:
 
 ```{figure} ./lesoefening0/y-richting.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
-::::{question}
-:type: multiple-choice
+::::{question-multiple-choice-inline}
 :variant: single-select
-:nocaption:
 :columns: 3
 
 Wat is de naam van deze spanning?
 
 
 ```{figure} ./lesoefening0/spanningen_section-1-y.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 ---
@@ -181,18 +161,14 @@ Wat is de naam van deze spanning?
 
 ::::
 
-::::{question}
-:type: multiple-choice
+::::{question-multiple-choice-inline}
 :variant: single-select
-:nocaption:
 :columns: 3
 
 Wat is de formule voor de spanning op de linker dwarsdoorsnede?
 
 ```{figure} ./lesoefening0/spanningen_section-2-y.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 ---
@@ -206,18 +182,14 @@ Wat is de formule voor de spanning op de linker dwarsdoorsnede?
 
 ::::
 
-::::{question}
-:type: multiple-choice
+::::{question-multiple-choice-inline}
 :variant: single-select
-:nocaption:
 :columns: 3
 
 Wat is de naam van de spanning op het $A^{\parallel}$-vlak?
 
 ```{figure} ./lesoefening0/spanningen_afschuivend-1-y.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 ```
 
 ---
@@ -231,10 +203,8 @@ Wat is de naam van de spanning op het $A^{\parallel}$-vlak?
 
 ::::
 
-::::{question}
-:type: multiple-choice
+::::{question-multiple-choice-inline}
 :variant: multiple-select
-:nocaption:
 :columns: 1 2 2 3
 
 Wat is/zijn dan de formule(s) voor de schuifspanning?

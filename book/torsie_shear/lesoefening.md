@@ -1,10 +1,6 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
-
+````{bronvermelding}
 Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CTS1000 Structural Mechanics op de Technische Universiteit Delft](https://oit.tudelft.nl/CT1000/2025/week_14/session_3/intro.html) {cite:p}`CT1000_2025`.
 
-```
 ````
 
 # Begeleide oefening 1
@@ -12,16 +8,12 @@ Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CTS
 Gegeven is de volgende constructie en doorsnede in $\rm{D}$. Het is een versimpeld model van de [Prinses Amaliabrug, een fietsbrug in Dordrecht](https://www.ad.nl/dordrecht/zes-tips-om-het-hoofd-koel-te-houden~a2c4481b5/).
 
 ::::{grid} 2
-:class-container: center-grid
 
 :::{grid-item}
-:columns: auto
 
 ```{figure-start} ../torsie_model/lesoefening2_data/constructie.svg
-:align: center
 :class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/failure_criteria
-:number:
 ```
 
 - De verdeelde belasting grijpt aan in het midden van de doorsnede.
@@ -35,13 +27,10 @@ Gegeven is de volgende constructie en doorsnede in $\rm{D}$. Het is een versimpe
 :::
 
 :::{grid-item}
-:columns: auto
 
 ```{figure} lesoefening_data/doorsnede_2.svg
-:align: center
 :class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/failure_criteria
-:number:
 ```
 :::
 
@@ -52,17 +41,14 @@ Dit is dezelfde constructie en doorsnede als in [de vorige les](../torsie_model/
 Kijk terug naar je uitwerking van [de vorige les](../torsie_model/lesoefening2.md), een deel van de waardes zijn relevant voor de vragen van vandaag
 
 :::::{exercise}
-:nonumber: true
 
 Gegeven is dat het oppervlakte en statisch moment ten opzichte van de $\bar y$-as van de boven- en zijkanten van de doorsnede gelijk is aan $4 \cdot 0.01 + 2 \cdot 0.25 \cdot 0.01 = 0.045 \, \rm{m}^2 $ en $4 \cdot 0.01 \cdot 1.75 + 2 \cdot 0.25 \cdot 0.01 \cdot \left(1.75 + \cfrac{0.25}{2}\right) = 0.079375 \rm{m^3}$, respectievelijk.
 
 Om het zwaartepunt van de gehele doorsnede te bepalen is ook het zwaartepunt van het gekromde gedeelte nodig ten opzichte van de $\bar y$-as. Maak daarvoor gebruik van $S_{\bar z} = \int\limits_A z \, dA$ en $A = \int\limits_A dA$. De volgende vragen zijn er om je op weg te helpen.
 
-::::{question}
-:type: multiple-choice
+::::{question-multiple-choice-inline}
 :variant: single-select
 :showanswer:
-:nocaption:
 
 Welke van de volgende formules is/zijn correct voor het bepalen van $A$ van het gekromde gedeelte?
 ---
@@ -73,12 +59,10 @@ Welke van de volgende formules is/zijn correct voor het bepalen van $A$ van het 
 
 ::::
 
-::::{question}
-:type: multiple-choice
+::::{question-multiple-choice-inline}
 :variant: single-select
 :columns: 1 1 1 1
 :showanswer:
-:nocaption:
 
 Welke van de volgende formules is/zijn correct voor het bepalen van $S_{\bar z}$ van het gekromde gedeelte?
 ---
@@ -91,12 +75,10 @@ Welke van de volgende formules is/zijn correct voor het bepalen van $S_{\bar z}$
 
 ::::
 
-::::{question}
-:type: multiple-choice
+::::{question-multiple-choice-inline}
 :variant: single-select
 :columns: 1 1 1 1
 :showanswer:
-:nocaption:
 
 Welke van de volgende formules is/zijn correct voor het bepalen van $S_{\bar z}$ van het gekromde gedeelte?
 ---
@@ -126,11 +108,9 @@ $$\begin{align*}
 
 ::::
 
-::::{question}
-:type: short-answer
+::::{question-short-answer-inline}
 :variant: gaps
 :showanswer:
-:nocaption:
 
 Wat is de locatie van het zwaartepunt van het gekromde gedeelte en van het geheel?
 ---
@@ -159,13 +139,8 @@ $$
 
 :::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: blocks
+::::{question-long-answer}
 :showanswer:
-:admonition:
-:class: exercise
-:nocaption:
 
 Op eenzelfde manier is $I_{zz}$ te berekenen voor het gekromde gedeelte. Ten opzichte van het zwaartepunt van de gehele doorsnede zoals bepaald in de vorige opgave geeft dat: $I_{zz}^{\rm{gekromde} \, \rm{gedeelte}} = 96.41\,\mathrm{dm}^4$. Bepaal $I_{zz}$ in $\rm{dm}^4$ van de gehele doorsnede.
 ---
@@ -186,13 +161,8 @@ $$
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
+::::{question-short-answer}
 :showanswer:
-:admonition:
-:class: exercise
-:nocaption:
 
 Bepaal de normaalspanning in punt $\rm{E}$ net rechts van $\rm{D}$.
 ---
@@ -235,13 +205,8 @@ $$
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
+::::{question-short-answer}
 :showanswer:
-:admonition:
-:class: exercise
-:nocaption:
 
 Bepaal de schuifspanning op een positieve doorsnede in punt $\rm{E}$ net rechts van $\rm{D}$ ten gevolge van de dwarskracht.
 ---
@@ -260,13 +225,8 @@ $ \tau_{\rm{E}} \approx $ {gap} $ \, \rm{MPa} $ (Geef een positief antwoord voor
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
+::::{question-short-answer}
 :showanswer:
-:admonition:
-:class: exercise
-:nocaption:
 
 Bepaal de totale schuifspanning op een positieve doorsnede in punt $\rm{E}$ net rechts van $\rm{D}$ ten gevolge van de kromming en verwringing.
 ---

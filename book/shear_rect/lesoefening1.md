@@ -3,27 +3,20 @@
 In [het voorbeeld](./voorbeeld.md) is het schuifspanningsverloop op een positieve snede in doorsnede $\rm{D}$ gevonden voor de volgende constructie:
 
 ::::{grid} 1 1 2 2
-:class-container: center-grid
 
 :::{grid-item}
-:columns: auto
 
 ```{figure} ./instructie_data/voorbeeld_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 :figclass: sticky-margin
 ```
 
 :::
 
 :::{grid-item}
-:columns: auto
 
 ```{figure} ./instructie_data/voorbeeld_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
 :figclass: sticky-margin
 ```
 
@@ -31,12 +24,7 @@ In [het voorbeeld](./voorbeeld.md) is het schuifspanningsverloop op een positiev
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 
 ---
 M[1.5]
@@ -61,7 +49,6 @@ Gevraagd is het schuifspanningsverloop op een negatieve snede in $\rm{D}$.
 Allereerst bepalen we de dwarskracht in doorsnede $\rm{D}$. Daarvoor bepalen we eerst de oplegreacties:
 
 ```{figure} ./instructie_data/oplegreacties.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
 
 Vrijlichaamsschema van de gehele constructie.

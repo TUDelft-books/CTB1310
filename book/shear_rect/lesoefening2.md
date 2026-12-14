@@ -3,27 +3,20 @@
 Gegeven is de volgende constructie:
 
 ::::{grid} 1 1 2 2
-:class-container: center-grid
 
 :::{grid-item}
-:columns: auto
 
 ```{figure} ./lesoefening2/constructie_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect_oef
-:number:
 :figclass: sticky-margin
 ```
 
 :::
 
 :::{grid-item}
-:columns: auto
 
 ```{figure} ./lesoefening2/constructie_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect_oef
-:number:
 :figclass: sticky-margin
 ```
 
@@ -31,12 +24,7 @@ Gegeven is de volgende constructie:
 
 ::::
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 
 ---
 M[4]
@@ -55,9 +43,7 @@ De dwarskracht net rechts van $\rm{B}$ is {gap} $\rm{kN}$
 Er kan een snede net rechts van $\rm{B}$ worden gemaakt:
 
 ```{figure} ./lesoefening2/Dwarskracht_B.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect_oef
-:number:
 ```
 
 Verticaal evenwicht geeft:
@@ -74,12 +60,7 @@ $$
 
 % solution_end
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 
 ---
 M[-0.24]
@@ -97,9 +78,7 @@ De maximale schuifspanning op een negatieve doorsnede net rechts van $\rm{B}$ is
 De maximale schuifspanning vindt plaats ter hoogte van het normaalkrachtencentrum. Dat geeft dit afschuivende deel:
 
 ```{figure} ./lesoefening2/afschuivend_deel_B.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect_oef
-:number:
 ```
 
 Het statisch moment van dit afschuivende deel is:
@@ -138,11 +117,8 @@ De dwarskracht op deze negatieve snede is omhoog, dus zal de schuifspanning ook 
 
 % solution_end
 
-::::{question} Opgave
+::::{question-multiple-choice}
 :variant: multiple-select
-:admonition:
-:class: exercise
-:nocaption:
 :columns: 1 1 1 1
 
 Waar is de absolute schuifspanning maximaal?
@@ -170,9 +146,7 @@ De dwarskracht is de enige parameter voor de schuifspanning die verandert over d
 Evenwicht geeft de volgende dwarskrachtenlijn:
 
 ```{figure} ./lesoefening2/dwarskrachtenlijn.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect_oef
-:number:
 ```
 
 Dus de absolute schuifspanning is maximaal op een positieve en negatieve snede net links van $\rm{B}$.
@@ -181,12 +155,7 @@ Dus de absolute schuifspanning is maximaal op een positieve en negatieve snede n
 
 % solution_end
 
-::::{question} Opgave
-:type: short-answer
-:variant: gaps
-:admonition:
-:class: exercise
-:nocaption:
+::::{question-short-answer}
 
 ---
 M[0.348]

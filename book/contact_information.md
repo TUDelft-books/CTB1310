@@ -11,10 +11,8 @@ Je kan ook terecht bij de studentassistenten in kamer 6.41 tijdens het lunchvrag
 
 ```{figure} figures/Tom.jpg
 :width: 300px
-:align: center
 :class: dark-light
 :source: Private collection
-:number:
 ```
 
 ## Studentassistenten
@@ -25,7 +23,6 @@ Je kan ook terecht bij de studentassistenten in kamer 6.41 tijdens het lunchvrag
 
 ```{figure} figures/overzichtfoto's.jpg
 :width: 300px
-:align: center
 :class: dark-light
 :source: OneDrive Tom
 ```

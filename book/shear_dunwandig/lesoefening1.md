@@ -1,10 +1,6 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
-
+````{bronvermelding}
 Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CT1000S Structural Mechanics op de Technische Universiteit Delft](https://oit.tudelft.nl/CT1000/2024/week_30/session/intro.html#exam-assignment-3-continuum-mechanics) {cite:p}`CT1000_2024`.
 
-```
 ````
 
 # Begeleide oefening 1
@@ -12,16 +8,13 @@ Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CT1
 Gegeven is de volgende constructie en doorsnede:
 
 ```{figure} ./lesoefening1_data/constructie.svg
-:align: center
 :class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/continuum
-:number:
 ```
 
 Gevraagd is de normaal- en schuifspanning op een positieve snede in staaf $\rm{CD}$ net links van $\rm{D}$ in punt $\rm{E}$.
 
 :::::{exercise}
-:nonumber: true
 
 Bepaal de snedekrachten in staaf $\rm{CD}$ net links van $\rm{D}$ volgens het assenstelsel.
 
@@ -56,9 +49,7 @@ $$
 Dit geeft dat de pendelstaven $\rm{AC}$ en $\rm{AB}$ nul staven zijn. De overige snede krachten kunnen bijvoorbeeld worden berekend met knoopevenwicht. Beginnend bij knoop $\rm{B}$ en vervolgens knoop $\rm{C}$ en $\rm{D}$ geeft dit de volgende snede krachten:
 
 ```{figure} ./lesoefening1_data/constructie_FBD.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/continuum
-:number:
 ```
 
 Alleen staaf $\rm{CD}$ is dus geen pendelstaaf, aangezien de staaf wordt belast door de q-last.
@@ -68,7 +59,6 @@ Alleen staaf $\rm{CD}$ is dus geen pendelstaaf, aangezien de staaf wordt belast 
 % solution_end
 
 :::::{exercise}
-:nonumber: true
 
 Bepaal de doorsnedegrootheden
 
@@ -94,7 +84,6 @@ $$
 % solution_end
 
 :::::{exercise}
-:nonumber: true
 
 Bepaal de normaalspanning en schuifspanning op een positieve snede in staaf $\rm{CD}$ net links van $\rm{D}$ in punt $\rm{E}$. Geef een positief antwoord voor een trekspanning en een positief antwoord voor een schuifspanning die omlaag wijst.
 
