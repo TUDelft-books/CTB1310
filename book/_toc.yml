@@ -25,9 +25,13 @@ parts:
   - file: shear/les.md
     sections:
     - file: shear/instructie.md
+    - file: shear/voorbeeld.md
+    - file: shear/extra_instructie.md
     - file: shear/lesoefening1.md
     - file: shear/lesoefening2.md
     - file: shear/extra_oefeningen.md
+    - file: shear/COZ1.md
+    - file: shear/COZ2.md
   - file: shear_dunwandig/les.md
     sections:
     - file: shear_dunwandig/instructie.md
