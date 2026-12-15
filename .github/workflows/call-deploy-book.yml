@@ -227,13 +227,21 @@ jobs:
 
           commit_hash = '$COMMIT_HASH'
 
-          # Append hash to git_exclude_commits list
-          content = re.sub(
-              r'(git_exclude_commits:)(\s*)(\[.*?\])',
-              f\"git_exclude_commits: [{repr(commit_hash)}]\",
-              content,
-              flags=re.DOTALL
+          list_pattern = re.compile(
+              r'(?m)^(?P<indent>[ \t]*)git_exclude_commits:[ \t]*\r?\n'
+              r'(?P<items>(?:[ \t]+-[^\r\n]*(?:\r?\n|$))*)'
           )
+          matches = list(list_pattern.finditer(content))
+          if len(matches) != 1:
+              raise ValueError(
+                  f'Expected one git_exclude_commits entry, found {len(matches)}'
+              )
+
+          match = matches[0]
+          if commit_hash not in match.group('items'):
+              newline = '\r\n' if '\r\n' in content else '\n'
+              insertion = match.group('indent') + '  - ' + commit_hash + newline
+              content = content[:match.end()] + insertion + content[match.end():]
 
           with open('book/_config.yml', 'w') as f:
               f.write(content)
