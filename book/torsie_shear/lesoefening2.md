@@ -40,7 +40,7 @@ Waarvoor de normaalspanningen en schuifspanningen zijn gevraagd op het punt waar
 ```{h5p} https://tudelft.h5p.com/content/1292808797014360677/embed
 ```
 
-::::
+:::::
 
 :::::{exercise}
 
