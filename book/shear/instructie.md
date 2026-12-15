@@ -1,6 +1,6 @@
 # Instructie
 
-De vorige keer hebben we gekeken naar [schuifspanningen in rechthoekige doorsnedes](../shear_rect/instructie.md). In deze instructie breiden we dat uit naar schuifspanningen in algemene dikwandige doorsnedes. Voor niet-rechthoekige dikwandige doorsnede kunnen we hetzelfde model gebruiken, echter komen daar een aantal beperkingen bij en moeten we ook rekening houden met schuifspanningen in andere richtingen dan enkel in de $x$- en $z$-richting. De beperkingen worden eerst behandeld, waarna de schuifspanningen in andere richtingen worden besproken.
+De vorige keer hebben we gekeken naar [schuifspanningen in rechthoekige doorsnedes](../shear_rect/instructie.md). In deze instructie breiden we dat uit naar schuifspanningen in algemene dikwandige doorsnedes. Voor niet-rechthoekige dikwandige doorsnede kunnen we hetzelfde model gebruiken, echter komen daar een aantal beperkingen bij en moeten we ook rekening houden met schuifspanningen in andere richtingen dan enkel in de $x$- en $z$-richting. De beperkingen worden eerst behandeld, waarna de schuifspanningen in andere richtingen worden besproken en tot slot hoe op basis van symmetrie een deel van de schuifspanningen kunnen worden bepaald.
 
 ## Beperkingen van het model
 
@@ -8,12 +8,40 @@ Onze schuifspanningsmodel is gebaseerd op een aantal aannames om van snedekracht
 
 Hieronder is een voorbeeld van simulatie getoond op basis van elasticiteitstheorie op doorsnedeniveau. De vectoren geven de richting aan van de schuifspanningen en de kleur en grootte de absolute waarde (donkerblauw lage waarde, donkerrood hoge waarde).
 
-```{figure} ./instructie_data/RC-B_05_34.png
+````{figure-start} 
 :bib: IDEAStatiCa_shear_RCS
 :show: author, license, copyright, source
 :placement: caption
 :name: simulation_shear_stresses
+:class: dark-light
+````
+
+:::::{grid-center}
+
+::::{grid-item}
+:columns: auto
+```{image} ./instructie_data/RC-B_05_34_1.png
+:width: 200px
 ```
+::::
+
+::::{grid-item}
+:columns: auto
+```{image} ./instructie_data/RC-B_05_34_2.png
+:width: 200px
+```
+::::
+
+::::{grid-item}
+:columns: auto
+```{image} ./instructie_data/RC-B_05_34_3.png
+:width: 200px
+```
+::::
+
+:::::
+````{figure-end}
+````
 
 De beperkingen van ons model voor niet-rechthoekige dikwandige doorsneden zijn de volgende:
 
@@ -29,23 +57,36 @@ De beperkingen van ons model voor niet-rechthoekige dikwandige doorsneden zijn d
 
     De getoonde afschuifvlakken in onderstaande figuur zitten dicht bij een (plotselinge) overgang in de breedte van de doorsnede. De schuifspanningen zijn daar dus niet evenredig verdeeld.
 
-    ```{figure} ./instructie_data/bsprong.svg
+    ::::{grid-center}
+    :::{grid-item}
+    :columns: auto
+    ```{figure} ./instructie_data/bsprong_1.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
     ```
+    :::
+    :::{grid-item}
+    :columns: auto
+    ```{figure} ./instructie_data/bsprong_2.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+    ::::
 
-Daarnaast heeft de observatie dat de schuifspanningen dwars op de vrije randen van een doorsnede nul moeten zijn ook invloed op de geldigheid van ons model voor niet-rechthoekige doorsneden. Ons model geeft schuifspanning in de richting loodrecht op het afschuifvlak, maar als de randen van de doorsnede niet in diezelfde lopen loopt een component van de schuifspanning in de richting van de vrije rand. Die component moet daar nul zijn, wat niet gegarandeerd is met ons model.
+-   Daarnaast heeft de observatie dat de schuifspanningen dwars op de vrije randen van een doorsnede nul moeten zijn ook invloed op de geldigheid van ons model voor niet-rechthoekige doorsneden. Ons model geeft schuifspanning in de richting loodrecht op het afschuifvlak, maar als de randen van de doorsnede niet in diezelfde lopen loopt een component van de schuifspanning in de richting van de vrije rand. Die component moet daar nul zijn, wat niet gegarandeerd is met ons model.
 
-:::::{example}
+    In de onderstaande figuren kunnen de verticale spanningen niet matchen met de eis van nulspanningen loodrecht op de twee schuine vrije randen, waarmee het model dus ongeldig is.
 
-In onderstaande figuur kunnen de verticale spanningen niet matchen met de eis van nulspanningen loodrecht op de twee schuine vrije randen, waarmee het model dus ongeldig is.
-
-```{figure} ./instructie_data/randen.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-
-Links de schuifspanningen volgens ons model met horizontale afschuifvlakken, rechts nulspanningen getoond loodrecht op de vrije randen.
-```
-
-:::::
+    ::::{grid-center} 1 1 2 2
+    :::{grid-item-card} Schuifspanningen volgens ons model met horizontale afschuifvlakken
+    ```{figure} ./instructie_data/randen_1.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+    :::
+    :::{grid-item-card} Nulspanningen loodrecht op de vrije randen
+    ```{figure} ./instructie_data/randen_2.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+    :::
+    ::::
 
 Daarmee kunnen we de schuifspanningsformule voor dikwandige doorsneden dus alleen toepassen op afschuivende vlakken:
 
@@ -53,42 +94,42 @@ Daarmee kunnen we de schuifspanningsformule voor dikwandige doorsneden dus allee
 - die ver af liggen van overgangen in breedte van de doorsnede
 - waarvan de vrije randen loodrecht op de afschuifvlakken lopen.
 
-Als niet aan deze voorwaarden wordt voldaan zou wel een totale kracht kunnen worden gevonden die moet worden overgedragen in het afschuivend vlak, maar de verdeling van de schuifspanningen in dat vlak kan niet worden bepaald met de schuifspanningsformule.
+## Schuifspanningen in andere richtingen
 
-### Schuifspanningen in andere richtingen
+Tot nu toe hebben we enkel snedes genomen horizontaal in het $y,z$-vlak. Echter kan het schuifspanningsmodel ook in andere richtingen worden toegepast. De schuifspanning die dan wordt berekend is de schuifspanning loodrecht op het snedevlak en evenwijdig aan de rand. De eerder besproken aannames en beperkingen blijven daarbij geldig:
 
-Niet-rechthoekige doorsnedes zouden kunnen voldoen aan alle aannames, maar niet in de $y$- of $z$-richting. Als er een afschuifvlak wordt genomen dat niet loodrecht op de $z$-as staat, bijvoorbeeld een verticaal afschuifvlak in het $y,z$-vlak, dan kan ons schuifspanningsmodel ook worden toegepast. Net zoals voorheen moet het afschuifvlak loodrecht op de randen worden genomen. De schuifspanning die dan wordt berekend is de schuifspanning loodrecht op het snedevlak en evenwijdig aan de rand, maar dus niet per sé in de $z$-richting.
-
-:::::{example}
-
-In onderstaande figuur zijn een aantal mogelijke afschuifvlakken getoond, altijd loodrecht op de vrije randen van de doorsnede.
-
-```{figure} ./instructie_data/nonz.svg
+```{figure} ./instructie_data/nonz_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
 ```
 
-:::::
+Hierbij gelden een aantal implicaties:
 
-Voor verticale afschuifvlakken (in horizontale doorsnededelen) geldt dat de schuifspanningen linear verlopen over de 'hoogte' (in horizontale richting) van het constructiedeel, mits de breedte van het afschuifvlak constant blijft. Dit kan op vergelijkbare wijze worden afgeleid als het parabolisch verband wat werd gevonden voor horizontale afschuifvlakken in verticale delen.
+-   Voor verticale afschuifvlakken (in horizontale doorsnededelen) geldt dat de schuifspanningen linear verlopen in de horizontale richting van het constructiedeel:
 
-::::::{volledige-afleiding}
+    :::{figure} ./instructie_data/nonz_1.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    :::
 
-Om het schuifspanningsverloop te bepalen, kunnen we de formule voor de gemiddelde schuifspanning herschrijven door het statisch moment uit te werken voor een constante breedte:
+    Dit kan op vergelijkbare wijze worden afgeleid als het parabolisch verband wat werd gevonden voor horizontale afschuifvlakken in verticale delen.
 
-$$
-\begin{align*}
-\tau_{\rm{gem}} &= -\cfrac{V_z \, S_{z}^{\rm{a}}}{b \, I_{zz}} \\
-\tau_{\rm{gem}} &= -\cfrac{V_z \, \int_{A^{\rm{a}}} z \, dA^{\rm{a}} }{b \, I_{zz}} \\
-\tau_{\rm{gem}} &= -\cfrac{V_z \, z \int_{A^{\rm{a}}} \, dA^{\rm{a}} }{b \, I_{zz}} \\
-\tau_{\rm{gem}} &= -\cfrac{V_z \, z \, A^{\rm{a}}}{b \, I_{zz}}
-\end{align*}
-$$
+    ::::::{volledige-afleiding}
 
-Het statisch moment is dus niet afhankelijk van $z$, waarmee de spanning alleen maar toeneemt door de lineair toenemende waarde van $A^{\rm{a}}$.
+    Om het schuifspanningsverloop te bepalen, kunnen we de formule voor de gemiddelde schuifspanning herschrijven door het statisch moment uit te werken voor een variërend afschuivend deel op het horizontale doorsnededeel:
 
-::::::
+    $$
+    \begin{align*}
+    \tau_{\rm{gem}} &= -\cfrac{V_z \, S_{z}^{\rm{a}}}{b \, I_{zz}} \\
+    \tau_{\rm{gem}} &= -\cfrac{V_z \, {\int_{A^{\rm{a}}} z \, dA^{\rm{a}}}}{b \, I_{zz}} \\
+    \tau_{\rm{gem}} &= -\cfrac{V_z \, \underbrace{z \int_{A^{\rm{a}}} \, dA^{\rm{a}}}_{z \rm{ \, is \, even \, groot \, voor \, elke \, horizontale \,} dA^{\rm{a}} }}{b \, I_{zz}} \\
+    \tau_{\rm{gem}} &= -\cfrac{V_z \, z \, A^{\rm{a}}}{b \, I_{zz}}
+    \end{align*}
+    $$
 
-In plaats van $h \gg b$ geldt voor gekromde delen van de constructie dat $R \gg b$ moet gelden, met $R$ de straal van kromming van het gekromde deel.
+    Waarmee de spanning alleen maar toeneemt door de lineair toenemende waarde van $A^{\rm{a}}$.
+
+    ::::::
+
+-   In plaats van $h \gg b$ geldt voor gekromde delen van de constructie dat $R \gg b$ moet gelden, met $R$ de straal van kromming van het gekromde deel.
 
 :::::{example}
 
@@ -123,6 +164,8 @@ In onderstaande figuur is een mogelijke geknikte afschuifvlak getoond.
 ```
 
 :::::
+
+## Symmetrie zonder schuifspanningsmodel
 
 Ongeacht dat de richting van de schuifspanningen en daarmee de richting van het afschuifvlak niet altijd te bepalen zijn, kunnen we vanwege symmetrie op sommige delen van de doorsnede wel de richting bepalen (zonder waarde). In het middel van de getoonde doorsnedes moet de schuifspanning wel verticaal lopen, anders is er geen symmetrisch schuifspanningsverloop mogelijk.
 

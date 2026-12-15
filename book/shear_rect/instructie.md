@@ -413,8 +413,6 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
 
 -   Daarnaast moeten de schuifspanningen dwars op de vrije oppervlakten van een doorsnede nul moeten zijn: vanwege zowel de relatie $\sigma_{zx} = \sigma_{xz}$ als dat het statisch moment van het afschuivende gedeelte $0$ nadert.
 
-    In het onderstaande voorbeeld is voor een rechthoekige doorsnede de nulspanning $\sigma_{zx}$ expliciet aangegeven, waarmee ook de spanning in het doorsnedevlak $\sigma_{xz}$ nul is.
-
     ```{figure} ./instructie_data/randen.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
     ```
@@ -444,31 +442,41 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
 
     ::::::
 
--   Tot slot kunnen we de formule simplificeren door het teken direct te relateren aan de richting van de snedekracht. De resultante van de schuifspanning werkt namelijk altijd in de richting van de snedekracht.
+-   Tot slot kunnen we de formule simplificeren door het teken direct te relateren aan de richting van de snedekracht. De resultante van de schuifspanning werkt namelijk altijd in de richting van de snedekracht. We kunnen daarmee de formule herschrijven naar: $ \left| \tau_{\rm{gem}} \right|  = \cfrac{\left|  V_{z} \, S_{z}^{\rm{a}}  \right|}{b \, I_{zz}} $.
 
-    Hieronder is een voorbeeld getoond van een stuk balk met dwarskrachten en een verdeelde belasting. De richting van de (resultante van de) schuifspanningen in de doorsnede moet overeenkomen met de richting van de dwarskracht.
+    ::::::{grid-center}
 
-    ::::{grid-center} 1 1 2 2
-
-    :::{grid-item}
-
+    :::::{grid-item-card} Richting van dwarskracht
+    :columns: 12
     ```{figure} ./instructie_data/richtingen_1.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
     ```
 
-    :::
+    :::::
 
+    :::::{grid-item-card} Richting van schuifspanningen
+    :columns: 12
+    
+    ::::{grid-center} 1 1 2 2
     :::{grid-item}
-
+    :columns: auto
     ```{figure} ./instructie_data/richtingen_2.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
     ```
-
     :::
-
+    :::{grid-item}
+    :columns: auto
+    ```{figure} ./instructie_data/richtingen_3.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
+    ```
+    :::
     ::::
 
-    We kunnen daarmee de formule herschrijven naar: $ \left| \tau_{\rm{gem}} \right|  = \cfrac{\left|  V_{z} \, S_{z}^{\rm{a}}  \right|}{b \, I_{zz}} $.
+    :::::
+
+    ::::::
+
+    
 
 :::::::::
 ::::::::::

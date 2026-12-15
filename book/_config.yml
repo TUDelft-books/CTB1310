@@ -143,6 +143,8 @@ sphinx:                                              # Options passed on to the 
         base: grid
         options:
           class-container: center-grid
+          gutter: 1
+          padding: 0
       question-short-answer:
         base: question
         argument: Opgave
