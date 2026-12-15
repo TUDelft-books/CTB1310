@@ -7,9 +7,10 @@ Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CTS
 
 Gegeven is de volgende constructie en doorsnede in $\rm{D}$. Het is een versimpeld model van de [Prinses Amaliabrug, een fietsbrug in Dordrecht](https://www.ad.nl/dordrecht/zes-tips-om-het-hoofd-koel-te-houden~a2c4481b5/).
 
-::::{grid} 2
+::::{grid-center} 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./lesoefening2_data/constructie.svg
 :class: sticky-margin
@@ -27,6 +28,7 @@ Gegeven is de volgende constructie en doorsnede in $\rm{D}$. Het is een versimpe
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./lesoefening2_data/doorsnede.svg
 :class: sticky-margin
@@ -59,9 +61,10 @@ Waarvoor de wringspanningen ten gevolge van verwringing gevraagd zijn net rechts
 
 Gegeven zijn twee 3D-weergaves van de constructie
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./lesoefening2_data/optie1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/failure_criteria
@@ -75,6 +78,7 @@ Optie 1
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./lesoefening2_data/optie2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/failure_criteria

@@ -4,9 +4,10 @@ Tot nu toe hebben we enkel gerekend aan normaalspanningen, en enkel door buiging
 
 Dit is voor te stellen door twee op elkaar liggende balken te beschouwen die doorbuigen. Als je deze twee balken aan elkaar zou willen lijmen zodat deze werken als één balk, zouden schuifspanningen nodig zijn die de onderliggende afschuiving van de twee afzonderlijke balken door buiging zouden tegengaan:
 
-::::{grid} 2
+::::{grid-center} 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/stacked_1.svg
 :width: 250px
@@ -16,6 +17,7 @@ Dit is voor te stellen door twee op elkaar liggende balken te beschouwen die doo
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/stacked_2.svg
 :width: 250px
@@ -32,7 +34,7 @@ We gaan op zoek naar de relatie tussen snedekrachten en schuifspanningen.
 
 Voordat we de schuifspanningen kunnen bepalen, moeten we eerst beseffen dat schuifspanningen ook vervormingen veroorzaken, net zoals dat normaalspanningen vervormingen veroorzaakten. Normaalspanningen zorgden voor rek, waarbij schuifspanningen zorgen voor afschuiving:
 
-::::{grid} 2
+::::{grid-center} 2
 :gutter: 1
 :padding: 0
 
@@ -89,7 +91,7 @@ Het blauwe vlak is vlak waardoor we de balk hebben doorgesneden.
 
 De verdeling van schuifspanningen op onze dwarsdoorsnedes zijn nog onbekend (dus onbekende functie van $y$ en $z$), maar voor de normaalspanningen geldt de eerder afgeleide formule $\sigma = \cfrac{M_z \cdot z}{I_{zz}}$, met aan de rechterzijde een moment van $M_z + \Delta M_z$.
 
-::::{grid} 1 1 2 2
+::::{grid-center} 1 1 2 2
 :gutter: 1
 :padding: 0
 
@@ -127,7 +129,7 @@ Nu stellen we een vrijlichaamsschema op met spanningen voor een deel van de dwar
 
 De spanningen op dit afschuivende deel kunnen ook worden aangegeven in het vrijlichaamsschema. Op de onderkant van dit afgeschoven deel werkt mogelijk een schuifspanning met onbekend verloop (dus als functie van $x$ en $y$), maar geen normaalspanningen:
 
-::::{grid} 1 1 2 2
+::::{grid-center} 1 1 2 2
 :gutter: 1
 :padding: 0
     
@@ -223,7 +225,7 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
 
     Voor afschuivende vlakken blijkt deze gemiddelde schuifspanning terecht als de breedte van het deel van de doorsnede waar de schuifspanningen worden bepaald veel kleiner is dan de hoogte deze doorsnede.
 
-    :::::::{grid} 1 1 2 2
+    :::::::{grid-center} 1 1 2 2
     :gutter: 1
     :padding: 0
 
@@ -275,7 +277,7 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
 
     De doorsnede moet zijn prismatisch zijn. Hieronder is een voorbeeld getoond van een wel- en niet-prismatische balk (hier met afwijkende $I_{zz}$ en $A^{\rm{a}}$ in de linker en rechter doorsnede). Voor de tweede doorsnede is de schuifspanningsformule niet geldig.
 
-    :::::{grid} 2
+    :::::{grid-center} 2
     :gutter: 1
     :padding: 0
 
@@ -305,7 +307,7 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
 
     Alleen als het afschuivend vlak loodrecht staat op de randen van de doorsnede is de schuifspanning uniform over het afschuivend vlak en dus gelijk aan de gemiddelde schuifspanning. Zonder deze aanname is de schuifspanning niet uniform over het afschuivend vlak en is de schuifspanningsformule dus niet geldig.
 
-    :::::{grid} 2
+    :::::{grid-center} 2
     :gutter: 1
     :padding: 0
 
@@ -379,11 +381,12 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
 
 -   Aangezien de spanningen constant zijn over de breedte kunnen we de spanningen daarom in het $x,z$-vlak of $y,z$-vlak tekenen in plaats van in 3D:
 
-    ::::{grid} 2
+    ::::{grid-center} 2
     :gutter: 1
     :padding: 0
 
     :::{grid-item-card} Schuifspanningen in het $x,z$-vlak
+    :columns: 6
 
     ```{figure} ./instructie_data/2d_spanningen.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
@@ -392,6 +395,7 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
     :::
 
     :::{grid-item-card} Schuifspanningen in het $y,z$-vlak
+    :columns: 6
 
     ```{figure-start} ./instructie_data/2d_spanningen_yz.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
@@ -444,7 +448,7 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
 
     Hieronder is een voorbeeld getoond van een stuk balk met dwarskrachten en een verdeelde belasting. De richting van de (resultante van de) schuifspanningen in de doorsnede moet overeenkomen met de richting van de dwarskracht.
 
-    ::::{grid} 1 1 2 2
+    ::::{grid-center} 1 1 2 2
 
     :::{grid-item}
 

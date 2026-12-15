@@ -19,9 +19,10 @@ Voor de afleiding van spanningen in ronde massieve doorsnedes en ringen maken we
 
 De doorsnedes blijven vlak en loodrecht op ‘vezels’ staan, waarmee de vorm van de doorsnede behouden blijft en het rekverloop lineair is in $z$-richting.
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/assump_bending_1.svg
 :scale: 100
@@ -30,6 +31,7 @@ De doorsnedes blijven vlak en loodrecht op ‘vezels’ staan, waarmee de vorm v
 
 :::
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/assump_bending_2.svg
 :scale: 100
@@ -49,9 +51,10 @@ Normaalspanningen en -rekken hebben een lineair verband ($\sigma = E \varepsilon
 
 De doorsnedes blijven vlak en radiale lijnen blijven recht, waarmee de cirkelvormige vorm van de doorsnede behouden blijft en het rekverloop lineair is in radiale richting.
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/assump_torsion_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
@@ -61,6 +64,7 @@ De doorsnedes blijven vlak en radiale lijnen blijven recht, waarmee de cirkelvor
 
 :::
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/assump_torsion_2.svg
 :scale: 100
@@ -109,9 +113,10 @@ $$
 
 Het polair traagheidsmoment voor verschillende doorsnedes is hieronder getoond:
 
-::::{grid} 1 2 3 3
+::::{grid-center} 1 2 3 3
 
 :::{grid-item}
+:columns: auto
 ```{figure-start} ./instructie_data/schijf.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
 ```
@@ -125,6 +130,7 @@ $$
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./instructie_data/dikwandig_ring.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
@@ -140,6 +146,7 @@ $$
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./instructie_data/dunwandig_ring.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
@@ -327,9 +334,10 @@ Het bepalen van de schuifspanningen ten gevolge van wringing wordt getoond in he
 
 Gegevens is de volgende constructie en twee dunwandige doorsnedes:
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./instructie_data/Constructie.svg
 :class: sticky-margin
@@ -345,6 +353,7 @@ De uitwendige krachten en oplegreacties grijpen aan in het dwarskrachtencentrum.
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/doorsnede_1.svg
 :class: sticky-margin
@@ -354,6 +363,7 @@ De uitwendige krachten en oplegreacties grijpen aan in het dwarskrachtencentrum.
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./instructie_data/doorsnede_2.svg
 :class: sticky-margin

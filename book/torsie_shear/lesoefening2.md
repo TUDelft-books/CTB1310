@@ -7,9 +7,10 @@ Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CTS
 
 Gegeven is de volgende constructie en doorsnede.
 
-::::{grid} 2
+::::{grid-center} 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./lesoefening2_data/constructie.svg
 :class: sticky-margin
@@ -24,6 +25,7 @@ De uitwendige krachten en oplegreacties grijpen aan in het midden van de doorsne
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} lesoefening2_data/doorsnede.svg
 :class: sticky-margin

@@ -13,9 +13,10 @@ Als je nog geen toegang hebt tot deze toets, registreer je dan via [deze link](h
 
 Gegeven is de volgende constructie en doorsnede:
 
-:::::{grid}
+:::::{grid-center}
 
 ::::{grid-item}
+:columns: auto
 
 ```{figure} ./COZ2_data/constructie.svg
 :figclass: sticky-margin
@@ -24,6 +25,7 @@ Gegeven is de volgende constructie en doorsnede:
 
 ::::
 ::::{grid-item}
+:columns: auto
 
 ```{figure} ./COZ2_data/doorsnede.svg
 :figclass: sticky-margin

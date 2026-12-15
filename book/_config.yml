@@ -138,15 +138,7 @@ sphinx:                                              # Options passed on to the 
         base: "prf:assumption"
         options:
           nonumber: true
-      grid-item-card:
-        base: grid-item-card
-        options:
-          columns: auto
-      grid-item:
-        base: grid-item
-        options:
-          columns: auto
-      grid:
+      grid-center:
         base: grid
         options:
           class-container: center-grid

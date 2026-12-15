@@ -2,9 +2,10 @@
 
 Gegeven is de volgende constructie:
 
-::::{grid} 1 1 2 2
+::::{grid-center} 1 1 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./lesoefening2/constructie_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect_oef
@@ -14,6 +15,7 @@ Gegeven is de volgende constructie:
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./lesoefening2/constructie_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect_oef

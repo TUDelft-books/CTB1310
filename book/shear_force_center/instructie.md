@@ -142,9 +142,10 @@ Hieronder is een voorbeeld getoond van een doorsnede die belast wordt met enkel 
 
 Bij een belasting in het normaalkrachtencentrum is er dus enkel rek en geen buiging. De ligging van het normaalkrachtencentrum nu gecontroleerd worden door deze gelijk te stellen aan het aangrijpingspunt van de resultante ({numref}`fig:normal_force_center_force`) van de normaalspanningen ({numref}`fig:normal_force_center_stresses`).
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/NC_2.svg
 :name: fig:normal_force_center_force
@@ -154,6 +155,7 @@ Bij een belasting in het normaalkrachtencentrum is er dus enkel rek en geen buig
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/NC_1.svg
 :name: fig:normal_force_center_stresses
@@ -173,9 +175,10 @@ In dit geval zijn er geen buigspanningen.
 
 Hoewel we enkel experimenteel weten dat er een punt is waar een dwarskracht enkel voor buiging zorgt, kunnen we de ligging van het dwarskrachtencentrum wel vinden door deze gelijk te stellen aan het aangrijpingspunt van de resultante ({numref}`fig:shear_center_force`) van de schuifspanningen ({numref}`fig:shear_center_stresses`) ten gevolge van enkel buiging.
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/DC_2.svg
 :name: fig:shear_center_force
@@ -185,6 +188,7 @@ Hoewel we enkel experimenteel weten dat er een punt is waar een dwarskracht enke
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/DC_1.svg
 :name: fig:shear_center_stresses
@@ -211,9 +215,10 @@ Deze volledige symmetrische doorsnedes zijn de enige doorsnedes waarbij het dwar
 
 Voor de volgende twee doorsnedes is dat het geval:
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/DC_rond_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
@@ -222,6 +227,7 @@ Voor de volgende twee doorsnedes is dat het geval:
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/DC_rond_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
@@ -240,9 +246,10 @@ Voor doorsnedes die slechts in één richting symmetrisch is ligt het dwarskrach
 
 De volgende twee doorsnedes zijn symmtrisch in de $z$-richting, het dwarskrachtencentrum ligt dan op de symmetrieas.
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/DC_symmetrie_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
@@ -251,6 +258,7 @@ De volgende twee doorsnedes zijn symmtrisch in de $z$-richting, het dwarskrachte
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/DC_symmetrie_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
@@ -269,9 +277,10 @@ Het berekenen van de resultante van de schuifspanningen ten gevolge van buiging 
 
 Voor de volgende doorsnedes is ons schuifspanningsmodel maar beperkt geldig, dus kunnen we de locatie van het dwarskrachtencentrum niet exact bepalen. Echter geldt vanwege symmetrie nog wel dat het dwarskrachtencentrum ergens op de symmetrieas ligt.
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/DC_niet_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
@@ -280,6 +289,7 @@ Voor de volgende doorsnedes is ons schuifspanningsmodel maar beperkt geldig, dus
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/DC_niet_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
@@ -297,9 +307,10 @@ Voor simpele dunwandige doorsnedes bestaand uit slechts twee rechte randen kan h
 
 Voor de twee doorsnedes hieronder geldt dat het dwarskrachtencentrum direct gevonden kan worden.
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/dunwandig_DC_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
@@ -308,6 +319,7 @@ Voor de twee doorsnedes hieronder geldt dat het dwarskrachtencentrum direct gevo
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/dunwandig_DC_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
@@ -338,9 +350,10 @@ Het bepalen van het dwarskrachtencentrum wordt getoond in het volgende voorbeeld
 
 Gegevens is de volgende constructie en doorsnede:
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/constructie.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
@@ -348,6 +361,7 @@ Gegevens is de volgende constructie en doorsnede:
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/doorsnede.svg
 :class: sticky-margin

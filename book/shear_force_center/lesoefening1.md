@@ -37,9 +37,10 @@ Bepaal de doorsnedegrootheden.
 
 Gegeven zijn 6 mogelijke werklijnen/assen waarop het dwarskrachtencentrum kan liggen.
 
-::::{grid} 3 3 3 3
+::::{grid-center} 3 3 3 3
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./lesoefening_data/optie_1.svg
 :scale: 75
@@ -51,6 +52,7 @@ Optie 1
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./lesoefening_data/optie_2.svg
 :scale: 75
@@ -62,6 +64,7 @@ Optie 2
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./lesoefening_data/optie_3.svg
 :scale: 75
@@ -73,6 +76,7 @@ Optie 3
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./lesoefening_data/optie_4.svg
 :scale: 75
@@ -84,6 +88,7 @@ Optie 4
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./lesoefening_data/optie_5.svg
 :scale: 75
@@ -95,6 +100,7 @@ Optie 5
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./lesoefening_data/optie_6.svg
 :scale: 75
