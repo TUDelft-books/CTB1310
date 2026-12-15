@@ -104,6 +104,16 @@ sphinx:                                              # Options passed on to the 
         argument: Uitwerking
         append_options:
           class: solution dropdown
+      antwoord:
+        base: admonition
+        argument: Antwoord
+        append_options:
+          class: solution dropdown
+      veelgemaakte-fouten:
+        base: admonition
+        argument: Veelgemaakte fouten
+        append_options:
+          class: remark dropdown
       stappenplan:
         base: admonition
         argument: Stappenplan
@@ -126,6 +136,10 @@ sphinx:                                              # Options passed on to the 
         base: "prf:assumption"
         options:
           nonumber: true
+      grid-item-card:
+        base: grid-item-card
+        options:
+          columns: auto
       grid-item:
         base: grid-item
         options:
