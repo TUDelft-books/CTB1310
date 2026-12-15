@@ -40,7 +40,7 @@ Waarvoor de normaalspanningen en schuifspanningen zijn gevraagd op het punt waar
 ```{h5p} https://tudelft.h5p.com/content/1292808797014360677/embed
 ```
 
-:::::
+::::
 
 :::::{exercise}
 
@@ -58,12 +58,47 @@ Bepaal de relevante snedekrachten
 
 :::::
 
+% solution_start
+
+::::{uitwerkingen}
+
+De dwarskracht is afkomstig van de lineare q-last, deze is:
+$$
+\begin(align*)
+V = 0.5 \cdot 9 \cdot 1 = 4.5 \rm{kN}
+\end{align*}
+$$
+
+Voor het torsie moment kijken we naar het linear verdeelde moment, deze is:
+$$
+\begin{align*}
+M_t = 0.5 \cdot 7 \cdot 4.5 = 16.75 \rm{kNm}
+\end{align*}
+$$
+
+::::
+
 :::::{exercise}
 
 Bepaal de doorsnedegrootheden
 
 ```{h5p} https://tudelft.h5p.com/content/1292808814792328207/embed
 ```
+
+:::::
+
+% solution_start
+
+::::{uitwerkingen}
+
+Doordat de doorsnede symmetrisch is in het x, z vlak ligt het dwarskrachtencentrum op deze as. Dus $\bar{y} = 0$.
+
+Voor $\bar{z}$ t.o.v. de bovenzijde komen we op het volgende uit:
+$$
+\begin{align*}
+\bar{z} = \frac{(420 \cdot 11) \cdot 0 + 2 \cdot (200 \cdot 11) \cdot 100}{420 \cdot 11 + 2 \cdot (200 \cdot 11)} = \frac{2000}{41} = 48.78 \rm{mm}
+\end{align*}
+$$
 
 :::::
 
