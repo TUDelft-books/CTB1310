@@ -64,17 +64,17 @@ De verdeelde belasting werkt naast het dwarskrachtencentrum, dus dit veroorzaakt
 
 % solution_end
 
-:::::{exercise}
-
-::::{question-short-answer}
-:showanswer:
+:::::{question-short-answer}
 
 Wat weet je over de vorm van de wringende momentenlijn.
 
 ---
 DS[constant; {lineair}; parabolisch]
+> De constante verdeelde belasting treedt op naast het dwarskrachtencentrum, dus het inwendig wringend moment neemt over de lengte met telkens dezelfde groei.
 DS[{0}; een nog onbekende waarde]
+> Dit is een vrij uiteinde, dus het inwendig wringend moment is gelijk aan 0.
 DS[geen sprong; {een sprong}]
+> De puntlasten zorgen voor een uitwendig wringend moment, wat een sprong veroorzaakt inde wringende momentenlijn.
 ^^^
 ?
 - De wringende momentenlijn verloopt tussen de punten $\rm{A}$ en $\rm{B}$, $\rm{B}$ en $\rm{C}$, etc {gap}.
