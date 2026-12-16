@@ -67,11 +67,11 @@ Om de maximale dwarskracht te bepalen, tekenen we een dwarskrachtenlijn.
 ```
 De maximale dwarskracht blijkt gelijk te zijn aan:
 
-$$V_m = 22.5kN $$
+$$V_m = 22.5 \, \rm{kN}$$
 
 Er geldt als eis: 
 
-$$\tau \le 0.6\text{ MPa}$$
+$$\tau \le 0.6\, \rm{MPa}$$
 
 Hieruit volgt: 
 
