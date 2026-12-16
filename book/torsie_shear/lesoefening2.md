@@ -87,8 +87,6 @@ M[15.75]
 ---
 ```
 
-:::::
-
 % solution_start
 
 ::::{uitwerking}
