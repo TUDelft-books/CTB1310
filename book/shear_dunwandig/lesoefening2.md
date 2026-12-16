@@ -22,7 +22,26 @@ Gegeven zijn zes mogelijke schuifspanningsverdelingen.
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_stresses
 ```
 
-```{h5p} https://tudelft.h5p.com/content/1292779162260344597/embed
+<!-- Converted from https://tudelft.h5p.com/content/1292779162260344597/embed; review before publishing. -->
+```{question-multiple-choice-inline}
+:variant: multiple-select
+:columns: 1
+
+Welk schuifspanningsverloop kan juist zijn?
+
+---
+[ ] Variant 1
+> De schuifspanningen moeten in de richting van de wand lopen
+[ ] Variant 2
+> Dit schuifspanningsverloop hoort bij wringing, wat later in dit vak nog behandeld zou worden.
+[ ] Variant 3
+> De schuifspanningen in de horizontale delen zijn niet gelijk aan 0.
+[ ] Variant 4
+> De schuifspanning moeten in de richting van de wanden lopen
+[ ] Variant 5
+> Het schuifspanningsverloop moet gekromd zijn om de schuine zijde en lineair op de horizontale zijde. Daarnaast moet de spanning in het midden gelijk zijn aan 0.
+[x] Variant 6
+---
 ```
 
 :::::
@@ -41,7 +60,22 @@ Variant 6 is correct. De dwarskracht werkt in z-richting, dus linear schuifsspan
 
 Bepaal de doorsnedegrootheden
 
-```{h5p} https://tudelft.h5p.com/content/1292779169041444447/embed
+<!-- Converted from https://tudelft.h5p.com/content/1292779169041444447/embed; review before publishing. -->
+```{question-short-answer-inline}
+:variant: gaps
+
+Check je resultaten. Rond af op gehele getallen
+
+---
+MAP[7227;0.025]
+MAP[121;0.025]
+MAP[901;0.025]
+^^^
+?
+- $A \approx$ {gap} $\rm{mm}^2$
+- $\bar{z}_{\rm{N.C.}} \approx$  {gap} $\rm{mm}$
+- $I_{\rm{zz}} \approx$ {gap} $\cdot 10^5 \, \rm{mm}^4$
+---
 ```
 
 :::::
@@ -74,7 +108,28 @@ $$
 
 Bepaal de maximale schuifspanning in de bovenflens, onderflens en het lijf.
 
-```{h5p} https://tudelft.h5p.com/content/1292779172064134117/embed
+<!-- Converted from https://tudelft.h5p.com/content/1292779172064134117/embed; review before publishing. -->
+```{question-short-answer-inline}
+:variant: gaps
+
+Check je resultaten. Rond af op gehele getallen.
+
+---
+MAP[254.1;0.025]
+MRP[40;0.5]
+MAP[125.3;0.025]
+MRP[20;0.5]
+MAP[362;0.025]
+MRP[57;0.5]
+^^^
+?
+- $\left| S^{\rm{a}}_{z,\rm{bovenflens}} \right| =$ {gap} $\rm{cm}^3$
+- $\left|\tau_{\rm{bovenflens}}  \right| \approx$ {gap} $\rm{MPa}$
+- $\left| S^{\rm{a}}_{z,\rm{onderflens}} \right| = $ {gap} $\rm{cm}^3$ 
+- $\left| \tau_{\rm{onderflens}} \right| \approx$ {gap} $\rm{MPa}$
+- $\left| S^{\rm{a}}_{z,\rm{lijf}} \right| \approx$ {gap} $\rm{cm}^3$
+- $\left| \tau_{\rm{lijf}}\right|  \approx $ {gap} $\rm{MPa}$
+---
 ```
 
 :::::
@@ -87,7 +142,7 @@ Voor de bovenflens geldt:
 
 $$
 \begin{align*}
-\left| S_{z,\rm{bovenflens}}^{\rm{a}} \right| &= 7 \cdot 300 \cdot 121^2 = 254100 \, \rm{mm}^3 \approx 251 \, \rm{cm}^3 \\
+\left| S_{z,\rm{bovenflens}}^{\rm{a}} \right| &= 7 \cdot 300 \cdot 121^2 = 254100 \, \rm{mm}^3 = 254.1 \, \rm{cm}^3 \\
 \left| \tau_{\rm{bovenflens}} \right| &= \frac{200000 \cdot 254100}{(7 \cdot 2)\cdot 901 \cdot 10^5} \approx 40 \, \rm{MPa}
 \end{align*}
 $$
@@ -96,7 +151,7 @@ Voor de onderflens geldt:
 
 $$
 \begin{align*}
-\left| S_{z,\rm{onderflens}}^{\rm{a}} \right| &= 7 \cdot 300 \cdot 121^2 = 125300 \, \rm{mm}^3  \approx 125 \, \rm{cm}^3 \\
+\left| S_{z,\rm{onderflens}}^{\rm{a}} \right| &= 7 \cdot 300 \cdot 121^2 = 125300 \, \rm{mm}^3  = 125.3 \, \rm{cm}^3 \\
 \left| \tau_{\rm{onderflens}} \right| &= \frac{200000 \cdot 125300}{(7 \cdot 2)\cdot 901 \cdot 10^5} \approx 20 \, \rm{MPa}
 \end{align*}
 $$
