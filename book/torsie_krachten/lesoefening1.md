@@ -108,16 +108,14 @@ De puntenlasten zorgen voor draaiing van $z$ naar $y$ dus dat is een negatief wr
 
 Wat weet je over de vorm van de wringende momentenlijn?
 ---
-DS[{constant}, lineair, parabolisch]
-DS[{0}, een nog onbekende waarde]
-DS[geen sprong, {een sprong}]
+DS[{constant}; lineair; parabolisch]
+DS[{0}; een nog onbekende waarde]
+DS[geen sprong; {een sprong}]
 ^^^
 ?
-De wringende momentenlijn verloopt tussen de punten $\rm{A}$ en $\rm{B}$, $\rm{B}$ en $\rm{C}$, etc {gap}.
-
-In $\rm{E}$ is het wringend moment gelijk aan {gap}.
-
-Rondom de punten $\rm{B}$, $\rm{C}$, $\rm{D}$ en $\rm{E}$ maakt het wringende moment {gap}.
+- De wringende momentenlijn verloopt tussen de punten $\rm{A}$ en $\rm{B}$, $\rm{B}$ en $\rm{C}$, etc {gap}.
+- In $\rm{E}$ is het wringend moment gelijk aan {gap}.
+- Rondom de punten $\rm{B}$, $\rm{C}$, $\rm{D}$ en $\rm{E}$ maakt het wringende moment {gap}.
 
 ---
 
