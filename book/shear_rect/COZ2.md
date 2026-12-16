@@ -78,8 +78,8 @@ Hieruit volgt:
 $$ \begin{align*}
 \cfrac{\left|V_z \cdot \cancel{b} \cdot \frac{1}{2}h \cdot \frac{1}{4}h\right|}{\cancel{b} \cdot \frac{1}{12}bh^3} &\le 0.6 \\
 \cfrac{V_z \cdot \frac{1}{8}h^2}{\frac{1}{12}bh^3} &\le 0.6 \\
-\cfrac{3|V_z|}{2bh} &\le 0.6 \\
-b &\ge \cfrac{3|V_z|}{2h \cdot 0.6} \\
+\cfrac{3V_z}{2bh} &\le 0.6 \\
+b &\ge \cfrac{3V_z}{2h \cdot 0.6} \\
 b &\ge \frac{3 \cdot 22500}{2 \cdot 450 \cdot 0.6} \\
 b &\ge 125 \, \rm{mm}
 \end{align*} $$
