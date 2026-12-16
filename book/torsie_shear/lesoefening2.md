@@ -152,7 +152,7 @@ Nu kunnen we de traagheidsmomenten berekenen. Het traagheidsmoment van deze door
 
 $$
 \begin{align*}
-I_{zz} &= \sum_{i} \cfrac{b_i \, h_i^3}{12} + b_i \cdot h_i \cdot z_{i \, tot \, N.C.}\\
+I_{zz} &= \sum_{i} \cfrac{b_i \, h_i^3}{12} + b_i \cdot h_i \cdot {z_{i \, tot \, N.C.}}^2\\
 &= 420 \cdot 11 \cdot 48.78^2 + 2 \cdot \frac{11 \cdot 200^3}{12} + 2 \cdot 11 \cdot 200 \cdot (151.22 - 100)^2\\
 &= 37.2 \cdot 10^6 \, \rm{mm^4}
 \end{align*}
