@@ -1,0 +1,80 @@
+::::::{note}
+:class: margin
+
+Deze opgave kan in [ANS](https://ans.app/universities/1/courses/712445/assignments/1995360/go_to) gemaakt worden.
+
+Als je nog geen toegang hebt tot deze toets, registreer je dan via [deze link](https://ans.app/accept/invitations/d2b1d4c9-7986-4fff-9112-9ebcabe0e1b7).
+
+:::::: 
+
+# COZ opgave 3.1
+
+% https://ans.app/repo_questions/70282034/generator
+
+Gegeven is de volgende constructie en doorsnede:
+
+:::::{grid-center}
+
+::::{grid-item}
+:columns: auto
+
+```{figure} ./COZ1_data/constructie.svg
+:figclass: sticky-margin
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_schuif_1
+```
+
+::::
+::::{grid-item}
+:columns: auto
+
+```{figure} ./COZ1_data/doorsnede.svg
+:figclass: sticky-margin
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_schuif_1
+```
+::::
+:::::
+
+::::{exercise}
+
+Teken de schuifspanningsverdeling op een negatieve snede net links van $\rm{C}$.
+
+::::
+
+
+
+::::{exercise}
+
+Bepaal de maximale schuifspanning in de balk.
+
+::::
+
+% solution_start
+
+::::{uitwerking}
+
+Oplegreacties:
+
+- $A_{\rm{v}} = 58.67 $ (↑)
+- $B_{\rm{v}} = 58.67 $ (↑)
+- $C_{\rm{v}} = 29.34 $ (↓)
+
+De dwarskracht net links van $\rm{C}$ is gelijk aan $C_{\rm{v}}$, met dit vervormingsteken: $\positiveshear$
+
+$$I_{zz} = \frac{1}{12} \cdot 120 \cdot 275^3 = 207968750 \ \rm{mm}^4$$
+
+$$b = 120 \ \rm{mm}$$
+
+$$S_z^a = 120 \cdot 137.5 \cdot 68.75 = 1134375 \ \rm{mm}^3$$
+
+$$\tau = \frac{V_z \cdot S_z^a}{b \cdot I_{zz}} = \frac{29.334 \cdot 1134375}{120 \cdot 207968750} = 1.333\ \rm{MPa}$$
+
+Omdat $V$ omhoog gaat gaat de spanning ook omhoog:
+
+```{figure} ./COZ1_data/spanningen.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_schuif_1
+```
+
+::::
+
+% solution_end
+

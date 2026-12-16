@@ -1,20 +1,15 @@
 % Source files on https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsie
 
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
-
+````{bronvermelding}
 Deze pagina is gebaseerd op de [kennisclip 'torsielijn' als onderdeel van het vak 'Constructieve Analyse 3' op de Hogeschool van Amsterdam](https://youtu.be/fqbObUeKPYk) {cite:p}`HvA_torsielijn`
 
-```
 ````
 
 # Instructie wringende momentenlijn bepalen
 
 Net zoals bij krachten en momenten voor buiging, kunnen we ook voor wringende momenten met evenwichtsvergelijkingen oplegreacties en inwendige wringende momenten bepalen. Daarvoor is de aanpak vergelijkbaar met die van buigende momenten.
 
-::::::{prf:algorithm} Bepalen wringende momentenlijn
-:nonumber: true
+::::::{stappenplan} Bepalen wringende momentenlijn
 
 1. Teken het vrijlichaamsschema van de constructie of maak een snede en teken het vrijlichaamschema van een deel van de constructie. Neem wringende momenten aan bij een inklemming of starre verbinding.
 2. Stel de evenwichtsvergelijkingen op voor de wringende momenten rondom een as in dezelfde richting als de staaf: $\sum T_{\rm{as}} = 0$. Alle krachten, buigende en wringende momenten die een draaiing rondom deze as veroorzaken komen in deze evenwichtsvergelijking terecht.
@@ -27,8 +22,7 @@ Net zoals bij krachten en momenten voor buiging, kunnen we ook voor wringende mo
 
 Het bepalen van de wringende momentenlijn wordt getoond op onderstaande voorbeeld.
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 
 ```{figure} ./instructie2_data/torsielijn.svg
 ---
@@ -191,6 +185,3 @@ In hoofdstuk 6.4 van het boek Mechanica, spanningen, vervormingen en verplaatsin
 
 ## Instructies in collegevorm
 Dit onderwerp is [in les 9](https://collegerama.tudelft.nl/Mediasite/Channel/public-ctb1310/watch/5bbcdc16886a48f0b0e92f3396ca041a1d) gepresenteerd in collegevorm van 10:00 tot 1:03:40.
-
-## Oefeningen
-[Opgaves 6.7, 6.8, 6.11, 6.13, 6.30 in hoofdstuk 4.5 van het boek Mechanica, spanningen, vervormingen en verplaatsingen](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/files/TM2vraagstukkenbundel.pdf) {cite:p}`Hartsuijker2013`. Bepaal enkel de wringend momentenlijn en negeer de vragen over stijfheden, spanningen en verplaatsingen. Antwoorden zijn [hier](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/vol2/Chapter6/) beschikbaar.

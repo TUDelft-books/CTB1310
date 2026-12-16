@@ -1,33 +1,56 @@
 # Begeleide oefening 1
 
-In [](./instructie.md) is het schuifspanningsverloop op een positieve snede in doorsnede $\rm{D}$ gevonden voor de volgende constructie:
+In [het voorbeeld](./voorbeeld.md) is het schuifspanningsverloop op een positieve snede in doorsnede $\rm{D}$ gevonden voor de volgende constructie:
 
-```{figure} ./instructie_data/voorbeeld.svg
-:align: center
-:class: sticky-margin
+::::{grid-center} 1 1 2 2
+
+:::{grid-item}
+:columns: auto
+
+```{figure} ./instructie_data/voorbeeld_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-:number:
+:figclass: sticky-margin
 ```
 
-:::::{exercise}
-:nonumber: true
+:::
 
-Wat zijn de schuifspanningen op een aantal andere punten?
+:::{grid-item}
+:columns: auto
 
-```{h5p} https://tudelft.h5p.com/content/1292769916977998897/embed
+```{figure} ./instructie_data/voorbeeld_2.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
+:figclass: sticky-margin
 ```
 
-:::::
+:::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::
+
+::::{question-short-answer}
+
+---
+M[1.5]
+M[-0.38]
+^^^
+?
+Wat zijn de schuifspanningen op de volgende punten:
+
+- $\tau_{\rm{D, \, negatieve \, snede}} \left( y = +15 \, \rm{mm}, z = -45 \, \rm{mm} \right) = $ {gap} $\rm{MPa} \, \left(\downarrow\right)$
+- $\tau_{\rm{net \, links \, van \, C, \, positieve \, snede}} \left( y = -40 \, \rm{mm}, z = +81 \, \rm{mm} \right) = $ {gap} $\rm{MPa} \, \left(\uparrow\right)$
+---
+
+::::
+
+
+% solution_start
+
+::::{uitwerking}
 
 Gevraagd is het schuifspanningsverloop op een negatieve snede in $\rm{D}$.
 
 Allereerst bepalen we de dwarskracht in doorsnede $\rm{D}$. Daarvoor bepalen we eerst de oplegreacties:
 
 ```{figure} ./instructie_data/oplegreacties.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
 
 Vrijlichaamsschema van de gehele constructie.
@@ -40,7 +63,7 @@ $$
 Daarmee kunnen we de dwarskracht in $\rm{D}$ bepalen op een negatieve snede:
 
 $$
-\sum F_{\rm{v}} = 0 \to V_{\rm{D}} = 30 \, \rm{kN} \left(⎽|⎺\right)
+\sum F_{\rm{v}} = 0 \to V_{\rm{D}} = 30 \, \rm{kN} \, \left(\negativeshear\right)
 $$
 
 Nu kunnen we de schuifspanningen bepalen op karakteristieke afschuivende delen in de doorsnede. Het punt van de doorsnede waarop we de schuifspanning moeten bepalen heeft de coordinaten: $\rm{y}= 15, \rm{z} = -45$.
@@ -65,11 +88,11 @@ I_{zz} &= \cfrac{b \, h^3}{12} \\
 \end{align*}
 $$
 
-Daarmee kunnen we de maximale schuifspanning bepalen:
+Daarmee kunnen we de absolute waarde van de maximale schuifspanning bepalen:
 
 $$
 \begin{align*}
-\tau_{\rm{max}} &= \cfrac{\left|V_{z} \, S_{z}^{\rm{a}}\right|}{b \, I_{zz}} \\
+\left| \tau_{\rm{max}} \right| &= \cfrac{\left|V_{z} \, S_{z}^{\rm{a}}\right|}{b \, I_{zz}} \\
 &= \cfrac{\left| 30000 \, \cdot -379687.5 \right|}{125 \cdot 60750000} \\
 &= 1.5 \, \rm{MPa}
 \end{align*}
@@ -84,7 +107,7 @@ Ook is het spanningsverloop net links van $\rm{C}$ gevraagd op een positieve sne
 Door het berekenen van de opleggingsreacties is de dwarskracht in de snede te bepalen:
 
 $$
-\sum F_{\rm{v}} = 0 \to V_{\rm{C_{l}}} = 30 \, \rm{kN} \left(⎺|⎽\right)
+\sum F_{\rm{v}} = 0 \to V_{\rm{C_{l}}} = 30 \, \rm{kN} \, \left(\positiveshear\right)
 $$
 
 Nu kunnen we de schuifspanningen bepalen op karakteristieke afschuivende delen in de doorsnede. Het punt van de doorsnede waarop we de schuifspanning moeten bepalen heeft de coordinaten: $\rm{y}= -40, \rm{z} = 81$. 
@@ -109,11 +132,11 @@ I_{zz} &= \cfrac{b \, h^3}{12} \\
 \end{align*}
 $$
 
-Daarmee kunnen we de maximale schuifspanning bepalen:
+Daarmee kunnen we de absolute waarde van de maximale schuifspanning bepalen:
 
 $$
 \begin{align*}
-\tau_{\rm{max}} &= \cfrac{\left|V_{z} \, S_{z}^{\rm{a}}\right|}{b \, I_{zz}} \\
+\left| \tau_{\rm{max}} \right| &= \cfrac{\left|V_{z} \, S_{z}^{\rm{a}}\right|}{b \, I_{zz}} \\
 &= \cfrac{\left| 30000 \, \cdot 96187.5 \right|}{125 \cdot 60750000} \\
 &= 0.38 \, \rm{MPa}
 \end{align*}
@@ -122,3 +145,5 @@ $$
 Aangezien de dwarskracht naar beneden wijst in de positieve doorsnede is de richting van de schuifspanning ook naar beneden.
 
 ::::
+
+% solution_end

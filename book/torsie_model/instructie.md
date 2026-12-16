@@ -6,9 +6,8 @@ Het spanningsverloop ten gevolge van een wringend moment is over het algemeen er
 
 ## Model ronde massieve doorsnedes en ringen
 
-:::::::{prf:assumption}
-:nonumber: true
-:label: assump_torsion_model_1
+:::::::{assumption}
+:name: assump_torsion_model_1
 
 Voor de afleiding van spanningen in ronde massieve doorsnedes en ringen maken we vergelijkbare aannames als bij de afleiding van buigspanningen:
 
@@ -20,17 +19,14 @@ Voor de afleiding van spanningen in ronde massieve doorsnedes en ringen maken we
 
 De doorsnedes blijven vlak en loodrecht op ‘vezels’ staan, waarmee de vorm van de doorsnede behouden blijft en het rekverloop lineair is in $z$-richting.
 
-::::{grid} 2 2 2 2
-:class-container: center-grid
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
 :columns: auto
 
 ```{figure} ./instructie_data/assump_bending_1.svg
-:align: center
 :scale: 100
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 :::
@@ -38,18 +34,15 @@ De doorsnedes blijven vlak en loodrecht op ‘vezels’ staan, waarmee de vorm v
 :columns: auto
 
 ```{figure} ./instructie_data/assump_bending_2.svg
-:align: center
 :scale: 100
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 :::
 ::::
 
-
-+++
-
+:::{card-footer}
 Normaalspanningen en -rekken hebben een lineair verband ($\sigma = E \varepsilon$), waarmee de vorm van het spanningsverloop gelijk is aan die van het rekverloop.
+:::
 
 :::::
 
@@ -58,17 +51,14 @@ Normaalspanningen en -rekken hebben een lineair verband ($\sigma = E \varepsilon
 
 De doorsnedes blijven vlak en radiale lijnen blijven recht, waarmee de cirkelvormige vorm van de doorsnede behouden blijft en het rekverloop lineair is in radiale richting.
 
-::::{grid} 2 2 2 2
-:class-container: center-grid
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
 :columns: auto
 
 ```{figure} ./instructie_data/assump_torsion_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
 :name: assump_torsion
-:number:
 ```
 
 
@@ -77,16 +67,15 @@ De doorsnedes blijven vlak en radiale lijnen blijven recht, waarmee de cirkelvor
 :columns: auto
 
 ```{figure} ./instructie_data/assump_torsion_2.svg
-:align: center
 :scale: 100
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 :::
 ::::
 
-+++
+:::{card-footer}
 Schuifspanningen en -rekken hebben een lineair verband ($\tau = G \gamma$), waarmee de vorm van het spanningsverloop gelijk is aan die van het rekverloop.
+:::
 
 :::::
 
@@ -97,9 +86,7 @@ Schuifspanningen en -rekken hebben een lineair verband ($\tau = G \gamma$), waar
 Zoals te zien is in {numref}`assump_torsion`, zorgt het wringend moment voor een rotatie van de doorsnede. De cirkelvormige 'vezels' schuiven dus in radiale richting steeds meer af in een lineair verband. Dit zorgt voor een lineair verloop van schuifrekken en schuifspanningen.
 
 ```{figure} ./instructie_data/spanningen.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 
@@ -113,7 +100,7 @@ $$
 \begin{align*}
 M_t &= k \int\limits_A r^2 dA \\
 M_t &=  k \cdot I_{\rm{p}} \\
-k &= \cfrac{M_t}{I_{\rm{p}}} \\
+k &= \cfrac{M_t}{I_{\rm{p}}}
 \end{align*}
 $$
 
@@ -126,15 +113,12 @@ $$
 
 Het polair traagheidsmoment voor verschillende doorsnedes is hieronder getoond:
 
-::::{grid} 1 2 3 3
-:class-container: center-grid
+::::{grid-center} 1 2 3 3
 
 :::{grid-item}
 :columns: auto
 ```{figure-start} ./instructie_data/schijf.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 $$
 I_{\rm{p}} = \cfrac{\pi \cdot R^4}{2}
@@ -149,9 +133,7 @@ $$
 :columns: auto
 
 ```{figure-start} ./instructie_data/dikwandig_ring.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 $$
@@ -167,9 +149,7 @@ $$
 :columns: auto
 
 ```{figure-start} ./instructie_data/dunwandig_ring.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 $$
@@ -183,8 +163,7 @@ $$
 
 ::::
 
-::::::{admonition} Volledige afleiding
-:class: notation, dropdown
+::::::{volledige-afleiding}
 
 Het polair traagheidsmoment voor een massieve cirkelvormige doorsnede met straal $R$ kunnen we afleiden door in polaire coördinaten te integreren:
 
@@ -193,7 +172,7 @@ $$
 I_{\rm{p}} &= \int\limits_A r^2 dA \\
 &=  \int\limits_0^{R}{\int\limits_0^{2 \pi}{ r^3 \, d\theta \, dr}} \\
 &= \int\limits_0^{R}{ 2 \pi \cdot r^3 \, dr} \\
-&= \cfrac{\pi}{2} R^4 \\
+&= \cfrac{\pi}{2} R^4
 \end{align*}
 $$
 
@@ -205,9 +184,8 @@ Op vergelijkbare wijze kan het polaire traagheidsmoment voor andere dikwandige e
 
 Voor niet-ronde doorsnedes hebben we een andere aanpak nodig. De aannames van vlakke doorsnedes en rechte radiale lijnen zijn namelijk niet meer geldig. 
 
-:::::::{prf:assumption}
-:nonumber: true
-:label: assump_torsion_model_2
+:::::::{assumption}
+:name: assump_torsion_model_2
 
 We nemen voor dit model aan dat dat de schuifspanningen constant zijn over de wanddikte vanwege de dunwandigheid.
 :::::::
@@ -217,17 +195,13 @@ Daarnaast moet voor een gesloten doorsnede gelden dat de richtingen van de schui
 Om een functie te bepalen voor de schuifspanningen bekijken we een willekeurige dunwandige niet-ronde gesloten doorsnede:
 
 ```{figure} ./instructie_data/dunwandige_doorsnede.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 Als we een snede maken in deze doorsnede, worden ook de schuifspanningen in de $x$-richting zichtbaar, die gelijk zijn aan de schuifspanningen in de wandrichting ter plekke van het afschuifvlak:
 
 ```{figure} ./instructie_data/afschuifvlak.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 Krachtenevenwicht in de $x$-richting geeft:
@@ -236,7 +210,7 @@ $$
 \begin{align*}
 \sum{F_x} &= 0 \\
 \tau_1 \cdot t_1 \cdot dx - \tau_2 \cdot t_2 \cdot dx &= 0 \\
-\tau_1 \cdot t_1 &= \tau_2 \cdot t_2 \\
+\tau_1 \cdot t_1 &= \tau_2 \cdot t_2
 \end{align*}
 $$
 
@@ -250,8 +224,7 @@ $$
 
 Met voor $A_{\rm{m}}$ het oppervlakte dat wordt ingesloten door door hartlijn van de wanden.
 
-::::::{admonition} Volledige afleiding
-:class: notation, dropdown
+::::::{volledige-afleiding}
 
 Voor de volledige afleiding wordt verwezen naar hoofdstuk 6.3.1 van het boek Mechanica, spanningen, vervormingen en verplaatsingen {cite:p}`Hartsuijker2013`
 
@@ -266,31 +239,24 @@ Ook hier is de aanname van vlakke doorsnedes en rechte radiale lijnen niet meer 
 De meest simpele open doorsnede, een strip, kan geen wringend moment weerstaan als de schuifspanningen constant zijn over de wanddikte omdat de schuifspanningen allemaal in dezelfde richting lopen.
 
 ```{figure} ./instructie_data/simpel.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 Complexere open dunwandige doorsnedes zijn er natuurlijk ook, welke kunnen worden gezien als een combinatie van wandsegmenten en dus ook geen resultant wringed moment kunnen opleveren. Bijvoorbeeld een I-ligger kan worden gezien als een combinatie van drie wandsegmenten: twee flenzen en het lijf:
 
 ```{figure} ./instructie_data/dunwandig_i.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
-:::::::{prf:assumption}
-:nonumber: true
-:label: assump_torsion_model_3
+:::::::{assumption}
+:name: assump_torsion_model_3
 
 Omdat een constant schuifspanningsprofiel geen wringend moment kan opnemen wordt er een lineair toenemende schuifspanning aangenomen vanuit het midden van de wand naar de buitenkant. Deze spanningen lopen als het ware rond in de doorsnede en kunnen dus wel een resulterend wringend moment veroorzaken.
 
 Dit lineaire verband is een versimpeling en in werkelijkheid is het spanningsverloop complexer. Zeker in de buurt van overgangen en hoeken schiet dit model tekort. Voor dunwandige doorsnedes zijn deze invloeden beperkt. Dit model is daarom alleen geschikt voor dunwandige doorsnedes, ook al wordt deze hieronder getoond als dikwandige doorsnede om het spanningsverloop duidelijk te maken.
 
 ```{figure} ./instructie_data/I-balk.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 :::::::
@@ -298,14 +264,11 @@ Dit lineaire verband is een versimpeling en in werkelijkheid is het spanningsver
 De open doorsnede modelleren we vervolgens als een verzameling van dunwandige niet-ronde gesloten doorsnedes waarin voor elke gesloten doorsnede de schuifspanning constant is over de hele doorsnede. Dit is toegestaan volgens onze voorgaande aanname van een lineaire spanningsverdeling als de gesloten dunwandige doorsnedes overal dezelfde afstand $e_{\rm{m}}$ hebben. Hieronder zijn twee van dergelijke dunwandige niet-ronde gesloten doorsnede getoond met $e_1$ en $e_2$:
 
 ```{figure} ./instructie_data/dunwandig_open_gesloten.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
-:::::::{prf:assumption}
-:nonumber: true
-:label: assump_torsion_model_4
+:::::::{assumption}
+:name: assump_torsion_model_4
 
 Hier worden dus ook de spanningen in de overgangen en hoeken gemodelleerd hoewel ons model daar niet accuraat is. Het foutief meenemen van die spanningen heeft daarmee ook een kleine invloed op de spanningen waar ons lineaire verband wel geldig is. Er wordt aangenomen dat dat effect klein is omdat voor dunwandige doorsnedes dat invloed van overgangen en hoeken klein is.
 
@@ -323,31 +286,25 @@ Met:
     - $h_i$ de hoogte/lengte van een wandsegment $i$
     - $t_i$ de wanddikte van een wandsegment $i$
 
-:::::{prf:example}
-:nonumber: true
+:::::{example}
 
 Voor de drie wandsegmenten van een I-ligger zijn de hoogtes en diktes van de wandsegmenten hieronder getoond:
 
 ```{figure} ./instructie_data/hent.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 De theorie en formule voor het wringtraagheidsmoment werkt ook voor gekromde wandsegmenten:
 
 ```{figure} ./instructie_data/rond.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 :::::
 
 De 'arm' in orde grootte $e_{\rm{m}}$ van de schuifspanningen in deze open dunwandige is vele malen kleiner dan de 'arm' in gesloten doorsnedes in ordegrootte $h$. Hierdoor zouden de spanningen veel groter moeten zijn om hetzelfde wringend moment te kunnen weerstaan. In de praktijk betekent dit dat open dunwandige doorsnedes veel minder goed in staat zijn om wringing te weerstaan dan gesloten dunwandige doorsnedes.
 
-::::::{admonition} Volledige afleiding
-:class: notation, dropdown
+::::::{volledige-afleiding}
 
 Voor de volledige afleiding wordt verwezen naar hoofdstuk 6.3.2 en 6.3.3 van het boek Mechanica, spanningen, vervormingen en verplaatsingen {cite:p}`Hartsuijker2013`
 
@@ -357,8 +314,7 @@ Voor de volledige afleiding wordt verwezen naar hoofdstuk 6.3.2 en 6.3.3 van het
 
 Daarmee kunnen we de volgende aanpak beschrijven voor het bepalen van het schuifspanningsverloop in een doorsnede ten gevolge van wringing:
 
-::::::{prf:algorithm} Bepalen schuifspanningsverloop in een doorsnede ten gevolge van wringing
-:nonumber: true
+::::::{stappenplan}
 
 1. Bereken het inwendig wringend moment $M_t$ in de doorsnede.
 2. Kies het juiste model voor de doorsnede:
@@ -374,22 +330,18 @@ Daarmee kunnen we de volgende aanpak beschrijven voor het bepalen van het schuif
 
 Het bepalen van de schuifspanningen ten gevolge van wringing wordt getoond in het volgende voorbeeld.
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 
 Gegevens is de volgende constructie en twee dunwandige doorsnedes:
 
-::::{grid} 2 2 2 2
-:class-container: center-grid
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
 :columns: auto
 
 ```{figure-start} ./instructie_data/Constructie.svg
-:align: center
 :class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 
@@ -404,11 +356,9 @@ De uitwendige krachten en oplegreacties grijpen aan in het dwarskrachtencentrum.
 :columns: auto
 
 ```{figure} ./instructie_data/doorsnede_1.svg
-:align: center
 :class: sticky-margin
 :name: fig:doorsnede_1
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 :::
 
@@ -416,11 +366,9 @@ De uitwendige krachten en oplegreacties grijpen aan in het dwarskrachtencentrum.
 :columns: auto
 
 ```{figure-start} ./instructie_data/doorsnede_2.svg
-:align: center
 :class: sticky-margin
 :name: fig:doorsnede_2
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 Infinitesimaal smalle snede in lengterichting
@@ -437,9 +385,7 @@ Gevraagd is de spanningsverdeling in kolom $\rm{AB}$ in de gesloten doorsnede ({
 Allereerst bepalen we het wringend moment in de doorsnede:
 
 ```{figure} ./instructie_data/FBD_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 Evenwicht rondom as $\rm{AB}$ geeft:
@@ -469,9 +415,7 @@ $$
 Dat geeft de volgende spanningen:
 
 ```{figure} ./instructie_data/spanningen_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 De andere doorsnede is een open dunwandige doorsnede ({numref}`fig:doorsnede_2`), dus daarvoor gebruiken we een ander model. We hebben geen model om deze doorsnede dikwandig te behandelen. Het torsietraagheidsmoment is:
@@ -489,9 +433,7 @@ $$
 Dit geeft het volgende schuifspanningsprofiel (met de dikte van de wand uitvergroot weergegeven):
 
 ```{figure} ./instructie_data/torsiespanning_2.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 Deze spanning is vele malen hoger en waarschijnlijk kan deze doorsnede deze spanning niet weerstaan. De vervormingen zullen waarschijnlijk ook vele malen groter zijn, hoewel we dat hier niet hebben berekend.
@@ -506,6 +448,3 @@ In hoofdstuk 6.4 van het boek Mechanica, spanningen, vervormingen en verplaatsin
 
 ## Instructies in collegevorm
 Dit onderwerp is [in les 10](https://collegerama.tudelft.nl/Mediasite/Channel/public-ctb1310/watch/5e023361d22448879680afcaf5b210831d) gepresenteerd in collegevorm van 7:00 tot 1:01:10
-
-## Oefeningen
-[Opgaves 6.3 - 6.9a, 6.10a, 6.11a - 6.11b, 6.12, 6.13a, 6.14 - 6.21 in hoofdstuk 6 van het boek Mechanica, spanningen, vervormingen en verplaatsingen](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/files/TM2vraagstukkenbundel.pdf) {cite:p}`Hartsuijker2013`. Antwoorden zijn [hier](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/vol2/Chapter5/) beschikbaar.

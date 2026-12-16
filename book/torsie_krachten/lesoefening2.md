@@ -1,10 +1,6 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
-
+````{bronvermelding}
 Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CT1000S Structural Mechanics op de Technische Universiteit Delft](https://oit.tudelft.nl/CT1000/2024/week_13/session_3/intro.html#exercise-internal-forces-and-displacement-due-to-torsion) {cite:p}`CT1000_2024`.
 
-```
 ````
 
 # Begeleide oefening 3
@@ -27,7 +23,6 @@ Verdeelde belasting grijpt aan op $y=0$
 Waarvan je de wringende momentenlijn moet bepalen.
 
 :::::{exercise}
-:nonumber: true
 
 Gegeven zijn drie 2D-weergaves van de constructie
 
@@ -44,8 +39,9 @@ number:
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 Optie 3 is correct:
 
@@ -53,8 +49,9 @@ De verdeelde belasting werkt naast het dwarskrachtencentrum, dus dit veroorzaakt
 
 ::::
 
+% solution_end
+
 :::::{exercise}
-:nonumber: true
 
 Wat weet je over de vorm van de wringende momentenlijn.
 
@@ -63,8 +60,9 @@ Wat weet je over de vorm van de wringende momentenlijn.
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 De wringende momentenlijn verloopt tussen de punten $\rm{A}$ en $\rm{B}$, $\rm{B}$ en $\rm{C}$ *linear*: de constante verdeelde belasting treedt op naast het dwarskrachtencentrum, dus dat zorgt voor een lineair verlopende wringende momentenlijn.
 
@@ -74,8 +72,9 @@ Rondom de punten $\rm{A}$ en $\rm{B}$, het wringende moment maakt *een sprong*: 
 
 ::::
 
+% solution_end
+
 :::::{exercise}
-:nonumber: true
 
 Bepaal de wringend momentenlijn.
 
@@ -84,8 +83,9 @@ Bepaal de wringend momentenlijn.
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 Het wringend moment halverwege $\rm{C}$ en $\rm{B}$:
 
@@ -182,3 +182,5 @@ number:
 ```
 
 ::::
+
+% solution_end

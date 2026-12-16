@@ -1,10 +1,6 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
-
+````{bronvermelding}
 Deze pagina is gebaseerd op de [kennisclip 'torsielijn' als onderdeel van het vak 'Constructieve Analyse 3' op de Hogeschool van Amsterdam](https://youtu.be/fqbObUeKPYk) {cite:p}`HvA_torsielijn`
 
-```
 ````
 
 # Begeleide oefening 1
@@ -50,8 +46,9 @@ $ M_{\rm{t}}_(AB) = $ {gap} $ \, \rm{kNm} $
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 Het wringend moment in deel $\rm{BC}$:
 
@@ -100,3 +97,5 @@ number:
 ```
 
 ::::
+
+% solution_end

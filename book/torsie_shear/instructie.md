@@ -2,21 +2,17 @@
 
 Tot nu toe hebben we afzonderlijk schuifspanngen ten gevolge van kromming en verwringing behandeld. In praktijk treden deze twee verschijnselen vaak gelijktijdig op. Afhankelijk van de richtingen van de krachten kunnen de schuifspanningen ten gevolge van buiging en wringing elkaar versterken of afzwakken.
 
-:::::{prf:example}
-:nonumber: true
+:::::{example}
 
 Hieronder is een voorbeeld getoond van een I-profiel met de schuifspanningen ten gevolge van kromming en verwringing apart.
 
-::::{grid} 2
-:class-container: center-grid
+::::{grid-center} 2
 
 :::{grid-item}
 :columns: auto
 
 ```{figure-start} ../shear_dunwandig/instructie_data/richting_1.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
-:number:
 ```
 
 ```{figure-end}
@@ -28,9 +24,7 @@ Hieronder is een voorbeeld getoond van een I-profiel met de schuifspanningen ten
 :columns: auto
 
 ```{figure-start} ../torsie_model/instructie_data/I-balk.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
-:number:
 ```
 
 ```{figure-end}
@@ -44,15 +38,12 @@ Hieronder is een voorbeeld getoond van een I-profiel met de schuifspanningen ten
 
 De plek waar de schuifspanning maximaal zijn is meestal het meest van belang. Voor de schuifspanning ten gevolge van kromming is dat ter hoogte van het normaalkrachtencentrum. Voor de schuifspanning ten gevolge van verwringing is dat afhankelijk van het model.
 
-:::::{prf:example}
-:nonumber: true
+:::::{example}
 
 Voor het I-profiel is de maximale schuifspanning ten gevolge van wringing ter hoogte van het normaalkrachtencentrum aan de rechterkant van de wand omdat daar de schuifspanningen allebei maximaal zijn en in dezelfde richting wijzen.
 
 ```{figure} ./instructie_data/maximum.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
-:number:
 ```
 
 :::::
@@ -65,32 +56,24 @@ Merk op dat we de schuifspanningen ten gevolge van afschuiving verwaarlozen en d
 
 Het bepalen van de schuifspanningen ten gevolge van wringing wordt getoond in het volgende voorbeeld.
 
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
-
+````{bronvermelding}
 Dit voorbeeld is gebaseerd op [deze oefening uit het online boek van het vak CTS1000 Structural Mechanics op de Technische Universiteit Delft](https://oit.tudelft.nl/CT1000/2025/week_15/session/intro.html#exam-assignment-1-continuum-mechanics) {cite:p}`CT1000_2025`.
 
-```
 ````
 
 
-::::::{prf:example}
-:nonumber: true
+::::::{example}
 
 Gegevens is de volgende constructie en dunwandige doorsnede:
 
-::::{grid} 2 2 2 2
-:class-container: center-grid
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
 :columns: auto
 
 ```{figure-start} ./instructie_data/constructie.svg
-:align: center
 :class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_continuum
-:number:
 ```
 
 De uitwendige krachten en oplegreacties grijpen aan in het normaal- en dwarskrachtencentrum.
@@ -104,10 +87,8 @@ De uitwendige krachten en oplegreacties grijpen aan in het normaal- en dwarskrac
 :columns: auto
 
 ```{figure-start} ./instructie_data/doorsnede.svg
-:align: center
 :class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_continuum
-:number:
 ```
 
 De doorsnede mag als dunwandig beschouwd worden.
@@ -125,9 +106,7 @@ De maximale schuifspanning is daar waar zowel de dwarskracht als het wringend mo
 Laten we beginnen met de schuifspanningen ten gevolge van buiging. Daarvoor moeten we eerst de dwarskracht in de doorsnede bepalen. Deze kan gevonden worden met het evenwicht in de $z$-richting:
 
 ```{figure} instructie_data/FBD_continuum.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_continuum
-:number:
 ```
 
 $$
@@ -147,9 +126,7 @@ $$
 Voor het bereken van het oppervlaktetraagheidsmoment moeten we de hoogte en breedte in de $y$ en $z$ richting bepalen om onze formules voor rechthoekige doorsnedes te kunnen gebruiken:
 
 ```{figure} instructie_data/wand.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_continuum
-:number:
 ```
 
 $$
@@ -163,9 +140,7 @@ $$
 De maximale schuifspanning bevindt zich ter hoogte van het normaalkrachtencentrum. Het statisch moment van het afschuivende gedeelte daarboven kunnen we nu berekenen:
 
 ```{figure} instructie_data/afschuivend.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_continuum
-:number:
 ```
 
 $$
@@ -190,9 +165,7 @@ We weten het volgende over het verloop:
 Dit geeft:
 
 ```{figure} instructie_data/maximaal.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_continuum
-:number:
 ```
 
 Daarbij komt nog de schuifspanning ten gevolge van wringing.
@@ -202,9 +175,7 @@ Het dwarskrachtencentrum bevindt zich in de verticale symmetrieas op een onbeken
 Het wringend moment kan gevonden worden met het evenwicht rond de $x$-as:
 
 ```{figure} instructie_data/FBD_continuum.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_continuum
-:number:
 ```
 
 $$
@@ -230,17 +201,13 @@ $$
 De richting van het wringend moment is van $y$ naar $z$ op onze positieve snede. Dus de schuifspanningen werken ook in die richting (tegen de klok in):
 
 ```{figure} instructie_data/wringing.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_continuum
-:number:
 ```
 
 De maximale schuifspanning is dus te vinden ter hoogte van het normaalkrachtencentrum aan de positieve $y$-kant van de doorsnede. Over de gehele dikte van de wand (loogrecht op de rand) is de schuifspanning daar maximaal. Daar werken de schuifspanningen ten gevolge van buiging en wringing in dezelfde richting en zijn ze dus op te tellen: $\tau \approx 11 + 20 \approx 31 \, \rm{MPa}$. Deze werkt naar schuinbeneden:
 
 ```{figure} instructie_data/som.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/exam_continuum
-:number:
 ```
 
 ::::::
@@ -254,5 +221,3 @@ In hoofdstuk 6.4 van het boek Mechanica, spanningen, vervormingen en verplaatsin
 ## Instructies in collegevorm
 Dit onderwerp is [in les 11](https://collegerama.tudelft.nl/Mediasite/Channel/public-ctb1310/watch/0e6b6d69aebc4c61887b5b2aaca496b11d) gepresenteerd in collegevorm van 8:50 tot 44:15
 
-## Oefeningen
-[Opgaves 6.22 - 6.28, 6.31 - 6.34 in hoofdstuk 6 van het boek Mechanica, spanningen, vervormingen en verplaatsingen](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/files/TM2vraagstukkenbundel.pdf) {cite:p}`Hartsuijker2013`. Antwoorden zijn [hier](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/vol2/Chapter5/) beschikbaar.

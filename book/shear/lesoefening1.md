@@ -2,31 +2,227 @@
 
 Gegeven is de volgende constructie en doorsnede:
 
-```{figure} ./lesoefening1_data/voorbeeld.svg
-:align: center
-:class: sticky-margin
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
-:number:
+:::::{grid-center}
+
+::::{grid-item}
+:columns: auto
+
+```{figure} ./lesoefening1_data/voorbeeld_1.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2```
+:figclass: sticky-margin
 ```
+::::
+
+::::{grid-item}
+:columns: auto
+
+```{figure-start} ./lesoefening1_data/voorbeeld_2.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+:figclass: sticky-margin
+```
+Negatieve doorsnede bij $\rm{C}$
+```{figure-end}
+```
+::::
+:::::
 
 :::::{exercise}
-:nonumber: true
 
 Gegeven zijn een aantal mogelijke punten waarop de schuifspanning kan worden bepaald:
 
-```{figure} ./lesoefening1_data/punten.svg
-:align: center
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
-:number:
 ```
 
-```{h5p} https://tudelft.h5p.com/content/1292775862047125807/embed
+---
+[x] Ja
+[ ] Alleen de richting is te bepalen
+[ ] Nee, want $h$ is niet veel groter dan $b$
+> De hoogte van dit deel is dan wel niet groter dan de breedte, maar omdat dit punt op de rand ligt is de schuifspanning hier sowieso $0$.
+[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_2.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
 ```
+
+---
+[ ] Ja
+[ ] Alleen de richting is te bepalen
+[x] Nee, want $h$ is niet veel groter dan $b$
+[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_3.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[ ] Ja
+[ ] Alleen de richting is te bepalen
+[x] Nee, want $h$ is niet veel groter dan $b$
+[x] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_4.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[ ] Ja
+[x] Alleen de richting is te bepalen
+[ ] Nee, want $h$ is niet veel groter dan $b$
+[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_5.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[ ] Ja
+[ ] Alleen de richting is te bepalen
+[x] Nee, want $h$ is niet veel groter dan $b$
+[x] Nee, want er is een plotselinge overgang in breedte
+[x] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_6.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[ ] Ja
+[ ] Alleen de richting is te bepalen
+[ ] Nee, want $h$ is niet veel groter dan $b$
+[x] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_7.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[x] Ja
+[ ] Alleen de richting is te bepalen
+[ ] Nee, want $h$ is niet veel groter dan $b$
+[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_8.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[x] Ja
+[ ] Alleen de richting is te bepalen
+[ ] Nee, want $h$ is niet veel groter dan $b$
+[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_9.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[x] Ja
+[ ] Alleen de richting is te bepalen
+[ ] Nee, want $h$ is niet veel groter dan $b$
+[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
 
 :::::
 
 :::::{exercise}
-:nonumber: true
 
 Bepaal de doorsnedegrootheden
 
@@ -35,15 +231,14 @@ Bepaal de doorsnedegrootheden
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 Om de oppervlakte van de doorsnede te bepalen knippen we doorsnede in verschillende stukjes op:
 
 ```{figure} ./lesoefening1_data/dikwandig.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
-:number:
 ```
 
 De oppervlakte $A$ is dan:
@@ -79,8 +274,9 @@ $$
 
 ::::
 
+% solution_end
+
 :::::{exercise}
-:nonumber: true
 
 Bepaal de gemiddelde schuifspanning op het horizontale afschuifvlak op $\bar{z} = 250 \, \rm{mm}$ voor een negatieve snede in $\rm{C}$.
 
@@ -89,27 +285,24 @@ Bepaal de gemiddelde schuifspanning op het horizontale afschuifvlak op $\bar{z} 
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 Om de gemiddelde schuifspanning voor een negatieve snede in $\rm{C}$ te kunnen bepalen hebben we eerst de dwarskracht in $\rm{C}$ nodig. Door het berekenen van de opleggingsreacties kan de dwarskracht in $\rm{C}$ worden bepaald:
 
 ```{figure} ./lesoefening1_data/dwarskracht.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
-:number:
 ```
 
 $$
-\sum F_{\rm{v}} = 0 \to V_{\rm{C}} = 600 \, \rm{kN} \left(⎽|⎺\right)
+\sum F_{\rm{v}} = 0 \to V_{\rm{C}} = 600 \, \rm{kN} \, \left(\negativeshear\right)
 $$
 
 Vervolgens gaan we het statisch moment van het afschuivende deel bepalen:
 
 ```{figure} ./lesoefening1_data/Statisch_moment.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
-:number:
 ```
 
 $$
@@ -133,3 +326,5 @@ $$
 
 
 ::::
+
+% solution_end

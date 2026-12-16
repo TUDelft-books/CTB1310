@@ -3,17 +3,14 @@
 Gegeven is de volgende doorsnede:
 
 ```{figure} ./lesoefening2_data/voorbeeld.svg
-:align: center
 :class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_3
-:number:
 ```
 
 Verder is gegeven dat voor een segment van een ring geldt:
 
 ```{figure-start} ./lesoefening2_data/Centroid_of_an_annular_sector.svg.png
 :name: cirkelsegment
-:align: center
 :source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Centroid_of_an_annular_sector.svg)
 :author: DuckRabbitDuckRabbit
 :license: CC-BY-SA
@@ -36,14 +33,11 @@ $$
 ```
 
 :::::{exercise}
-:nonumber: true
 
 Gegeven zijn een aantal mogelijke punten waarop de schuifspanning kan worden bepaald:
 
 ```{figure} ./lesoefening2_data/punten.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_3
-:number:
 ```
 
 Je mag er vanuit gaan dat $R \gg b$ voor alle relevante afschuifvlakken.
@@ -54,14 +48,11 @@ Je mag er vanuit gaan dat $R \gg b$ voor alle relevante afschuifvlakken.
 :::::
 
 :::::{exercise}
-:nonumber: true
 
 Gegeven zijn vier mogelijke schuifspanningsverdelingen.
 
 ```{figure} ./lesoefening2_data/verloop.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_3
-:number:
 ```
 
 ```{h5p} https://tudelft.h5p.com/content/1292778326294019037/embed
@@ -70,7 +61,6 @@ Gegeven zijn vier mogelijke schuifspanningsverdelingen.
 :::::
 
 :::::{exercise}
-:nonumber: true
 
 Bepaal de doorsnedegrootheden
 
@@ -79,8 +69,9 @@ Bepaal de doorsnedegrootheden
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 Voor de oppervlakte van de dikwandige ring geldt de volgende formule:
 
@@ -104,8 +95,9 @@ $$
 
 ::::
 
+% solution_end
+
 :::::{exercise}
-:nonumber: true
 
 Stel je wilt de formule getoond in {numref}`cirkelsegment` zelf afleiden in het $y,z$-assenstelsel van de doorsnede.
 
@@ -114,9 +106,7 @@ Stel je wilt de formule getoond in {numref}`cirkelsegment` zelf afleiden in het 
 Voorbeeld van een hoek van $-\cfrac{\pi}{4}$.
 
 ```{figure} ./lesoefening2_data/voorbeeld_hoek.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_3
-:number:
 ```
 
 ::::
@@ -126,15 +116,17 @@ Voorbeeld van een hoek van $-\cfrac{\pi}{4}$.
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 ...
 
 ::::
 
+% solution_end
+
 :::::{exercise}
-:nonumber: true
 
 Bepaal de maximale schuifspanning
 
@@ -143,8 +135,9 @@ Bepaal de maximale schuifspanning
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 De maximale schuifspanning bevindt zich ter hoogte van het normaalkrachtcentrum in $\rm{z} = 0$.
 
@@ -177,8 +170,9 @@ Omdat de dwarskracht naar beneden wijst is de schuifspanning omhoog en is deze d
 
 ::::
 
+% solution_end
+
 :::::{exercise}
-:nonumber: true
 
 Waar is de schuifspanning de helft van de maximale waarde uitgedrukt als hoek van het afschuifvlak $\varphi$ tov het assenstelsel tussen $-\cfrac{\pi}{2}$ en $0$ ten opzichte van de $y$-as?
 
@@ -187,8 +181,9 @@ Waar is de schuifspanning de helft van de maximale waarde uitgedrukt als hoek va
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 We willen de hoek $\alpha$ vinden uit de formule van het statisch moment waarbij de schuifspanning precies gehalveerd is ten opzichte van de maximale schuifspanning. 
 
@@ -196,9 +191,7 @@ $$
 \begin{align*}
 \frac{1}{2} \tau_{\rm{max}} &= \cfrac{V_{z} \cdot S_{z}^{\rm{a}}}{b \cdot I_{zz}} \\
 \frac{1}{2} \tau_{\rm{max}} &= \frac{V_{z}}{b \cdot I_{zz}} \cdot \alpha \cdot \left( r_2^2 - r_1^2 \right) \cdot \cfrac{2 \cdot \sin \left( \alpha \right)}{ 3 \cdot \alpha} \cfrac{r_2^3 - r_1^3}{r_2^2 - r_1^2} \\
-\\
 \frac{56}{2} &= \cfrac{2025 \cdot  \pi \cdot 10^3}{\left(2 \cdot 150\right) \cdot 60 \cdot 10^8}  \cdot \cfrac{2 \cdot \sin \left( \alpha \right)}{3} \left(300^3 - 150^3 \right) \\
-\\
 \sin \left( \alpha \right) &= 0.503 \\
 \alpha &= \frac{1}{6} \pi
 \end{align*}
@@ -207,9 +200,7 @@ $$
 Omdat er wordt gevraagd naar de hoek $\varphi$ tussen $-\cfrac{\pi}{2}$ en $0$ ten opzichte van de $y$-as moeten we de hoek alpha nog even omschrijven.
 
 ```{figure} ./lesoefening2_data/phi_bepaling.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_3
-:number:
 ```
 
 De hoek $\varphi$ is dus:
@@ -223,3 +214,5 @@ $$
 $$
 
 ::::
+
+% solution_end

@@ -3,5 +3,9 @@ teachbooks
 
 git+https://github.com/TeachBooks/TeachBooks-Favourites@all_authors
 
+
 sphinx-tudelft-theme
 sphinx-apa-references
+sphinx-reredirects
+sphinx-ub-directives
+git+https://github.com/TeachBooks/TeachBooks-KaTeX

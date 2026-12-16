@@ -1,10 +1,6 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
-
+````{bronvermelding}
 Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CTS1000 Structural Mechanics op de Technische Universiteit Delft](https://oit.tudelft.nl/CT1000/2025/week_12/session_1/intro.html) {cite:p}`CT1000_2025`.
 
-```
 ````
 
 # Begeleide oefening
@@ -12,16 +8,13 @@ Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CTS
 Gegeven is de volgende doorsnede:
 
 ```{figure} ./lesoefening_data/doorsnede.svg
-:align: center
 :class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center
-:number:
 ```
 
 Gevraagd is de ligging van het dwarskrachtencentrum.
 
 :::::{exercise}
-:nonumber: true
 
 Bepaal de doorsnedegrootheden.
 
@@ -32,8 +25,7 @@ Bepaal de doorsnedegrootheden.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 $$
 \begin{align*}
@@ -80,21 +72,17 @@ $$
 % solution_end
 
 :::::{exercise}
-:nonumber: true
 
 Gegeven zijn 6 mogelijke werklijnen/assen waarop het dwarskrachtencentrum kan liggen.
 
-::::{grid} 3 3 3 3
-:class-container: center-grid
+::::{grid-center} 3 3 3 3
 
 :::{grid-item}
 :columns: auto
 
 ```{figure-start} ./lesoefening_data/optie_1.svg
-:align: center
 :scale: 75
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center
-:number:
 ```
 Optie 1
 ```{figure-end}
@@ -105,10 +93,8 @@ Optie 1
 :columns: auto
 
 ```{figure-start} ./lesoefening_data/optie_2.svg
-:align: center
 :scale: 75
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center
-:number:
 ```
 Optie 2
 ```{figure-end}
@@ -119,10 +105,8 @@ Optie 2
 :columns: auto
 
 ```{figure-start} ./lesoefening_data/optie_3.svg
-:align: center
 :scale: 75
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center
-:number:
 ```
 Optie 3
 ```{figure-end}
@@ -133,10 +117,8 @@ Optie 3
 :columns: auto
 
 ```{figure-start} ./lesoefening_data/optie_4.svg
-:align: center
 :scale: 75
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center
-:number:
 ```
 Optie 4
 ```{figure-end}
@@ -147,10 +129,8 @@ Optie 4
 :columns: auto
 
 ```{figure-start} ./lesoefening_data/optie_5.svg
-:align: center
 :scale: 75
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center
-:number:
 ```
 Optie 5
 ```{figure-end}
@@ -161,10 +141,8 @@ Optie 5
 :columns: auto
 
 ```{figure-start} ./lesoefening_data/optie_6.svg
-:align: center
 :scale: 75
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center
-:number:
 ```
 Optie 6
 ```{figure-end}
@@ -179,23 +157,39 @@ Optie 6
 
 :::::
 
+% solution_start
+
+::::{uitwerking}
+
+...
+
+::::
+
+% solution_end
+
 :::::{exercise}
-:nonumber: true
 
 ```{h5p} https://tudelft.h5p.com/content/1292802735884992227/embed
 ```
 
 :::::
 
+% solution_start
+
+::::{uitwerking}
+
+...
+
+::::
+
+% solution_end
+
 :::::{exercise}
-:nonumber: true
 
 Bepaal de absolute waarde van de schuifspanningen op de aangegeven snedevlakken bij een dwarskracht van $100 \, \rm{kN}$.
 
 ```{figure} ./lesoefening_data/ABCDE.svg
-:align: center
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center
-:number:
 ```
 
 ```{h5p} https://tudelft.h5p.com/content/1292802740309219657/embed
@@ -205,8 +199,7 @@ Bepaal de absolute waarde van de schuifspanningen op de aangegeven snedevlakken 
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Om de schuifspanning te berekenen op de aangegeven snedevlakken hebben we de volgende formule nodig:
 
@@ -311,7 +304,6 @@ $$
 % solution_end
 
 :::::{exercise}
-:nonumber: true
 
 Bepaal de absolute waarde van de resultante krachten van de schuifspanningen in de flenzen en het lijf.
 
@@ -322,8 +314,7 @@ Bepaal de absolute waarde van de resultante krachten van de schuifspanningen in 
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 Omd de absolute waarde van de resultante krachten van de schuifspanningen te berekenen moeten we de oppervlaktes onder de grafiek van de schuifspanning berekenen. 
 
@@ -362,7 +353,6 @@ $$
 % solution_end
 
 :::::{exercise}
-:nonumber: true
 
 Bepaal de locatie van het dwarskrachtencentrum.
 
@@ -373,8 +363,7 @@ Bepaal de locatie van het dwarskrachtencentrum.
 
 % solution_start
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+::::{uitwerking}
 
 De ${z}$-locatie van het dwarskrachtencentrum ligt in de symmetrie-as van de doorsnede. 
 

@@ -1,10 +1,6 @@
-````{margin}
-```{attributiongrey} Bronvermelding
-:class: attribution
-
+````{bronvermelding}
 Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CT1000S Structural Mechanics op de Technische Universiteit Delft](https://oit.tudelft.nl/CT1000/2024/week_13/session_3/intro.html#exercise-internal-forces-and-displacement-due-to-torsion) {cite:p}`CT1000_2024`.
 
-```
 ````
 
 # Begeleide oefening 2
@@ -46,8 +42,9 @@ Welke van de volgende plaatjes toont/tonen de goede 3D weergave van de construct
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 Optie 1 is correct:
 
@@ -60,6 +57,8 @@ Optie 3 is ook correct:
 Je hebt nu het assenstelsel verplaatst, maar dat is niet erg zolang je de wringende momenten nog maar wel laat aangrijpen in het dwarskrachtencentrum, niet op de locatie van het nieuwe assenstelsel.
 
 ::::
+
+% solution_end
 
 :::::{exercise}
 
@@ -88,14 +87,17 @@ Welke van de volgende plaatjes toont de goede 2D weergave van de constructie?
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 Optie 1 is correct:
 
 De puntenlasten zorgen voor draaiing van $z$ naar $y$ dus dat is een negatief wringend moment. De verdeelde belasting zorgt niet voor een wringend moment.
 
 ::::
+
+% solution_end
 
 :::::{exercise}
 
@@ -119,8 +121,9 @@ Rondom de punten $\rm{B}$, $\rm{C}$, $\rm{D}$ en $\rm{E}$ maakt het wringende mo
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 De wringende momentenlijn verloopt tussen de punten $\rm{A}$ en $\rm{B}$, $\rm{B}$ en $\rm{C}$, etc *constant*: de verdeelde belasting treedt op in het dwarskrachtencentrum, dus er is geen verdeelde belasting die zorgt voor wringende momenten.
 
@@ -129,6 +132,8 @@ In $\rm{E}$ is het wringend moment gelijk aan *0*: op het vrije uiteinde werken 
 Rondom de punten $\rm{B}$, $\rm{C}$, $\rm{D}$ en $\rm{E}$, maakt het wringende moment *een sprong*: de puntlasten zorgen voor een uitwendig wringend moment, wat een sprong veroorzaakt in de wringende momentenlijn.
 
 ::::
+
+% solution_end
 
 :::::{exercise}
 
@@ -157,8 +162,9 @@ $ M_{\rm{t}}_(\rm{DE}) = $ {gap} $ \, \rm{kNm} $
 
 :::::
 
-::::{admonition} Uitwerking
-:class: solution, dropdown
+% solution_start
+
+::::{uitwerking}
 
 Het wringend moment tussen $\rm{D}$ en $\rm{DE}$ is nul. $\rm{E}$ is een vrij uiteinde en op deel $\rm{DE}$ werkt geen wringend moment. Het wringend moment voor het deel $\rm{CD}$ is te bepalen met de volgende snede:
 
@@ -220,3 +226,5 @@ number:
 ```
 
 ::::
+
+% solution_end
