@@ -31,6 +31,8 @@ number:
 
 Waarvan je de rest van de wringende momentenlijn gaat bepalen.
 
+:::::{exercise}
+
 ::::{question-short-answer}
 :showanswer:
 
