@@ -40,6 +40,7 @@ Welke van de volgende plaatjes toont/tonen de goede 3D weergave van de construct
 [x] Optie 3 met de y-as naar linksonder en de puntlasten op de x-as.
 [ ] Optie 4 met de y-as naar rechtsboven en de puntlasten op de x-as.
 
+---
 :::::
 
 % solution_start
@@ -85,6 +86,7 @@ Welke van de volgende plaatjes toont de goede 2D weergave van de constructie?
 [ ] Optie 4 met positief verdeelde wringende momenten
 > De puntlasten zorgen voor wringende momenten, niet de verdeelde belasting.
 
+---
 :::::
 
 % solution_start
@@ -147,16 +149,13 @@ Check je resultaten. Rond af op gehele getallen.
 MAP[-360; 0.5]
 MAP[-240; 0.5]
 MAP[-120; 0.5]
-MAP[0; 0.005]
+M[0]
 ^^^
 ?
-$ M_{\rm{t}}_(\rm{AB}) = $ {gap} $ \, \rm{kNm} $
-
-$ M_{\rm{t}}_(\rm{BC}) = $ {gap} $ \, \rm{kNm} $
-
-$ M_{\rm{t}}_(\rm{CD}) = $ {gap} $ \, \rm{kNm} $
-
-$ M_{\rm{t}}_(\rm{DE}) = $ {gap} $ \, \rm{kNm} $
+- $ M_{\rm{t}} \left(\rm{AB}\right) = $ {gap} $ \, \rm{kNm} $
+- $ M_{\rm{t}} \left(\rm{BC}\right) = $ {gap} $ \, \rm{kNm} $
+- $ M_{\rm{t}} \left(\rm{CD}\right) = $ {gap} $ \, \rm{kNm} $
+- $ M_{\rm{t}} \left(\rm{DE}\right) = $ {gap} $ \, \rm{kNm} $
 
 ---
 
