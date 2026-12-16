@@ -79,8 +79,11 @@ Welke van de volgende plaatjes toont de goede 2D weergave van de constructie?
 Wat weet je over de vorm van de wringende momentenlijn?
 ---
 DS[{constant}; lineair; parabolisch]
+> De verdeelde belasting treedt op in het dwarskrachtencentrum, dus er is geen verdeelde belasting die zorgt voor wringende momenten.
 DS[{0}; een nog onbekende waarde]
+> Op het vrije uiteinde werken geen uitwendige wringende momenten, dus de wringende momentenlijn begint op 0.
 DS[geen sprong; {een sprong}]
+> De puntlasten zorgen voor een uitwendig wringend moment, wat een sprong veroorzaakt inde wringende momentenlijn.
 ^^^
 ?
 - De wringende momentenlijn verloopt tussen de punten $\rm{A}$ en $\rm{B}$, $\rm{B}$ en $\rm{C}$, etc {gap}.
