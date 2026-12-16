@@ -59,7 +59,7 @@ Oplegreacties:
 De maximale spanning bevindt zich op de locatie met de maximale dwarskracht.
 Om de maximale dwarskracht te bepalen, tekenen we een dwarskrachtenlijn.
 
-```{figure} ./COZ2_data/Dwarskrachten.svg
+```{figure} ./COZ2_data/Dwarskrachtenlijn.svg
 :align: center
 :number:
 :figclass: sticky-margin
