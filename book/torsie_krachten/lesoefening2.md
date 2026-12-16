@@ -66,6 +66,9 @@ De verdeelde belasting werkt naast het dwarskrachtencentrum, dus dit veroorzaakt
 
 :::::{exercise}
 
+::::{question-short-answer}
+:showanswer:
+
 Wat weet je over de vorm van de wringende momentenlijn.
 
 ---
