@@ -60,7 +60,7 @@ Bepaal de relevante snedekrachten
 
 % solution_start
 
-::::{uitwerkingen}
+::::{uitwerking}
 
 De dwarskracht is afkomstig van de lineare q-last, deze is:
 
@@ -83,7 +83,7 @@ Bepaal de doorsnedegrootheden
 
 % solution_start
 
-::::{uitwerkingen}
+::::{uitwerking}
 
 Doordat de doorsnede symmetrisch is in het x, z vlak ligt het dwarskrachtencentrum op deze as. Dus $\bar{y} = 0$.
 
