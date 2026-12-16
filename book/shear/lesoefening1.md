@@ -222,16 +222,22 @@ Kan je de schuifspanning in het volgende punt bepalen?
 
 :::::
 
-:::::{exercise}
+```{question-short-answer}
+:variant: gaps
 
 Bepaal de doorsnedegrootheden
 
-```{h5p} https://tudelft.h5p.com/content/1292775929941797377/embed
+---
+M[78750]
+MRP[167;0.025]
+MRP[10.93;0.025]
+^^^
+?
+- $A =$ {gap} $\rm{mm}^2$
+- $\bar{z}_{\rm{N.C.}} \approx$ {gap} $\rm{mm}$
+- $I_{\rm{zz}} \approx$ {gap} $\rm{dm}^4$
+---
 ```
-
-:::::
-
-% solution_start
 
 ::::{uitwerking}
 
@@ -276,14 +282,20 @@ $$
 
 % solution_end
 
-:::::{exercise}
+```{question-short-answer}
+:variant: gaps
 
 Bepaal de gemiddelde schuifspanning op het horizontale afschuifvlak op $\bar{z} = 250 \, \rm{mm}$ voor een negatieve snede in $\rm{C}$.
 
-```{h5p} https://tudelft.h5p.com/content/1292775934968650997/embed
+---
+MRP[3.56;0.025]
+MAP[13;0.5]
+^^^
+?
+- $\left| S^{\rm{a}}_z \right| \approx$ {gap} $\rm{dm}^3$ (rond af op 2 decimalen)
+- $\tau \approx$ {gap} $\rm{MPa}$ (rond af op gehele getallen, ga uit van een positief getal voor een schuifspanning omhoog)
+---
 ```
-
-:::::
 
 % solution_start
 

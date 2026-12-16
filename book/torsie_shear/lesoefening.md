@@ -50,7 +50,7 @@ Om het zwaartepunt van de gehele doorsnede te bepalen is ook het zwaartepunt van
 
 ::::{question-multiple-choice-inline}
 :variant: single-select
-:showanswer:
+
 
 Welke van de volgende formules is/zijn correct voor het bepalen van $A$ van het gekromde gedeelte?
 ---
@@ -64,7 +64,7 @@ Welke van de volgende formules is/zijn correct voor het bepalen van $A$ van het 
 ::::{question-multiple-choice-inline}
 :variant: single-select
 :columns: 1 1 1 1
-:showanswer:
+
 
 Welke van de volgende formules is/zijn correct voor het bepalen van $S_{\bar z}$ van het gekromde gedeelte?
 ---
@@ -80,7 +80,7 @@ Welke van de volgende formules is/zijn correct voor het bepalen van $S_{\bar z}$
 ::::{question-multiple-choice-inline}
 :variant: single-select
 :columns: 1 1 1 1
-:showanswer:
+
 
 Welke van de volgende formules is/zijn correct voor het bepalen van $S_{\bar z}$ van het gekromde gedeelte?
 ---
@@ -112,7 +112,7 @@ $$\begin{align*}
 
 ::::{question-short-answer-inline}
 :variant: gaps
-:showanswer:
+
 
 Wat is de locatie van het zwaartepunt van het gekromde gedeelte en van het geheel?
 ---
@@ -141,12 +141,13 @@ $$
 
 :::::
 
-::::{question-long-answer}
-:showanswer:
+::::{question-short-answer}
 
-Op eenzelfde manier is $I_{zz}$ te berekenen voor het gekromde gedeelte. Ten opzichte van het zwaartepunt van de gehele doorsnede zoals bepaald in de vorige opgave geeft dat: $I_{zz}^{\rm{gekromde} \, \rm{gedeelte}} = 96.41\,\mathrm{dm}^4$. Bepaal $I_{zz}$ in $\rm{dm}^4$ van de gehele doorsnede.
+Op eenzelfde manier is $I_{zz}$ te berekenen voor het gekromde gedeelte. Ten opzichte van het zwaartepunt van de gehele doorsnede zoals bepaald in de vorige opgave geeft dat: $I_{zz}^{\rm{gekromde} \, \rm{gedeelte}} = 96.41\,\mathrm{dm}^4$.
 ---
 MAP[165;0.5]
+^^^
+? $I_{zz} \approx $ {gap} $\rm{dm}^4$
 ---
 
 :::::
@@ -164,7 +165,7 @@ $$
 ::::
 
 ::::{question-short-answer}
-:showanswer:
+
 
 Bepaal de normaalspanning in punt $\rm{E}$ net rechts van $\rm{D}$.
 ---
@@ -172,9 +173,8 @@ MAP[-0.1527;0.005]
 MAP[-0.0723;0.005]
 ^^^
 ?
-$ z_{\rm{E}} \approx $ {gap} $ \, \rm{m} $
-
-$ \sigma_{\rm{E}} \approx $ {gap} $ \, \rm{MPa} $
+- $ z_{\rm{E}} \approx $ {gap} $ \, \rm{m} $
+- $ \sigma_{\rm{E}} \approx $ {gap} $ \, \rm{MPa} $
 
 ---
 
@@ -208,7 +208,7 @@ $$
 ::::
 
 ::::{question-short-answer}
-:showanswer:
+
 
 Bepaal de schuifspanning op een positieve doorsnede in punt $\rm{E}$ net rechts van $\rm{D}$ ten gevolge van de dwarskracht.
 ---
@@ -217,18 +217,16 @@ MAP[17.5;0.5]
 MAP[-4.93;0.5]
 ^^^
 ?
-$ V_{\rm{D}}^{\rm{DB}} \approx $ {gap} $ \, \rm{kN} \, \left(\positiveshear\right) $
-
-$ \left| S_{\bar{\rm{z}}}^{\left(\rm{a}\right)} \right| \approx $ {gap} $ \, \rm{dm}^3 $
-
-$ \tau_{\rm{E}} \approx $ {gap} $ \, \rm{MPa} $ (Geef een positief antwoord voor een schuifspanning die naar boven gericht is)
+- $ V_{\rm{D}}^{\rm{DB}} \approx $ {gap} $ \, \rm{kN} \, \left(\positiveshear\right) $
+- $ \left| S_{\bar{\rm{z}}}^{\left(\rm{a}\right)} \right| \approx $ {gap} $ \, \rm{dm}^3 $
+- $ \tau_{\rm{E}} \approx $ {gap} $ \, \rm{MPa} $ (Geef een positief antwoord voor een schuifspanning die naar boven gericht is)
 
 ---
 
 ::::
 
 ::::{question-short-answer}
-:showanswer:
+
 
 Bepaal de totale schuifspanning op een positieve doorsnede in punt $\rm{E}$ net rechts van $\rm{D}$ ten gevolge van de kromming en verwringing.
 ---

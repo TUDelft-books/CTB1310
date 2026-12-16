@@ -14,14 +14,28 @@ Gegeven is de volgende doorsnede:
 
 Gevraagd is de ligging van het dwarskrachtencentrum.
 
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292802725655071477/embed; review before publishing. -->
+```{question-short-answer}
+:variant: gaps
+
 
 Bepaal de doorsnedegrootheden.
-
-```{h5p} https://tudelft.h5p.com/content/1292802725655071477/embed
+---
+M[18000]
+M[200]
+MAP[33;0.5]
+MAP[61;0.5]
+MAP[400;0.5]
+^^^
+?
+- $A =$ {gap} $\rm{mm}$
+- $\bar z_{\rm{N.C.}} =$ {gap} $\rm{mm}$
+- $\bar y_{\rm{N.C.}} \approx$ {gap} $\rm{mm}$
+- $I_{yy} \approx$  {gap} $\cdot 10^6 \, \rm{mm}^4$
+- $I_{zz} \approx$  {gap} $\cdot 10^6 \, \rm{mm}^4$
+---
 ```
 
-:::::
 
 % solution_start
 
@@ -152,7 +166,23 @@ Optie 6
 
 ::::
 
-```{h5p} https://tudelft.h5p.com/content/1292802734390960127/embed
+<!-- Converted from https://tudelft.h5p.com/content/1292802734390960127/embed; review before publishing. -->
+```{question-multiple-choice-inline}
+:variant: multiple-select
+:columns: 1
+
+
+Welke van de opties kan/kunnen goed zijn?
+
+---
+[x] Optie 1
+[ ] Optie 2
+[ ] Optie 3
+[ ] Optie 4
+> De constructie is niet symmetrisch rondom deze as
+[ ] Optie 5
+[ ] Optie 6
+---
 ```
 
 :::::
@@ -167,12 +197,20 @@ Optie 6
 
 % solution_end
 
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292802735884992227/embed; review before publishing. -->
+```{question-multiple-choice}
+:variant: multiple-select
+:columns: 2
 
-```{h5p} https://tudelft.h5p.com/content/1292802735884992227/embed
+
+Als we de schuifspanning willen berekenen, in welke richting(en) moeten we dat dan doen?
+
+---
+[ ] In $y$-richting
+> Onjuist, vanwege symmetrie weten we al dat het dwaskrachtencentrum op de symmetrieas in de $y$-richting ligt
+[x] In $z$-richting
+---
 ```
-
-:::::
 
 % solution_start
 
@@ -184,7 +222,10 @@ Optie 6
 
 % solution_end
 
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292802740309219657/embed; review before publishing. -->
+````{question-short-answer-inline}
+:variant: gaps
+
 
 Bepaal de absolute waarde van de schuifspanningen op de aangegeven snedevlakken bij een dwarskracht van $100 \, \rm{kN}$.
 
@@ -192,10 +233,21 @@ Bepaal de absolute waarde van de schuifspanningen op de aangegeven snedevlakken 
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center
 ```
 
-```{h5p} https://tudelft.h5p.com/content/1292802740309219657/embed
-```
-
-:::::
+---
+M[0]
+MAP[10;0.5]
+MAP[10;0.5]
+MAP[5;0.5]
+MAP[8;0.5]
+^^^
+?
+- $\tau_{\rm{A}} =$ {gap} $\rm{MPa}$
+- $\tau_{\rm{B}} \approx$ {gap} $\rm{MPa}$
+- $\tau_{\rm{C}} \approx$ {gap} $\rm{MPa}$
+- $\tau_{\rm{D}} \approx$  {gap} $\, \rm{MPa}$
+- $\tau_{\rm{E}} \approx$  {gap} $\, \rm{MPa}$
+---
+````
 
 % solution_start
 
@@ -303,14 +355,22 @@ $$
 
 % solution_end
 
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292802743028408557/embed; review before publishing. -->
+```{question-short-answer-inline}
+:variant: gaps
+
 
 Bepaal de absolute waarde van de resultante krachten van de schuifspanningen in de flenzen en het lijf.
 
-```{h5p} https://tudelft.h5p.com/content/1292802743028408557/embed
+---
+MAP[15;0.5]
+M[100]
+^^^
+?
+- $F_{\rm{resultante},\rm{flens}} \approx$ {gap} $\rm{kN}$
+- $F_{\rm{resultante},\rm{lijf}} =$ {gap} $\rm{kN}$
+---
 ```
-
-:::::
 
 % solution_start
 
@@ -352,14 +412,22 @@ $$
 
 % solution_end
 
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292802744785292597/embed; review before publishing. -->
+```{question-short-answer-inline}
+:variant: gaps
+
 
 Bepaal de locatie van het dwarskrachtencentrum.
 
-```{h5p} https://tudelft.h5p.com/content/1292802744785292597/embed
+---
+M[-60]
+M[200]
+^^^
+?
+- $\bar y_{\rm{D.C.}} \approx$ {gap} $\rm{mm}$
+- $\bar z_{\rm{D.C.}} =$ {gap} $\rm{mm}$
+---
 ```
-
-:::::
 
 % solution_start
 

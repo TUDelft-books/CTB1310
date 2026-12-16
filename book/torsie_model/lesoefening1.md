@@ -39,14 +39,58 @@ Doorsnede net rechts van $\rm{A}$
 
 Waarvoor de wringspanningen gevraagd zijn.
 
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292807870685629167/embed; review before publishing. -->
+```{question-multiple-choice}
+:variant: single-select
+:columns: 1
+
+
+Wat weet je over de plek van het dwarskrachtencentrum?
+
+---
+[ ] Niks
+> Zijn er symmetrieassen?
+[ ] Alleen dat dit op de verticale symmetrieas ligt
+> Je weet nog meer!
+[ ] Alleen dat dit op de horizontale symmetrieas ligt
+> Je weet nog meer!
+[x] Dat die in het midden van de doorsnede ligt.
+---
+```
+
+% solution_start
+
+::::{uitwerking}
+
+...
+
+::::
+
+% solution_end
+
+<!-- Converted from https://tudelft.h5p.com/content/1292807667750446727/embed; review before publishing. -->
+```{question-short-answer}
+:variant: gaps
 
 Bepaal de oplegreacties.
 
-```{h5p} https://tudelft.h5p.com/content/1292807870685629167/embed
+---
+M[0]
+M[0]
+M[-4]
+M[12]
+M[0]
+M[16]
+^^^
+?
+- $A_x =$ {gap} $\rm{kN}$ (→)
+- $A_y =$ {gap} $\rm{kN}$ 
+- $A_z =$ {gap} $\rm{kN}$ (↓)
+- $A_{\rm{M,t}} =$ {gap} $\rm{kNm} \left( \twoheadrightarrow \right)$
+- $A_{\rm{M},y} =$ {gap} $\rm{kNm}$
+- $A_{\rm{M},z} =$ {gap} $\rm{kNm}$ (↺)
+---
 ```
-
-:::::
 
 % solution_start
 
@@ -58,14 +102,20 @@ Bepaal de oplegreacties.
 
 % solution_end
 
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292807670101120227/embed; review before publishing. -->
+```{question-multiple-choice}
+:variant: single-select
+:columns: 1
 
-Bepaal de oplegreacties.
 
-```{h5p} https://tudelft.h5p.com/content/1292807667750446727/embed
+Voor de getekende positieve doorsnede, wat wordt de richting van de schuifspanning ten gevolge van wringing net rechts van $\rm{A}$?
+
+---
+[ ] Van $y$ naar $z$
+[x] Van $z$ naar $y$
+> Inderdaad, we hebben een negatief inwendig wringend moment. Deze werkt op onze positieve doorsnede van $z$ naar $y$
+---
 ```
-
-:::::
 
 % solution_start
 
@@ -77,31 +127,23 @@ Bepaal de oplegreacties.
 
 % solution_end
 
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292807673357356277/embed; review before publishing. -->
+```{question-short-answer}
+:variant: gaps
 
-```{h5p} https://tudelft.h5p.com/content/1292807670101120227/embed
-```
-
-:::::
-
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
-
-:::::{exercise}
 
 Bereken de doorsnede als een ring, wat is het polair traagheidsmoment en de schuifspanning ten gevolge van wringing in de doorsnede net rechts van $\rm{A}$?
 
-```{h5p} https://tudelft.h5p.com/content/1292807673357356277/embed
+---
+MAP[39;0.5]
+MAP[38;0.5]
+^^^
+?
+- $I_{\rm{p}} \approx$ {gap}$/ \sqrt{\pi} \cdot 10^6$ $\rm{mm}^4$
+- $\left| \tau  \right| \approx$ {gap} $\rm{MPa}$
+---
 ```
 
-:::::
 
 % solution_start
 
@@ -114,14 +156,23 @@ Bereken de doorsnede als een ring, wat is het polair traagheidsmoment en de schu
 % solution_end
 
 
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292807678204941267/embed; review before publishing. -->
+```{question-short-answer}
+:variant: gaps
+
 
 Bereken de doorsnede als een dunwandige niet-ronde gesloten doorsnede (ook als is de doorsnede rond). Wat is het omhullend oppervlakte en de schuifspanning ten gevolge van wringing in de doorsnede net rechts van $\rm{A}$?
 
-```{h5p} https://tudelft.h5p.com/content/1292807678204941267/embed
+---
+M[15625]
+MAP[38;0.5]
+^^^
+?
+- $A_{\rm{m}} =$ {gap}  $\rm{mm}^2$
+- $\left|  \tau \right| \approx$ {gap} $\rm{MPa}$ (rond af op gehele getallen, gebruik een . als decimaalteken)
+---
 ```
 
-:::::
 
 % solution_start
 
