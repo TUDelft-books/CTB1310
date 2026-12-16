@@ -14,14 +14,22 @@ Gegeven is de volgende constructie en doorsnede:
 
 Gevraagd is de normaal- en schuifspanning op een positieve snede in staaf $\rm{CD}$ net links van $\rm{D}$ in punt $\rm{E}$.
 
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292779192165205097/embed; review before publishing. -->
+```{question-short-answer}
+:variant: gaps
 
 Bepaal de snedekrachten in staaf $\rm{CD}$ net links van $\rm{D}$ volgens het assenstelsel.
-
-```{h5p} https://tudelft.h5p.com/content/1292779192165205097/embed
+---
+M[54]
+M[0]
+M[-72]
+^^^
+?
+- $N =$ {gap} $\rm{kN}$
+- $M =$ {gap} $\rm{kNm}$
+- $V =$  {gap} $\rm{kN}$
+---
 ```
-
-:::::
 
 % solution_start
 
@@ -58,14 +66,23 @@ Alleen staaf $\rm{CD}$ is dus geen pendelstaaf, aangezien de staaf wordt belast 
 
 % solution_end
 
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292779202594208307/embed; review before publishing. -->
+```{question-short-answer}
+:variant: gaps
 
 Bepaal de doorsnedegrootheden
 
-```{h5p} https://tudelft.h5p.com/content/1292779202594208307/embed
+---
+M[10800]
+M[200]
+MRPE[108.043200;0.025;3]
+^^^
+?
+- $A =$ {gap} $\rm{mm^2}$
+- $\Delta z_{\rm{N.C.}} =$ {gap} $\rm{mm}$
+- $I_{zz} \approx$  {gap} $ \cdot 10^6 \, \rm{mm}^4$
+---
 ```
-
-:::::
 
 % solution_start
 
@@ -74,7 +91,7 @@ Bepaal de doorsnedegrootheden
 $$
 \begin{align*}
 A &= 3 \cdot 300 \cdot 12 = 10800 \ \rm{mm^2}\\
-\triangle z_{\rm{N.C.}} &= \frac{(12 \cdot 300)\cdot 300 + 2 \cdot (12 \cdot 300)\cdot 150}{3 \cdot 12 \cdot 300} = 200 \ \rm{mm}\\
+\Delta z_{\rm{N.C.}} &= \frac{(12 \cdot 300)\cdot 300 + 2 \cdot (12 \cdot 300)\cdot 150}{3 \cdot 12 \cdot 300} = 200 \ \rm{mm}\\
 I_{zz} &= \frac{12^3 \cdot 300}{12} + 300 \cdot 12 \cdot 100^2 + 2 \cdot \left( \frac{12 \cdot 300^3}{12} + 12 \cdot 300 \cdot 50^2 \right) = 108043200 \, \rm{mm}^4 \approx 108 \cdot 10^6 \, \rm{mm}^4
 \end{align*}
 $$
@@ -87,7 +104,21 @@ $$
 
 Bepaal de normaalspanning en schuifspanning op een positieve snede in staaf $\rm{CD}$ net links van $\rm{D}$ in punt $\rm{E}$. Geef een positief antwoord voor een trekspanning en een positief antwoord voor een schuifspanning die omlaag wijst.
 
-```{h5p} https://tudelft.h5p.com/content/1292779206036944887/embed
+<!-- Converted from https://tudelft.h5p.com/content/1292779206036944887/embed; review before publishing. -->
+```{question-short-answer-inline}
+:variant: gaps
+
+
+Check je resultaten. Rond af op gehele getallen
+
+---
+M[5]
+MRP[-10,0.5]
+^^^
+?
+- $\sigma =$ {gap} $\rm{MPa}$
+- $\tau \approx$ {gap} $\rm{MPa}$
+---
 ```
 
 :::::

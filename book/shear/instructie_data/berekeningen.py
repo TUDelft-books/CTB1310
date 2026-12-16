@@ -29,7 +29,7 @@ print(Izz.evalf())
 
 h_tau = sym.symbols('h_tau', positive=True)
 
-Sz = ((h_tau - t / sym.sqrt(2)/2)*sym.sqrt(2)* t) * (zc - (h_tau - t / sym.sqrt(2)/2) / 2) + (t * sym.sqrt(2)) * t / sym.sqrt(2) / 2 * (zc - t / sym.sqrt(2) / 3 * 1)
+Sz = ((h_tau - t / sym.sqrt(2)/2)*sym.sqrt(2)* t) * (zc - (h_tau + t / sym.sqrt(2)/2) / 2) + (t * sym.sqrt(2)) * t / sym.sqrt(2) / 2 * (zc - t / sym.sqrt(2) / 3 * 1)
 print(Sz.simplify())
 print(Sz.subs(h_tau, 48), Sz.subs(h_tau, 48).evalf())
 

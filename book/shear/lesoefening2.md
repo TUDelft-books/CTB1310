@@ -2,33 +2,11 @@
 
 Gegeven is de volgende doorsnede:
 
-```{figure} ./lesoefening2_data/voorbeeld.svg
+```{figure-start} ./lesoefening2_data/voorbeeld.svg
 :class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_3
 ```
-
-Verder is gegeven dat voor een segment van een ring geldt:
-
-```{figure-start} ./lesoefening2_data/Centroid_of_an_annular_sector.svg.png
-:name: cirkelsegment
-:source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Centroid_of_an_annular_sector.svg)
-:author: DuckRabbitDuckRabbit
-:license: CC-BY-SA
-:copyright: © DuckRabbitDuckRabbit 2020
-:date: 2020-12-13
-:placement: caption
-:width: 30%
-
-Zwaartepunt $\bar{x}$ van een ringsegment met binnenste straal $r_1$, buitenste straal $r_2$ en totale hoek $2\alpha$.
-```
-
-$$
-\begin{align*}
-A &= \alpha \left( r_2^2 - r_1^2 \right) \\
-\bar{x} &= \cfrac{2 \sin \left( \alpha \right)}{ 3 \alpha} \cfrac{r_2^3 - r_1^3}{r_2^2 - r_1^2}
-\end{align*}
-$$
-
+Met daarop een dwarskracht van $2025 \pi \, \rm{kN}$ naar beneden.
 ```{figure-end}
 ```
 
@@ -42,7 +20,95 @@ Gegeven zijn een aantal mogelijke punten waarop de schuifspanning kan worden bep
 
 Je mag er vanuit gaan dat $R \gg b$ voor alle relevante afschuifvlakken.
 
-```{h5p} https://tudelft.h5p.com/content/1292778320901018827/embed
+<!-- Converted from https://tudelft.h5p.com/content/1292778320901018827/embed; review before publishing. -->
+```{question-multiple-choice-inline}
+:variant: multiple-select
+:columns: 1
+
+
+Kan je met ons schuifspanningsmodel de schuifspanning in punt 1 bepalen?
+
+---
+[x] Ja, want het voldoet aan alle aannames
+[ ] Ja, zowel de richting als waarde zijn te bepalen vanwege symmetrie
+[ ] Alleen de richting is te bepalen vanwege symmetrie
+[ ] Nee, want er is een overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+[ ] Nee, want de constructie is niet symmetrisch
+[ ] Nee, want de constructie is inhomogeen
+---
+```
+
+```{question-multiple-choice-inline}
+:variant: multiple-select
+:columns: 1
+
+
+Kan je met ons schuifspanningsmodel de schuifspanning in punt 2 bepalen?
+
+---
+[x] Ja, want het voldoet aan alle aannames
+[ ] Ja, zowel de richting als waarde zijn te bepalen vanwege symmetrie
+[ ] Alleen de richting is te bepalen vanwege symmetrie
+[ ] Nee, want er is een overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+[ ] Nee, want de constructie is niet symmetrisch
+[ ] Nee, want de constructie is inhomogeen
+---
+```
+
+```{question-multiple-choice-inline}
+:variant: multiple-select
+:columns: 1
+
+
+Kan je met ons schuifspanningsmodel de schuifspanning in punt 3 bepalen?
+
+---
+[x] Ja, want het voldoet aan alle aannames
+[ ] Ja, zowel de richting als waarde zijn te bepalen vanwege symmetrie
+[ ] Alleen de richting is te bepalen vanwege symmetrie
+[ ] Nee, want er is een overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+[ ] Nee, want de constructie is niet symmetrisch
+[ ] Nee, want de constructie is inhomogeen
+---
+```
+
+```{question-multiple-choice-inline}
+:variant: multiple-select
+:columns: 1
+
+
+Kan je met ons schuifspanningsmodel de schuifspanning in punt 4 bepalen?
+
+---
+[x] Ja, want het voldoet aan alle aannames
+[ ] Ja, zowel de richting als waarde zijn te bepalen vanwege symmetrie
+[ ] Alleen de richting is te bepalen vanwege symmetrie
+[ ] Nee, want er is een overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+[ ] Nee, want de constructie is niet symmetrisch
+[ ] Nee, want de constructie is inhomogeen
+---
+```
+
+```{question-multiple-choice-inline}
+:variant: multiple-select
+:columns: 1
+
+
+Kan je met ons schuifspanningsmodel de schuifspanning in punt 5 bepalen?
+
+---
+[x] Ja, want het voldoet aan alle aannames
+[ ] Ja, zowel de richting als waarde zijn te bepalen vanwege symmetrie
+[ ] Alleen de richting is te bepalen vanwege symmetrie
+[ ] Nee, want er is een overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+[ ] Nee, want de constructie is niet symmetrisch
+[ ] Nee, want de constructie is inhomogeen
+---
 ```
 
 :::::
@@ -55,7 +121,25 @@ Gegeven zijn vier mogelijke schuifspanningsverdelingen.
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_3
 ```
 
-```{h5p} https://tudelft.h5p.com/content/1292778326294019037/embed
+<!-- Converted from https://tudelft.h5p.com/content/1292778326294019037/embed; review before publishing. -->
+```{question-multiple-choice-inline}
+:variant: multiple-select
+:columns: 2
+
+
+Welk schuifspanningsverloop kan juist zijn?
+
+---
+[x] Optie 1
+[ ] Optie 2
+> Dit schuifspanningsverloop hoort bij wringing, wat later in dit vak nog behandeld zou worden.
+[ ] Optie 3
+> Bij een symmetrisch afschuivend deel moet het statisch moment wel 0 zijn in de verticale snedes en toenemen tot de maximale waarde voor een horizontale snede.
+
+Daarnaast is de schuifspanning in dit geval niet evenredig verdeeld over de afschuifvlakken
+[ ] Optie 4
+> In dit geval zijn er allerlei schuifspanningen op vrije randen.
+---
 ```
 
 :::::
@@ -64,7 +148,22 @@ Gegeven zijn vier mogelijke schuifspanningsverdelingen.
 
 Bepaal de doorsnedegrootheden
 
-```{h5p} https://tudelft.h5p.com/content/1292778334042905987/embed
+<!-- Converted from https://tudelft.h5p.com/content/1292778334042905987/embed; review before publishing. -->
+```{question-short-answer-inline}
+:variant: gaps
+
+
+Check je resultaten. Rond af op gehele getallen
+
+---
+MRPE[67500\cdot \pi;0.0025;6]
+MRP[60;0.0025]
+^^^
+?
+$A =$ {gap} $\cdot \pi \, \rm{mm}^2$
+
+$I_{\rm{zz}} = $ {gap} $\rm{dm}^4$
+---
 ```
 
 :::::
@@ -97,11 +196,69 @@ $$
 
 % solution_end
 
+Gegeven is dat voor een segment van een ring geldt:
+
+```{figure-start} ./lesoefening2_data/Centroid_of_an_annular_sector.svg.png
+:name: cirkelsegment
+:source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Centroid_of_an_annular_sector.svg)
+:author: DuckRabbitDuckRabbit
+:license: CC-BY-SA
+:copyright: © DuckRabbitDuckRabbit 2020
+:date: 2020-12-13
+:placement: caption
+:width: 300px
+:figclass: sticky-margin
+```
+
+Zwaartepunt $\bar{x}$ : $\bar{x} = \cfrac{2 \sin \left( \alpha \right)}{ 3 \alpha} \cfrac{r_2^3 - r_1^3}{r_2^2 - r_1^2}$
+
+```{figure-end}
+```
+
 :::::{exercise}
 
 Stel je wilt de formule getoond in {numref}`cirkelsegment` zelf afleiden in het $y,z$-assenstelsel van de doorsnede.
 
+<!-- Converted from https://tudelft.h5p.com/content/1292808037756808497/embed; review before publishing. -->
+```{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1 3 3 3
+
+
+Welke van de volgende formules is/zijn correct voor de locatie van het zwaartepunt van dat afschuivende gedeelte?
+
+---
+[x] $\bar z^{\rm{a}} = \cfrac{S_z^{\rm{a}}}{A^{\rm{a}}}$
+[ ] $\bar z^{\rm{a}} = \cfrac{I_{zz}^{\rm{a}}}{A^{\rm{a}}}$
+[ ] $\bar z^{\rm{a}}= \cfrac{I_{zz^{\rm{a}}}}{S_{z}^{\rm{a}}}$
+---
+```
+
+```{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1 1 3 3
+
+
+Welke van de volgende formules is/zijn correct voor de locatie van het zwaartepunt van dat afschuivende gedeelte?
+
+---
+[x] $\bar z^{\rm{a}} = \cfrac{\int\limits_{A^{\rm{a}}} z dA^{\rm{a}}}{\int\limits_{A^{\rm{a}}} dA^{\rm{a}}}$
+[ ] $\bar z^{\rm{a}} = \cfrac{\int\limits_{A^{\rm{a}}} z^2 dA^{\rm{a}}}{\int\limits_{A^{\rm{a}}} z dA^{\rm{a}}}$
+> $\int\limits_A z^2 dA$ is de formule voor $I_{zz}$ in plaats van $S_z$
+[ ] $\bar z^{\rm{a}} = \cfrac{\int\limits_{A^{\rm{a}}} z^3 dA^{\rm{a}}}{\int\limits_{A^{\rm{a}}} z^2 dA^{\rm{a}}}$
+> Deze formule bevat geen zinnige informatie: $\int\limits_A z^3 dA$ is geen doorsnedegrootheid.
+---
+```
+
+`````{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1 2 2 2
+
+
+Welke van de volgende formules is/zijn correct voor de locatie van het zwaartepunt van dat afschuivende gedeelte?
+
 ::::{hint}
+:class: dropdown
 
 Voorbeeld van een hoek van $-\cfrac{\pi}{4}$.
 
@@ -111,7 +268,39 @@ Voorbeeld van een hoek van $-\cfrac{\pi}{4}$.
 
 ::::
 
-```{h5p} https://tudelft.h5p.com/content/1292808037756808497/embed
+---
+[ ] $\bar z^{\rm{a}} = \cfrac{\int\limits_{\frac{\pi}{2} - \alpha}^{\frac{\pi}{2} + \alpha}\int\limits_{r_1}^{r_2} z dr d \varphi}{A^{\rm{a}}}$
+> $dA$ is gelijk aan  $r dr d \varphi$. Hier ontbreekt dus de $r$
+[x] $\bar z^{\rm{a}} = \cfrac{\int\limits_{\frac{\pi}{2} - \alpha}^{\frac{\pi}{2} + \alpha}\int\limits_{r_1}^{r_2} z r dr d \varphi}{A^{\rm{a}}}$
+[ ] $\bar z^{\rm{a}} = \cfrac{\int\limits_{- \alpha}^{+ \alpha}\int\limits_{r_1}^{r_2} z dr d \varphi}{\int\limits_A dA^{\rm{a}}}$
+> $dA$ is gelijk aan  $r dr d \varphi$. Hier ontbreekt dus de $r$
+
+Daarnaast zijn we geïnteresseerd in een symmetrisch ringsegment rondom de $z$-as, dus dat is rondom $90^{\rm{o}}$ / $\cfrac{\pi}{2}$.
+[ ] $\bar z^{\rm{a}} = \cfrac{\int\limits_{- \alpha}^{+ \alpha}\int\limits_{r_1}^{r_2} z r dr d \varphi}{\int\limits_A dA^{\rm{a}}}$
+> We zijn geïnteresseerd in een symmetrisch ringsegment rondom de $z$-as, dus dat is rondom $90^{\rm{o}}$ / $\cfrac{\pi}{2}$.
+---
+`````
+
+```{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1 1 2 2
+
+
+Welke van de volgende formules is/zijn correct voor de locatie van het zwaartepunt van dat afschuivende gedeelte?
+
+---
+[ ] $\bar z^{\rm{a}} = \cfrac{\int\limits_{\frac{\pi}{2} - \alpha}^{\frac{\pi}{2} + \alpha}\int\limits_{r_1}^{r_2} r^3 \sin \left(\varphi\right) r dr d \varphi}{\int\limits_{A^{\rm{a}}} dA^{\rm{a}}}$
+> $z$ is gelijk aan $r \sin \left( \varphi \right)$
+[x] $\bar z^{\rm{a}} = \cfrac{\int\limits_{\frac{\pi}{2} - \alpha}^{\frac{\pi}{2} + \alpha}\int\limits_{r_1}^{r_2} r^2 \sin \left(\varphi\right) r dr d \varphi}{\int\limits_{A^{\rm{a}}} dA^{\rm{a}}}$
+[ ] $\bar z^{\rm{a}} = \cfrac{\int\limits_{\frac{\pi}{2} - \alpha}^{\frac{\pi}{2} + \alpha}\int\limits_{r_1}^{r_2} r \sin \left(\varphi\right) r dr d \varphi}{\int\limits_{A^{\rm{a}}} dA^{\rm{a}}}$
+> $z$ is gelijk aan $r \sin \left( \varphi \right)$
+[ ] $\bar z^{\rm{a}} = \cfrac{\int\limits_{\frac{\pi}{2} - \alpha}^{\frac{\pi}{2} + \alpha}\int\limits_{r_1}^{r_2} r^3 \cos \left(\varphi\right) r dr d \varphi}{A^{\rm{a}}}$
+> $z$ is gelijk aan $r \sin \left( \varphi \right)$
+[ ] $\bar z^{\rm{a}} = \cfrac{\int\limits_{\frac{\pi}{2} - \alpha}^{\frac{\pi}{2} + \alpha}\int\limits_{r_1}^{r_2} r^2 \cos \left(\varphi\right) r dr d \varphi}{A^{\rm{a}}}$
+> $z$ is gelijk aan $r \sin \left( \varphi \right)$
+[ ] $\bar z^{\rm{a}} = \cfrac{\int\limits_{\frac{\pi}{2} - \alpha}^{\frac{\pi}{2} + \alpha}\int\limits_{r_1}^{r_2} r \cos \left(\varphi\right) r dr d \varphi}{A^{\rm{a}}}$
+> $z$ is gelijk aan $r \sin \left( \varphi \right)$
+---
 ```
 
 :::::
@@ -130,7 +319,21 @@ Voorbeeld van een hoek van $-\cfrac{\pi}{4}$.
 
 Bepaal de maximale schuifspanning
 
-```{h5p} https://tudelft.h5p.com/content/1292778356403071697/embed
+<!-- Converted from https://tudelft.h5p.com/content/1292778356403071697/embed; review before publishing. -->
+```{question-short-answer-inline}
+:variant: gaps
+
+
+Check je resultaten.
+
+---
+M[15.75]
+M[56]
+^^^
+?
+- $\left| S^{\rm{a}}_z \right| =$ {gap} $\rm{dm}^3$ (rond af op 2 decimalen en gebruik een . als decimaalteken)
+- $\tau =$ {gap} $\rm{kPa}$ (ga uit van een positief getal voor een schuifspanning omlaag)
+---
 ```
 
 :::::
@@ -176,7 +379,19 @@ Omdat de dwarskracht naar beneden wijst is de schuifspanning omhoog en is deze d
 
 Waar is de schuifspanning de helft van de maximale waarde uitgedrukt als hoek van het afschuifvlak $\varphi$ tov het assenstelsel tussen $-\cfrac{\pi}{2}$ en $0$ ten opzichte van de $y$-as?
 
-```{h5p} https://tudelft.h5p.com/content/1292778358149562237/embed
+<!-- Converted from https://tudelft.h5p.com/content/1292778358149562237/embed; review before publishing. -->
+```{question-short-answer-inline}
+:variant: gaps
+
+
+Check je resultaten. Rond af op 2 decimalen en gebruik een . als decimaalteken.
+
+---
+MRPE[-0.33\cdot \pi;0.0025;3]
+^^^
+?
+$\varphi =$ {gap} $\rm{rad}$
+---
 ```
 
 :::::

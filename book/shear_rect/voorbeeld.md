@@ -2,34 +2,38 @@
 
 Gegeven is de volgende constructie:
 
-:::::{admonition} Voorbeeld
-:class: sticky-margin, example
-
-::::{grid} 1 1 2 2
+::::{grid-center} 1 1 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/voorbeeld_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
 :name: voorbeeld_1
+:figclass: sticky-margin
 ```
 
 :::
 
 :::{grid-item}
+:columns: auto
 
-```{figure} ./instructie_data/voorbeeld_2.svg
+```{figure-start} ./instructie_data/voorbeeld_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
 :name: voorbeeld_2
+:figclass: sticky-margin
+```
+
+Positieve doorsnede in $\rm{D}$
+
+```{figure-end}
 ```
 
 :::
 
 ::::
 
-Bepaal het schuifspanningsverloop op een positieve snede in $\rm{D}$.
-
-:::::
+Bepaal het schuifspanningsverloop op de getoonde doorsnede.
 
 ::::::::::{steps}
 :::::::::{step} Bereken de dwarskracht.
@@ -51,7 +55,7 @@ Daarmee kunnen we de dwarskracht in $\rm{D}$ bepalen op een positieve snede:
 ```
 
 $$
-\sum F_{\rm{v}} = 0 \to V_{\rm{D}} = 30 \, \rm{kN} \negativeshear
+\sum F_{\rm{v}} = 0 \to V_{\rm{D}} = 30 \, \rm{kN} \, \left(\negativeshear\right)
 $$
 
 :::::::::

@@ -7,9 +7,10 @@ Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CTS
 
 Gegeven is de volgende constructie en doorsnede.
 
-::::{grid} 2
+::::{grid-center} 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./lesoefening2_data/constructie.svg
 :class: sticky-margin
@@ -24,6 +25,7 @@ De uitwendige krachten en oplegreacties grijpen aan in het midden van de doorsne
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} lesoefening2_data/doorsnede.svg
 :class: sticky-margin
@@ -35,25 +37,54 @@ De uitwendige krachten en oplegreacties grijpen aan in het midden van de doorsne
 
 Waarvoor de normaalspanningen en schuifspanningen zijn gevraagd op het punt waar de schuifspanningen maximaal zijn.
 
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292808797014360677/embed; review before publishing. -->
+```{question-multiple-choice}
+:variant: single-select
+:columns: 1
 
-```{h5p} https://tudelft.h5p.com/content/1292808797014360677/embed
+Wat weet je over de plek van het dwarskrachtencentrum?
+
+---
+[ ] Niks
+> Zijn er symmetrieassen?
+[x] Alleen dat dit op de verticale symmetrieas ligt
+[ ] Alleen dat dit op de horizontale symmetrieas ligt
+[ ] Dat die in het midden van de doorsnede ligt.
+> In de y-richting zal je de werklijn van de resultante moeten bepalen om de locatie van het dwarskrachtencentrum in z-richting de bepalen.
+---
 ```
 
-:::::
+<!-- Converted from https://tudelft.h5p.com/content/1292808793506568347/embed; review before publishing. -->
+```{question-multiple-choice}
+:variant: multiple-select
+:columns: 2 2 4 4
 
-:::::{exercise}
+In welke doorsnede(s) is/zijn de schuifspanningen maximaal?
 
-```{h5p} https://tudelft.h5p.com/content/1292808793506568347/embed
+---
+[ ] B
+> Hier is de schuifspanning gelijk aan 0.
+[ ] C
+> Hier is de schuifspanning ten gevolge van de kromming maximaal, maar er komt verder naar rechts nog schuifspanning ten gevolge van verwringing bij.
+[x] D
+[x] A
+---
 ```
 
-:::::
-
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292808797773426397/embed; review before publishing. -->
+```{question-short-answer}
+:variant: gaps
 
 Bepaal de relevante snedekrachten
 
-```{h5p} https://tudelft.h5p.com/content/1292808797773426397/embed
+---
+M[4.5]
+M[15.75]
+^^^
+?
+- $\left| V \right| =$ {gap} $\rm{kN}$
+- $\left| M_{\rm{t}} \right| =$ {gap} $\rm{kNm}$
+---
 ```
 
 :::::
@@ -79,14 +110,26 @@ M_t = 0.5 \cdot 7 \cdot 4.5 = 15.75 \rm{kNm}
 $$
 ::::
 
-:::::{exercise}
+% solution_end
+
+<!-- Converted from https://tudelft.h5p.com/content/1292808814792328207/embed; review before publishing. -->
+```{question-short-answer}
+:variant: gaps
 
 Bepaal de doorsnedegrootheden
 
-```{h5p} https://tudelft.h5p.com/content/1292808814792328207/embed
+---
+MAP[49;0.5]
+MAP[37;0.5]
+MAP[36'0.5]
+^^^
+?
+- $\bar z_{\rm{N.C.}} \approx$ {gap} $\rm{mm}$
+- $I_{zz} \approx$ {gap} $\cdot 10^6 \, \rm{mm}^4$
+- $I_{\rm{t}} \approx$ {gap} $\cdot 10^4 \, \rm{mm}^4$
+---
 ```
 
-:::::
 
 % solution_start
 
@@ -128,16 +171,30 @@ I_{t} &= \sum\limits_{i}{\frac{1}{3} \cdot h_i \cdot t_i^3} \\
 $$
 
 
-:::::
+::::
 
-:::::{exercise}
+% solution_end
 
-Bepaal de spanningen daar waar de totale schuifspanning maximaal is.
+<!-- Converted from https://tudelft.h5p.com/content/1292808816765398657/embed; review before publishing. -->
+```{question-short-answer}
+:variant: gaps
 
-```{h5p} https://tudelft.h5p.com/content/1292808816765398657/embed
+
+Bepaal de spanningen daar waar de buig + wringspanningen maximaal is.
+
+---
+MAP[1;0.5]
+MAP[48;0.5]
+M[0]
+^^^
+?
+- $\tau_{\rm{t.g.v.} \, \rm{kromming}} \approx$ {gap} $\rm{MPa}$
+- $\tau_{\rm{t.g.v.} \, \rm{wringing}} \approx$ {gap} $\cdot 10 \, \rm{MPa}$
+- $\sigma =$ {gap} $\rm{MPa}$
+---
 ```
 
-:::::
+% solution_start
 
 :::{uitwerking}
 
@@ -183,7 +240,12 @@ En daar waar de schuifspanningen maximaal zijn daar zijn de spanningen 0 dus $\s
 
 :::
 
-:::::{exercise}
+% solution_end
+
+<!-- Converted from https://tudelft.h5p.com/content/1292808826295748657/embed; review before publishing. -->
+````{question-multiple-choice}
+:variant: multiple-select
+:columns: 2 4 4 8
 
 Waar zijn de schuifspanningen maximaal voor een negatieve doorsnde?
 
@@ -191,7 +253,16 @@ Waar zijn de schuifspanningen maximaal voor een negatieve doorsnde?
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_stress
 ```
 
-```{h5p} https://tudelft.h5p.com/content/1292808826295748657/embed
-```
+Geef aan op welke plek/plekken de schuifspanning maximaal is.
 
-:::::
+---
+[ ] E
+[x] F
+[ ] G
+[ ] H
+[ ] I
+[x] J
+[ ] K
+[ ] L
+---
+````

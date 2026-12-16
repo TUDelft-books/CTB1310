@@ -75,8 +75,8 @@ sphinx:                                              # Options passed on to the 
     katex_inherit_font: true
     katex_options:
       macros:
-        "\\positiveshear": "\\left(\\overline{\\phantom{I}}|{\\underline{\\phantom{I}}}\\right)"
-        "\\negativeshear": "\\left({\\underline{\\phantom{I}}}|\\overline{\\phantom{I}}\\right)"
+        "\\positiveshear": "\\overline{\\phantom{I}}|{\\underline{\\phantom{I}}}"
+        "\\negativeshear": "{\\underline{\\phantom{I}}}|\\overline{\\phantom{I}}"
     tippy_enable_mathjax: false
     named_colors_custom_colors: {'attributiongrey':[150,150,150]} # Custom colour for the attribution admonitions
     sphinx_codex_name: "Voorbeeld"
@@ -95,6 +95,7 @@ sphinx:                                              # Options passed on to the 
     git_exclude_commits:
       - f0a1d66a90208b3bb9e35c865722e754704b78b1
       - d658b14d8547d4cdb8aefd14656621c24d407595
+      - 5115391a37215d42e6a33c80bae0dd3a8031eb12
     myst_links_external_new_tab: true
     metadata_figure_settings:
       source:
@@ -135,21 +136,16 @@ sphinx:                                              # Options passed on to the 
         options:
           nonumber: true
       assumption:
-        base: "prf:assumption"
+        base: admonition
+        argument: Aanname
         options:
-          nonumber: true
-      grid-item-card:
-        base: grid-item-card
-        options:
-          columns: auto
-      grid-item:
-        base: grid-item
-        options:
-          columns: auto
-      grid:
+          class: assumption
+      grid-center:
         base: grid
         options:
           class-container: center-grid
+          gutter: 1
+          padding: 0
       question-short-answer:
         base: question
         argument: Opgave

@@ -10,9 +10,10 @@ Voor dunwandige doorsneden geldt dat de wanddikte klein is ten opzichte van de a
 
 Hieronder zijn twee voorbeelden getoond van dunwandige doorsneden waar de schuifspanningen overal kunnen worden bepaald.
 
-::::{grid} 2
+::::{grid-center} 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/overal_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
@@ -23,6 +24,7 @@ Ook in de uiteindes van de flenzen en in de knooppunten tussen flens en lijf kun
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/overal_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
@@ -43,9 +45,10 @@ Omdat we nu de schuifspanning in de volledige continue doorsnede kunnen bepalen 
 
 Hieronder zijn twee voorbeelden getoond waarin de richting van de schuifspanningen kan worden afgeleid uit de richting van de dwarskracht.
 
-::::{grid} 2
+::::{grid-center} 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/richting_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
@@ -56,6 +59,7 @@ In het lijf moet de schuifspanning naar beneden lopen als er een dwarskracht oml
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/richting_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
@@ -77,9 +81,10 @@ Het bepalen van de schuifspanningen voor een dunwandige doorsnede wordt getoond 
 
 Gegeven is de volgende constructie en doorsnede:
 
-::::{grid} 2
+::::{grid-center} 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./instructie_data/constructie.svg
 :class: sticky-margin
@@ -92,6 +97,7 @@ Gegeven is de volgende constructie en doorsnede:
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./instructie_data/doorsnede.svg
 :class: sticky-margin

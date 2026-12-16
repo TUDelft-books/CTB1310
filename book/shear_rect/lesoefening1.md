@@ -2,9 +2,10 @@
 
 In [het voorbeeld](./voorbeeld.md) is het schuifspanningsverloop op een positieve snede in doorsnede $\rm{D}$ gevonden voor de volgende constructie:
 
-::::{grid} 1 1 2 2
+::::{grid-center} 1 1 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/voorbeeld_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
@@ -14,6 +15,7 @@ In [het voorbeeld](./voorbeeld.md) is het schuifspanningsverloop op een positiev
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/voorbeeld_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
@@ -61,7 +63,7 @@ $$
 Daarmee kunnen we de dwarskracht in $\rm{D}$ bepalen op een negatieve snede:
 
 $$
-\sum F_{\rm{v}} = 0 \to V_{\rm{D}} = 30 \, \rm{kN} \negativeshear
+\sum F_{\rm{v}} = 0 \to V_{\rm{D}} = 30 \, \rm{kN} \, \left(\negativeshear\right)
 $$
 
 Nu kunnen we de schuifspanningen bepalen op karakteristieke afschuivende delen in de doorsnede. Het punt van de doorsnede waarop we de schuifspanning moeten bepalen heeft de coordinaten: $\rm{y}= 15, \rm{z} = -45$.
@@ -105,7 +107,7 @@ Ook is het spanningsverloop net links van $\rm{C}$ gevraagd op een positieve sne
 Door het berekenen van de opleggingsreacties is de dwarskracht in de snede te bepalen:
 
 $$
-\sum F_{\rm{v}} = 0 \to V_{\rm{C_{l}}} = 30 \, \rm{kN} \positiveshear
+\sum F_{\rm{v}} = 0 \to V_{\rm{C_{l}}} = 30 \, \rm{kN} \, \left(\positiveshear\right)
 $$
 
 Nu kunnen we de schuifspanningen bepalen op karakteristieke afschuivende delen in de doorsnede. Het punt van de doorsnede waarop we de schuifspanning moeten bepalen heeft de coordinaten: $\rm{y}= -40, \rm{z} = 81$. 

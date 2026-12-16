@@ -31,9 +31,9 @@ Izz = b1*h1**3/12 + b1*h1*(z_bar - h1/2)**2 + \
 print("I_zz=", Izz.simplify(), "\approx", Izz.evalf())
 
 z_snede = sym.nsimplify(250)
-Sz = (h1 + h2 + h3 + z_snede / 2 - z_bar) * (h1 + h2 + h3 - z_snede) * b2
+Sz = ((h1 + h2 + h3 - z_snede) / 2 + z_snede- z_bar) * (h1 + h2 + h3 - z_snede) * b2
 
-print(Sz)
+print("Sz=", Sz.simplify(), "\approx", Sz.evalf())
 
 V = sym.nsimplify(600000)
 

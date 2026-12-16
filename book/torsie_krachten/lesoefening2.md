@@ -34,7 +34,20 @@ number:
 ---
 ```
 
-```{h5p} https://tudelft.h5p.com/content/1292760477571217987/embed
+<!-- Converted from https://tudelft.h5p.com/content/1292760477571217987/embed; review before publishing. -->
+```{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Welke van de volgende plaatjes toont het goede vrijlichaamsschema waarmee de oplegreacties kunnen worden bepaald?
+
+---
+[ ] Optie 1 zonder verdeelde wringende belasting
+> De verdeelde belasting treedt op naast het dwarskrachtencentrum, dus er is ook een verdeeld wringend moment.
+[ ] Optie 2 met verdeelde positieve wringende momenten
+> Zorgt het verdeelde wringende moment voor wringing van y naar z of van z naar y? Welke richting is dat met je rechterhandregel?
+[x] Optie 3 met verdeelde negatieve wringende momenten
+---
 ```
 
 :::::
@@ -51,12 +64,24 @@ De verdeelde belasting werkt naast het dwarskrachtencentrum, dus dit veroorzaakt
 
 % solution_end
 
-:::::{exercise}
+:::::{question-short-answer}
 
 Wat weet je over de vorm van de wringende momentenlijn.
 
-```{h5p} https://tudelft.h5p.com/content/1292757750575012567/embed
-```
+---
+DS[constant; {lineair}; parabolisch]
+> De constante verdeelde belasting treedt op naast het dwarskrachtencentrum, dus het inwendig wringend moment neemt over de lengte met telkens dezelfde groei.
+DS[{0}; een nog onbekende waarde]
+> Dit is een vrij uiteinde, dus het inwendig wringend moment is gelijk aan 0.
+DS[geen sprong; {een sprong}]
+> De puntlasten zorgen voor een uitwendig wringend moment, wat een sprong veroorzaakt inde wringende momentenlijn.
+^^^
+?
+- De wringende momentenlijn verloopt tussen de punten $\rm{A}$ en $\rm{B}$, $\rm{B}$ en $\rm{C}$, etc {gap}.
+- In $\rm{C}$ is het wringend moment gelijk aan {gap}.
+- Rondom de punten $\rm{B}$ en $\rm{A}$ maakt het wringende moment {gap}.
+
+---
 
 :::::
 
@@ -74,14 +99,30 @@ Rondom de punten $\rm{A}$ en $\rm{B}$, het wringende moment maakt *een sprong*: 
 
 % solution_end
 
-:::::{exercise}
+<!-- Converted from https://tudelft.h5p.com/content/1292760481373833897/embed; review before publishing. -->
+```{question-short-answer}
+:variant: gaps
+
 
 Bepaal de wringend momentenlijn.
 
-```{h5p}  https://tudelft.h5p.com/content/1292760481373833897/embed
+---
+M[0]
+M[200]
+M[400]
+M[0]
+M[200]
+M[400]
+^^^
+?
+- $M_{\rm{t}} \left( \rm{C} \right) =$ {gap} $\rm{Nm}$
+- $M_{\rm{t}} \left( \rm{halverwege \, C \, en\, B} \right) =$ {gap} $\rm{Nm}$
+- $M_{\rm{t}} \left( \rm{net \, links \, van \, B} \right) =$ {gap} $\rm{Nm}$
+- $M_{\rm{t}} \left( \rm{net \, rechts \, van\, B} \right) =$ {gap} $\rm{Nm}$
+- $M_{\rm{t}} \left( \rm{halverwege \, B \, en \, A} \right) =$ {gap} $\rm{Nm}$
+- $M_{\rm{t}} \left( \rm{A} \right) =$ {gap} $\rm{Nm}$
+---
 ```
-
-:::::
 
 % solution_start
 
@@ -90,11 +131,7 @@ Bepaal de wringend momentenlijn.
 Het wringend moment halverwege $\rm{C}$ en $\rm{B}$:
 
 ```{figure} ./lesoefening2_data/Snede_CB_halverwege.svg
----
-align: center
-source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsie2
-number:
----
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsie2
 ```
 $$
 \begin{align*}
@@ -107,11 +144,7 @@ $$
 Het wringend moment net links van $\rm{B}$:
 
 ```{figure} ./lesoefening2_data/Snede_B_links.svg
----
-align: center
-source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsie2
-number:
----
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsie2
 ```
 $$
 \begin{align*}
@@ -121,14 +154,9 @@ M_{\text{t}}^{\rm{B} \, \rm{links}} &= 400 \, \rm{Nm} \left( \twoheadleftarrow \
 \end{align*}
 $$
 
-
 Het wringend moment net rechts van $\rm{B}$:
 ```{figure} ./lesoefening2_data/Snede_B_rechts.svg
----
-align: center
-source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsie2
-number:
----
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsie2
 ```
 $$
 \begin{align*}
@@ -141,11 +169,7 @@ $$
 Het wringend moment halverwege $\rm{B}$ en $\rm{A}$:
 
 ```{figure} ./lesoefening2_data/Snede_AB_halverwege.svg
----
-align: center
-source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsie2
-number:
----
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsie2
 ```
 $$
 \begin{align*}
@@ -158,11 +182,7 @@ $$
 Het wringend moment in $\rm{A}$:
 
 ```{figure} ./lesoefening2_data/Moment_A.svg
----
-align: center
-source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsie2
-number:
----
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsie2
 ```
 $$
 \begin{align*}
@@ -174,11 +194,7 @@ $$
 
 De wringende momentenlijn ziet er dan als volgt uit:
 ```{figure} ./lesoefening2_data/Mt-line.svg
----
-align: center
-source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsie2
-number:
----
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsie2
 ```
 
 ::::

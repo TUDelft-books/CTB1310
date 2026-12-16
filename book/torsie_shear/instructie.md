@@ -6,9 +6,10 @@ Tot nu toe hebben we afzonderlijk schuifspanngen ten gevolge van kromming en ver
 
 Hieronder is een voorbeeld getoond van een I-profiel met de schuifspanningen ten gevolge van kromming en verwringing apart.
 
-::::{grid} 2
+::::{grid-center} 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ../shear_dunwandig/instructie_data/richting_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
@@ -20,6 +21,7 @@ Hieronder is een voorbeeld getoond van een I-profiel met de schuifspanningen ten
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ../torsie_model/instructie_data/I-balk.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
@@ -64,9 +66,10 @@ Dit voorbeeld is gebaseerd op [deze oefening uit het online boek van het vak CTS
 
 Gegevens is de volgende constructie en dunwandige doorsnede:
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./instructie_data/constructie.svg
 :class: sticky-margin
@@ -81,6 +84,7 @@ De uitwendige krachten en oplegreacties grijpen aan in het normaal- en dwarskrac
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./instructie_data/doorsnede.svg
 :class: sticky-margin

@@ -27,12 +27,19 @@ number:
 
 Waarvan je de rest van de wringende momentenlijn gaat bepalen.
 
-:::::{exercise}
+:::::{question-short-answer}
 
-Bepaal de wringend momentenlijn.
+Bepaal de wringende momentenlijn.
+---
+M[-40]
+M[2]
+^^^
+?
+$  M_{\rm{t}} \left(\rm{BC}\right) = $ {gap} $ \, \rm{kNm} $
 
-```{h5p} https://tudelft.h5p.com/content/1292760395413508957/embed
-```
+$  M_{\rm{t}} \left(\rm{AB}\right) = $ {gap} $ \, \rm{kNm} $
+
+---
 
 :::::
 

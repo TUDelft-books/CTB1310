@@ -7,7 +7,7 @@ Het spanningsverloop ten gevolge van een wringend moment is over het algemeen er
 ## Model ronde massieve doorsnedes en ringen
 
 :::::::{assumption}
-:label: assump_torsion_model_1
+:name: assump_torsion_model_1
 
 Voor de afleiding van spanningen in ronde massieve doorsnedes en ringen maken we vergelijkbare aannames als bij de afleiding van buigspanningen:
 
@@ -19,9 +19,10 @@ Voor de afleiding van spanningen in ronde massieve doorsnedes en ringen maken we
 
 De doorsnedes blijven vlak en loodrecht op ‘vezels’ staan, waarmee de vorm van de doorsnede behouden blijft en het rekverloop lineair is in $z$-richting.
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/assump_bending_1.svg
 :scale: 100
@@ -30,6 +31,7 @@ De doorsnedes blijven vlak en loodrecht op ‘vezels’ staan, waarmee de vorm v
 
 :::
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/assump_bending_2.svg
 :scale: 100
@@ -49,9 +51,10 @@ Normaalspanningen en -rekken hebben een lineair verband ($\sigma = E \varepsilon
 
 De doorsnedes blijven vlak en radiale lijnen blijven recht, waarmee de cirkelvormige vorm van de doorsnede behouden blijft en het rekverloop lineair is in radiale richting.
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/assump_torsion_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
@@ -61,6 +64,7 @@ De doorsnedes blijven vlak en radiale lijnen blijven recht, waarmee de cirkelvor
 
 :::
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/assump_torsion_2.svg
 :scale: 100
@@ -109,9 +113,10 @@ $$
 
 Het polair traagheidsmoment voor verschillende doorsnedes is hieronder getoond:
 
-::::{grid} 1 2 3 3
+::::{grid-center} 1 2 3 3
 
 :::{grid-item}
+:columns: auto
 ```{figure-start} ./instructie_data/schijf.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
 ```
@@ -125,6 +130,7 @@ $$
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./instructie_data/dikwandig_ring.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
@@ -140,6 +146,7 @@ $$
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./instructie_data/dunwandig_ring.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_models
@@ -178,7 +185,7 @@ Op vergelijkbare wijze kan het polaire traagheidsmoment voor andere dikwandige e
 Voor niet-ronde doorsnedes hebben we een andere aanpak nodig. De aannames van vlakke doorsnedes en rechte radiale lijnen zijn namelijk niet meer geldig. 
 
 :::::::{assumption}
-:label: assump_torsion_model_2
+:name: assump_torsion_model_2
 
 We nemen voor dit model aan dat dat de schuifspanningen constant zijn over de wanddikte vanwege de dunwandigheid.
 :::::::
@@ -242,7 +249,7 @@ Complexere open dunwandige doorsnedes zijn er natuurlijk ook, welke kunnen worde
 ```
 
 :::::::{assumption}
-:label: assump_torsion_model_3
+:name: assump_torsion_model_3
 
 Omdat een constant schuifspanningsprofiel geen wringend moment kan opnemen wordt er een lineair toenemende schuifspanning aangenomen vanuit het midden van de wand naar de buitenkant. Deze spanningen lopen als het ware rond in de doorsnede en kunnen dus wel een resulterend wringend moment veroorzaken.
 
@@ -261,7 +268,7 @@ De open doorsnede modelleren we vervolgens als een verzameling van dunwandige ni
 ```
 
 :::::::{assumption}
-:label: assump_torsion_model_4
+:name: assump_torsion_model_4
 
 Hier worden dus ook de spanningen in de overgangen en hoeken gemodelleerd hoewel ons model daar niet accuraat is. Het foutief meenemen van die spanningen heeft daarmee ook een kleine invloed op de spanningen waar ons lineaire verband wel geldig is. Er wordt aangenomen dat dat effect klein is omdat voor dunwandige doorsnedes dat invloed van overgangen en hoeken klein is.
 
@@ -327,9 +334,10 @@ Het bepalen van de schuifspanningen ten gevolge van wringing wordt getoond in he
 
 Gegevens is de volgende constructie en twee dunwandige doorsnedes:
 
-::::{grid} 2 2 2 2
+::::{grid-center} 2 2 2 2
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./instructie_data/Constructie.svg
 :class: sticky-margin
@@ -345,6 +353,7 @@ De uitwendige krachten en oplegreacties grijpen aan in het dwarskrachtencentrum.
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure} ./instructie_data/doorsnede_1.svg
 :class: sticky-margin
@@ -354,6 +363,7 @@ De uitwendige krachten en oplegreacties grijpen aan in het dwarskrachtencentrum.
 :::
 
 :::{grid-item}
+:columns: auto
 
 ```{figure-start} ./instructie_data/doorsnede_2.svg
 :class: sticky-margin
