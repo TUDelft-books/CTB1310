@@ -22,8 +22,9 @@ number:
 
 Waarvan je de wringende momentenlijn moet bepalen.
 
-:::::{exercise}
-:nonumber: true
+::::{question-multiple-choice-inline} 
+:variant: multiple-select 
+:showanswer:
 
 Gegeven zijn vier 3D-weergaves van de constructie
 
@@ -34,9 +35,12 @@ source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tre
 number:
 ---
 ```
-
-```{h5p} https://tudelft.h5p.com/content/1292760346691162017/embed
-```
+Welke van de volgende plaatjes toont/tonen de goede 3D weergave van de constructie?
+---
+[x] Optie 1 met de y-as naar linksonder en de verdeelde belasting en oplegging op de x-as.
+[ ] Optie 2 met de y-as naar rechtsboven en de verdeelde belasting en oplegging op de x-as.
+[x] Optie 3 met de y-as naar linksonder en de puntlasten op de x-as.
+[ ] Optie 4 met de y-as naar rechtsboven en de puntlasten op de x-as.
 
 :::::
 
