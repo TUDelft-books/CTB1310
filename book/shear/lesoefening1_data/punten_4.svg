@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Gegenereerd door Microsoft Visio, SVG Export punten_4.svg Pagina-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="1.19152in" height="1.58522in"
+		viewBox="0 0 85.7894 114.136" xml:space="preserve" color-interpolation-filters="sRGB" class="st3">
+	<v:documentProperties v:langID="1043" v:metric="true" v:viewMarkup="false"/>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:#bfbfbf;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st2 {stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st3 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Pagina-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<g id="shape1121-1" v:mID="1121" v:groupContext="shape" transform="translate(0.375,-0.375)">
+			<title>Blad.1121</title>
+			<path d="M0 0.75 L0 29.1 L21.26 43.27 L21.26 114.14 L63.78 114.14 L63.78 43.27 L85.04 29.1 L85.04 0.75 L0 0.75 Z"
+					class="st1"/>
+		</g>
+		<g id="group1132-3" transform="translate(38.8859,-77.3968)" v:mID="1132" v:groupContext="group">
+			<title>Blad.1132</title>
+			<g id="shape1133-4" v:mID="1133" v:groupContext="shape" transform="translate(-76.6974,190.833) rotate(-135)">
+				<title>Blad.1133</title>
+				<path d="M0 114.14 L5.67 114.14" class="st2"/>
+			</g>
+			<g id="shape1134-7" v:mID="1134" v:groupContext="shape" transform="translate(-76.6974,29.4208) rotate(-45)">
+				<title>Blad.1134</title>
+				<path d="M0 114.14 L5.67 114.14" class="st2"/>
+			</g>
+			<g id="shape1135-10" v:mID="1135" v:groupContext="shape" transform="translate(84.715,29.4208) rotate(45)">
+				<title>Blad.1135</title>
+				<path d="M0 114.14 L5.67 114.14" class="st2"/>
+			</g>
+			<g id="shape1136-13" v:mID="1136" v:groupContext="shape" transform="translate(84.715,190.833) rotate(135)">
+				<title>Blad.1136</title>
+				<path d="M0 114.14 L5.67 114.14" class="st2"/>
+			</g>
+		</g>
+	</g>
+</svg>

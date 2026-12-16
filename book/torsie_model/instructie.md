@@ -7,7 +7,7 @@ Het spanningsverloop ten gevolge van een wringend moment is over het algemeen er
 ## Model ronde massieve doorsnedes en ringen
 
 :::::::{assumption}
-:label: assump_torsion_model_1
+:name: assump_torsion_model_1
 
 Voor de afleiding van spanningen in ronde massieve doorsnedes en ringen maken we vergelijkbare aannames als bij de afleiding van buigspanningen:
 
@@ -185,7 +185,7 @@ Op vergelijkbare wijze kan het polaire traagheidsmoment voor andere dikwandige e
 Voor niet-ronde doorsnedes hebben we een andere aanpak nodig. De aannames van vlakke doorsnedes en rechte radiale lijnen zijn namelijk niet meer geldig. 
 
 :::::::{assumption}
-:label: assump_torsion_model_2
+:name: assump_torsion_model_2
 
 We nemen voor dit model aan dat dat de schuifspanningen constant zijn over de wanddikte vanwege de dunwandigheid.
 :::::::
@@ -249,7 +249,7 @@ Complexere open dunwandige doorsnedes zijn er natuurlijk ook, welke kunnen worde
 ```
 
 :::::::{assumption}
-:label: assump_torsion_model_3
+:name: assump_torsion_model_3
 
 Omdat een constant schuifspanningsprofiel geen wringend moment kan opnemen wordt er een lineair toenemende schuifspanning aangenomen vanuit het midden van de wand naar de buitenkant. Deze spanningen lopen als het ware rond in de doorsnede en kunnen dus wel een resulterend wringend moment veroorzaken.
 
@@ -268,7 +268,7 @@ De open doorsnede modelleren we vervolgens als een verzameling van dunwandige ni
 ```
 
 :::::::{assumption}
-:label: assump_torsion_model_4
+:name: assump_torsion_model_4
 
 Hier worden dus ook de spanningen in de overgangen en hoeken gemodelleerd hoewel ons model daar niet accuraat is. Het foutief meenemen van die spanningen heeft daarmee ook een kleine invloed op de spanningen waar ons lineaire verband wel geldig is. Er wordt aangenomen dat dat effect klein is omdat voor dunwandige doorsnedes dat invloed van overgangen en hoeken klein is.
 

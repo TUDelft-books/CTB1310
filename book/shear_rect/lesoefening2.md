@@ -54,7 +54,7 @@ $$
 \begin{align*}
 \sum F_ {\rm{v}} &= 0 \\
 - V_{\rm{B}} + 2 \cdot 2 &= 0 \\
-V_{\rm{B}} &= 4 \, \rm{kN} \positiveshear 
+V_{\rm{B}} &= 4 \, \rm{kN} \, \left(\positiveshear\right)
 \end{align*}
 $$
 
@@ -130,10 +130,10 @@ Waar is de absolute schuifspanning maximaal?
 [ ] Op een positieve snede tussen $ \rm{A} $ en $ \rm{S} $
 > Heb je ook de dwarskracht berekend op de andere punten? Is de schuifspanning maximaal waar de dwarskracht maximaal is?
 [x] Op een positieve snede net links van $ \rm{B} $
-[x] Op een negatieve snede net rechts van $ \rm{B} $
+[x] Op een negatieve snede net links van $ \rm{B} $
 [ ] Op een positieve snede net rechts van $ \rm{B} $
 > Heb je ook de dwarskracht berekend op de andere punten? Is de schuifspanning maximaal waar de dwarskracht maximaal is?
-[ ] Op een negatieve snede net links van $ \rm{B} $
+[ ] Op een negatieve snede net rechts van $ \rm{B} $
 > Heb je ook de dwarskracht berekend op de andere punten? Is de schuifspanning maximaal waar de dwarskracht maximaal is?
 ---
 

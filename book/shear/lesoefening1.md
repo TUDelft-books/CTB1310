@@ -2,21 +2,223 @@
 
 Gegeven is de volgende constructie en doorsnede:
 
-```{figure} ./lesoefening1_data/voorbeeld.svg
-:class: sticky-margin
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+:::::{grid-center}
+
+::::{grid-item}
+:columns: auto
+
+```{figure} ./lesoefening1_data/voorbeeld_1.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2```
+:figclass: sticky-margin
 ```
+::::
+
+::::{grid-item}
+:columns: auto
+
+```{figure-start} ./lesoefening1_data/voorbeeld_2.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+:figclass: sticky-margin
+```
+Negatieve doorsnede bij $\rm{C}$
+```{figure-end}
+```
+::::
+:::::
 
 :::::{exercise}
 
 Gegeven zijn een aantal mogelijke punten waarop de schuifspanning kan worden bepaald:
 
-```{figure} ./lesoefening1_data/punten.svg
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_1.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
 ```
 
-```{h5p} https://tudelft.h5p.com/content/1292775862047125807/embed
+---
+[x] Ja
+[ ] Alleen de richting is te bepalen
+[ ] Nee, want $h$ is niet veel groter dan $b$
+> De hoogte van dit deel is dan wel niet groter dan de breedte, maar omdat dit punt op de rand ligt is de schuifspanning hier sowieso $0$.
+[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_2.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
 ```
+
+---
+[ ] Ja
+[ ] Alleen de richting is te bepalen
+[x] Nee, want $h$ is niet veel groter dan $b$
+[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_3.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[ ] Ja
+[ ] Alleen de richting is te bepalen
+[x] Nee, want $h$ is niet veel groter dan $b$
+[x] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_4.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[ ] Ja
+[x] Alleen de richting is te bepalen
+[ ] Nee, want $h$ is niet veel groter dan $b$
+[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_5.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[ ] Ja
+[ ] Alleen de richting is te bepalen
+[x] Nee, want $h$ is niet veel groter dan $b$
+[x] Nee, want er is een plotselinge overgang in breedte
+[x] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_6.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[ ] Ja
+[ ] Alleen de richting is te bepalen
+[ ] Nee, want $h$ is niet veel groter dan $b$
+[x] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_7.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[x] Ja
+[ ] Alleen de richting is te bepalen
+[ ] Nee, want $h$ is niet veel groter dan $b$
+[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_8.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[x] Ja
+[ ] Alleen de richting is te bepalen
+[ ] Nee, want $h$ is niet veel groter dan $b$
+[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
+
+::::{question-multiple-choice-inline}
+:variant: single-select
+:columns: 1
+
+Kan je de schuifspanning in het volgende punt bepalen?
+
+```{figure} ./lesoefening1_data/punten_9.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
+```
+
+---
+[x] Ja
+[ ] Alleen de richting is te bepalen
+[ ] Nee, want $h$ is niet veel groter dan $b$
+[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
+
+---
+
+::::
 
 :::::
 
@@ -94,7 +296,7 @@ Om de gemiddelde schuifspanning voor een negatieve snede in $\rm{C}$ te kunnen b
 ```
 
 $$
-\sum F_{\rm{v}} = 0 \to V_{\rm{C}} = 600 \, \rm{kN} \negativeshear
+\sum F_{\rm{v}} = 0 \to V_{\rm{C}} = 600 \, \rm{kN} \, \left(\negativeshear\right)
 $$
 
 Vervolgens gaan we het statisch moment van het afschuivende deel bepalen:

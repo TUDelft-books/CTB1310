@@ -217,7 +217,7 @@ MAP[17.5;0.5]
 MAP[-4.93;0.5]
 ^^^
 ?
-$ V_{\rm{D}}^{\rm{DB}} \approx $ {gap} $ \, \rm{kN} \positiveshear $
+$ V_{\rm{D}}^{\rm{DB}} \approx $ {gap} $ \, \rm{kN} \, \left(\positiveshear\right) $
 
 $ \left| S_{\bar{\rm{z}}}^{\left(\rm{a}\right)} \right| \approx $ {gap} $ \, \rm{dm}^3 $
 

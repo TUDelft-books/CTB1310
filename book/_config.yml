@@ -75,8 +75,8 @@ sphinx:                                              # Options passed on to the 
     katex_inherit_font: true
     katex_options:
       macros:
-        "\\positiveshear": "\\left(\\overline{\\phantom{I}}|{\\underline{\\phantom{I}}}\\right)"
-        "\\negativeshear": "\\left({\\underline{\\phantom{I}}}|\\overline{\\phantom{I}}\\right)"
+        "\\positiveshear": "\\overline{\\phantom{I}}|{\\underline{\\phantom{I}}}"
+        "\\negativeshear": "{\\underline{\\phantom{I}}}|\\overline{\\phantom{I}}"
     tippy_enable_mathjax: false
     named_colors_custom_colors: {'attributiongrey':[150,150,150]} # Custom colour for the attribution admonitions
     sphinx_codex_name: "Voorbeeld"
@@ -136,9 +136,10 @@ sphinx:                                              # Options passed on to the 
         options:
           nonumber: true
       assumption:
-        base: "prf:assumption"
+        base: admonition
+        argument: Aanname
         options:
-          nonumber: true
+          class: assumption
       grid-center:
         base: grid
         options:

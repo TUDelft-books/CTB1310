@@ -59,6 +59,7 @@ Voordat we de schuifspanningen kunnen bepalen, moeten we eerst beseffen dat schu
 Voor normaalspanningen is er een formule afgeleid op basis van het verband tussen de normaalspanningen en de vervormingen door rek van individuele vezels. Anders dan voor de normaalspanningen gaan we voor de schuifspanningen **niet kijken** naar het verband tussen schuifspanningen en de vervormingen door afschuiving. Daarmee volgt onze eerste aanname:
 
 ::::::{assumption}
+:name: negeer-afschuiving
 
 We gaan de afschuifvervorming  negeren, en baseren ons enkel op de vervormingen door extensie. De schuifspanningen en afschuifvervorming zijn dus niet één-op-één gerelateerd in ons model, waar dat bij normaalspanningen wel het geval was.
 
@@ -119,7 +120,10 @@ De schuifspanningen zijn beschreven met index-notatie, waarbij de eerste index d
 De schuif- en normaalspanningen zijn los van elkaar getekend, maar treden gelijktijdig op. Dit geldt ook voor de andere figuren op deze pagina.
 ```
 
+:::{assumption}
+:name: aannames-normaalspanningen
 De normaalspanningen zijn al eerder afgeleid. In dat model hebben we een aantal aannames gedaan over de rekverdeling en de constitutieve vergelijking die hier nog steeds geldig zijn. Ga terug naar die lessen om deze te herhalen als je ze niet meer weet.
+:::
 
 Nu stellen we een vrijlichaamsschema op met spanningen voor een deel van de dwarsdoorsnede, het zogenaamde afschuivende deel. Hiervoor maken we een langssnede (in de lengterichting $x$) en bekijken we het bovenste afgeschoven gedeelte. $A^{\rm{a}}$ is het dwarsoppervlakte van de linker- en rechterkant van het afgeschoven deel, $A^{\parallel}$ is het langsoppervlakte van onderkant van het afgeschoven deel.
 
@@ -155,6 +159,7 @@ De spanningen op dit afschuivende deel kunnen ook worden aangegeven in het vrijl
 
 :::::::::
 
+(krachtenevenwicht-langrichting)=
 :::::::::{step} Gebruik krachtenevenwicht om de schuifspanningsformule af te leiden in langsrichting.
 
 Door het evenwicht in de langsrichting op te stellen, kunnen we de gemiddelde schuifspanning bepalen op het afschuivende oppervlakte:
@@ -177,6 +182,7 @@ Met:
 ::::::
 
 :::{note}
+:name: definitie-spanning
 De formule wordt ook wel eens gepresenteerd zonder $b$: $s = -\cfrac{V_{z} \, S_{z}^{\rm{a}} }{I_{zz}}$. $s$ is dan de schuifstroom per eenheid van lengte.
 :::
 
@@ -210,20 +216,16 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
 
 - In de afleiding zijn alleen krachten bekeken die werken in de $z$-richting of zorgen voor buiging in de $z$-richting.
 
-    ::::::::{prf:assumption-start}
-    :nonumber: true
-    ::::::::
+    ::::::::{assumption}
     De krachten in de $y$-richting worden buiten beschouwing gelaten. Als er ook nog krachten in de y-richting zouden werken zouden er ook schuifspanningen in de $y$-richting optreden, waarvoor een gelijkwaardige afleiding kan worden gedaan.
-    :::::::{prf:assumption-end}
     ::::::::
 
 - In de afleiding is $\sigma_{zx} \left( x,y\right)$ vervangen door $\sigma_{zx,\rm{gem}}$, dit is een aanname die niet altijd geldig is:
 
-    ::::::::{prf:assumption-start}
-    :nonumber: true
-    ::::::::
+    ::::::::{assumption}
+    :name: hggb
 
-    Voor afschuivende vlakken blijkt deze gemiddelde schuifspanning terecht als de breedte van het deel van de doorsnede waar de schuifspanningen worden bepaald veel kleiner is dan de hoogte deze doorsnede.
+    Voor afschuivende vlakken blijkt deze gemiddelde schuifspanning terecht als de breedte van het deel van de doorsnede waar de schuifspanningen worden bepaald veel kleiner is dan de hoogte van deze doorsnede.
 
     :::::::{grid-center} 1 1 2 2
     :gutter: 1
@@ -268,12 +270,12 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
 
     :::::::
 
-    ::::::::{prf:assumption-end}
     ::::::::
 
 - Daarnaast zijn in de afleiding een aantal termen weggevallen en vereenvoudigd waarbij er aangenomen is dat de doorsnede aan de linker- en rechterzijde gelijk zijn (en dus ook dezelfde doorsnedegrootheden $I_{zz}$ en $A^{\rm{a}}$): er is een aanname gedaan van een prismatische balk.
 
     ::::::{assumption}
+    :name: prismatisch
 
     De doorsnede moet zijn prismatisch zijn. Hieronder is een voorbeeld getoond van een wel- en niet-prismatische balk (hier met afwijkende $I_{zz}$ en $A^{\rm{a}}$ in de linker en rechter doorsnede). Voor de tweede doorsnede is de schuifspanningsformule niet geldig.
 
@@ -304,6 +306,7 @@ Merk op dat de richtingen van de normaalspanningen op basis zijn van de symbolis
 - Tot slot moet het afschuivend vlak zo worden gekozen dat deze loodrecht is op de randen van de doorsnede.
 
     ::::::{assumption}
+    :name: loodrecht
 
     Alleen als het afschuivend vlak loodrecht staat op de randen van de doorsnede is de schuifspanning uniform over het afschuivend vlak en dus gelijk aan de gemiddelde schuifspanning. Zonder deze aanname is de schuifspanning niet uniform over het afschuivend vlak en is de schuifspanningsformule dus niet geldig.
 
@@ -367,6 +370,7 @@ $$
 \end{align*}
 $$
 
+(spanningen-gelijk)=
 Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gelijk van grootte en wijzen naar elkaar toe of van elkaar af. De spanningen in de doorsnederichting kunnen we nu dus ook bepalen, Ze zijn immers gelijk aan de schuifspanningen in de langsrichting.
 
 :::::::::
@@ -486,6 +490,7 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
 Nu we het model vastgesteld hebben, kunnen we de volgende aanpak beschrijven voor het bepalen van het schuifspanningsverloop in een doorsnede:
 
 ::::::{stappenplan}
+:name: stappenplan_schuifspanningen
 
 1. Bereken de dwarskracht: Bereken de snedekracht $V_z$ in de doorsnede.
 2. Bepaal de schuifspanning op een aantal karakteristieke afschuivende delen: Neem een aantal karakteristieke afschuivende delen waarin de schuifspanningen constant zijn en bepaal de schuifspanningen op deze delen. Het afschuivende deel door het normaalkrachtencentrum geeft de maximale schuifspanning en er zijn geen schuifspanningen op vrije oppervlaktes. De schuifspanningen kunnen berekend worden met $ \left| \tau_{\rm{gem}} \right|  = \cfrac{ \left| V_{z} \, S_{z}^{\rm{a}} \right|}{b  \, I_{zz}}$. Hierin is:
