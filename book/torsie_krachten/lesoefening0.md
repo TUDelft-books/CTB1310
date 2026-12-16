@@ -27,15 +27,13 @@ number:
 
 Waarvan je de rest van de wringende momentenlijn gaat bepalen.
 
-:::::{exercise}
-
-::::{question-short-answer}
+:::::{question-short-answer}
 :showanswer:
 
 Bepaal de wringende momentenlijn.
 ---
-MAP[-40; 0.005]
-MAP[2; 0.005]
+M[-40]
+M[2]
 ^^^
 ?
 $  M_{\rm{t}} \left(\rm{BC}\right) = $ {gap} $ \, \rm{kNm} $
