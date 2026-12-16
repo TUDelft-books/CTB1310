@@ -148,7 +148,7 @@ $$
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/torsion_stress
 ```
 
-Nu kunnen we de traagheidsmomenten berekenen. Het traagheidsmoment van deze doorsnede wordt gegeven door:
+Nu kunnen we de traagheidsmomenten berekenen. Het traagheidsmoment van deze doorsnede (met verwaarlozing van het eigen traagheidsmoment van de bovenflens) wordt gegeven door:
 
 $$
 \begin{align*}
