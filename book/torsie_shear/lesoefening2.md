@@ -63,18 +63,12 @@ Bepaal de relevante snedekrachten
 ::::{uitwerkingen}
 
 De dwarskracht is afkomstig van de lineare q-last, deze is:
-$$
-\begin(align*)
-V = 0.5 \cdot 9 \cdot 1 = 4.5 \rm{kN}
-\end{align*}
-$$
+
+$V = 0.5 \cdot 9 \cdot 1 = 4.5 \rm{kN}$
 
 Voor het torsie moment kijken we naar het linear verdeelde moment, deze is:
-$$
-\begin{align*}
-M_t = 0.5 \cdot 7 \cdot 4.5 = 16.75 \rm{kNm}
-\end{align*}
-$$
+
+$M_t = 0.5 \cdot 7 \cdot 4.5 = 16.75 \rm{kNm}$
 
 ::::
 
@@ -94,11 +88,8 @@ Bepaal de doorsnedegrootheden
 Doordat de doorsnede symmetrisch is in het x, z vlak ligt het dwarskrachtencentrum op deze as. Dus $\bar{y} = 0$.
 
 Voor $\bar{z}$ t.o.v. de bovenzijde komen we op het volgende uit:
-$$
-\begin{align*}
-\bar{z} = \frac{(420 \cdot 11) \cdot 0 + 2 \cdot (200 \cdot 11) \cdot 100}{420 \cdot 11 + 2 \cdot (200 \cdot 11)} = \frac{2000}{41} = 48.78 \rm{mm}
-\end{align*}
-$$
+
+$\bar{z} = \frac{(420 \cdot 11) \cdot 0 + 2 \cdot (200 \cdot 11) \cdot 100}{420 \cdot 11 + 2 \cdot (200 \cdot 11)} = \frac{2000}{41} = 48.78 \rm{mm}$
 
 :::::
 
