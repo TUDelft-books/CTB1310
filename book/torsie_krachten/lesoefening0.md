@@ -35,9 +35,9 @@ MAP[-40; 0.005]
 MAP[2; 0.005]
 ^^^
 ?
-$ M_{\rm{t}}_(BC) = $ {gap} $ \, \rm{kNm} $
+$  M_{\rm{t}} \left(\rm{BC}\right) = $ {gap} $ \, \rm{kNm} $
 
-$ M_{\rm{t}}_(AB) = $ {gap} $ \, \rm{kNm} $
+$  M_{\rm{t}} \left(\rm{AB}\right) = $ {gap} $ \, \rm{kNm} $
 
 ---
 
