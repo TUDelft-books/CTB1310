@@ -2,33 +2,11 @@
 
 Gegeven is de volgende doorsnede:
 
-```{figure} ./lesoefening2_data/voorbeeld.svg
+```{figure-start} ./lesoefening2_data/voorbeeld.svg
 :class: sticky-margin
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_3
 ```
-
-Verder is gegeven dat voor een segment van een ring geldt:
-
-```{figure-start} ./lesoefening2_data/Centroid_of_an_annular_sector.svg.png
-:name: cirkelsegment
-:source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Centroid_of_an_annular_sector.svg)
-:author: DuckRabbitDuckRabbit
-:license: CC-BY-SA
-:copyright: © DuckRabbitDuckRabbit 2020
-:date: 2020-12-13
-:placement: caption
-:width: 30%
-
-Zwaartepunt $\bar{x}$ van een ringsegment met binnenste straal $r_1$, buitenste straal $r_2$ en totale hoek $2\alpha$.
-```
-
-$$
-\begin{align*}
-A &= \alpha \left( r_2^2 - r_1^2 \right) \\
-\bar{x} &= \cfrac{2 \sin \left( \alpha \right)}{ 3 \alpha} \cfrac{r_2^3 - r_1^3}{r_2^2 - r_1^2}
-\end{align*}
-$$
-
+Met daarop een dwarskracht van $2025 \pi \, \rm{kN}$ naar beneden.
 ```{figure-end}
 ```
 
@@ -218,19 +196,28 @@ $$
 
 % solution_end
 
+Gegeven is dat voor een segment van een ring geldt:
+
+```{figure-start} ./lesoefening2_data/Centroid_of_an_annular_sector.svg.png
+:name: cirkelsegment
+:source: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Centroid_of_an_annular_sector.svg)
+:author: DuckRabbitDuckRabbit
+:license: CC-BY-SA
+:copyright: © DuckRabbitDuckRabbit 2020
+:date: 2020-12-13
+:placement: caption
+:width: 300px
+:figclass: sticky-margin
+```
+
+Zwaartepunt $\bar{x}$ : $\bar{x} = \cfrac{2 \sin \left( \alpha \right)}{ 3 \alpha} \cfrac{r_2^3 - r_1^3}{r_2^2 - r_1^2}$
+
+```{figure-end}
+```
+
 :::::{exercise}
 
 Stel je wilt de formule getoond in {numref}`cirkelsegment` zelf afleiden in het $y,z$-assenstelsel van de doorsnede.
-
-::::{hint}
-
-Voorbeeld van een hoek van $-\cfrac{\pi}{4}$.
-
-```{figure} ./lesoefening2_data/voorbeeld_hoek.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_3
-```
-
-::::
 
 <!-- Converted from https://tudelft.h5p.com/content/1292808037756808497/embed; review before publishing. -->
 ```{question-multiple-choice-inline}
@@ -263,12 +250,23 @@ Welke van de volgende formules is/zijn correct voor de locatie van het zwaartepu
 ---
 ```
 
-```{question-multiple-choice-inline}
+`````{question-multiple-choice-inline}
 :variant: single-select
 :columns: 1 2 2 2
 
 
 Welke van de volgende formules is/zijn correct voor de locatie van het zwaartepunt van dat afschuivende gedeelte?
+
+::::{hint}
+:class: dropdown
+
+Voorbeeld van een hoek van $-\cfrac{\pi}{4}$.
+
+```{figure} ./lesoefening2_data/voorbeeld_hoek.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_3
+```
+
+::::
 
 ---
 [ ] $\bar z^{\rm{a}} = \cfrac{\int\limits_{\frac{\pi}{2} - \alpha}^{\frac{\pi}{2} + \alpha}\int\limits_{r_1}^{r_2} z dr d \varphi}{A^{\rm{a}}}$
@@ -281,7 +279,7 @@ Daarnaast zijn we geïnteresseerd in een symmetrisch ringsegment rondom de $z$-a
 [ ] $\bar z^{\rm{a}} = \cfrac{\int\limits_{- \alpha}^{+ \alpha}\int\limits_{r_1}^{r_2} z r dr d \varphi}{\int\limits_A dA^{\rm{a}}}$
 > We zijn geïnteresseerd in een symmetrisch ringsegment rondom de $z$-as, dus dat is rondom $90^{\rm{o}}$ / $\cfrac{\pi}{2}$.
 ---
-```
+`````
 
 ```{question-multiple-choice-inline}
 :variant: single-select

@@ -263,7 +263,7 @@ $$
 \begin{align*}
 z_{\rm{NC}} &= \cfrac{A_{1} \cdot z_{1} + A_{2} \cdot z_{2} + 2 \cdot A_{3} \cdot z_{3} }{A} \\
 &= \cfrac{300 \cdot 100 \cdot 50 + 150 \cdot 300 \cdot 250 + 2 \cdot \cfrac{1}{2} \cdot 75 \cdot 50 \cdot \left( 100 + \cfrac{1}{3} \cdot 50 \right)}{78750} \\
-&= 167 \, \rm{mm}
+&\approx 167 \, \rm{mm}
 \end{align*}
 $$
 
@@ -273,7 +273,7 @@ $$
 \begin{align*}
 I_{zz} &= \cfrac{1}{12} \cdot b_{1} \cdot h_{1}^3 + A_{1} \cdot d_{1}^2 + \cfrac{1}{12} \cdot b_{2} \cdot h_{2}^3 + A_{2} \cdot d_{2}^2 + 2 \cdot \left(\cfrac{1}{36} \cdot b_{3} \cdot h_{3}^3 + A_{3} \cdot d_{3}^2 \right) \\
 &= \cfrac{1}{12} \cdot 300 \cdot 100^3 + 300 \cdot 100 \cdot \left(167-50\right)^2 + \cfrac{1}{12} \cdot 150 \cdot 300^3 + 150 \cdot 300 \cdot \left(250-167\right)^2 + 2 \cdot \left( \cfrac{1}{36} \cdot 75 \cdot 50^3 + \cfrac{1}{2} \cdot 75 \cdot 50 \cdot \left(167 - \left(100 + \cfrac{1}{3} \cdot 50 \right)\right)^2 \right)\\
-&= 10.93 \, \rm{dm^4}
+&\approx 10.93 \, \rm{dm^4}
 \end{align*}
 $$
 
@@ -289,11 +289,11 @@ Bepaal de gemiddelde schuifspanning op het horizontale afschuifvlak op $\bar{z} 
 
 ---
 MRP[3.56;0.025]
-MAP[13;0.5]
+MAP[-13;0.5]
 ^^^
 ?
-- $\left| S^{\rm{a}}_z \right| \approx$ {gap} $\rm{dm}^3$ (rond af op 2 decimalen)
-- $\tau \approx$ {gap} $\rm{MPa}$ (rond af op gehele getallen, ga uit van een positief getal voor een schuifspanning omhoog)
+- $\left| S^{\rm{a}}_z \right| \approx$ {gap} $\rm{dm}^3$
+- $\tau \approx$ {gap} $\rm{MPa}$ (↑)
 ---
 ```
 
