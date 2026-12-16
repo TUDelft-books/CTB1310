@@ -28,7 +28,6 @@ number:
 Waarvan je de rest van de wringende momentenlijn gaat bepalen.
 
 :::::{question-short-answer}
-:showanswer:
 
 Bepaal de wringende momentenlijn.
 ---
