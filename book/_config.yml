@@ -242,6 +242,7 @@ sphinx:                                              # Options passed on to the 
             incorrect: ["Je hebt geen enkel invulveld correct ingevuld."]
             mixed: ["Je hebt sommige invulvelden correct ingevuld, maar ook sommige incorrect."]
             show-answer: ["De correcte antwoorden zijn hierboven weergegeven."]
+    reader_analytics_endpoint: https://book-analytics.t-r-vanwoudenberg.workers.dev
   extra_extensions:                                  # Gives you a starter package of extensions to use in your book
     - teachbooks_favourites
     - sphinx_apa_references
