@@ -37,15 +37,6 @@ MAP[400;0.5]
 ```
 
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
 :::::{exercise}
 
@@ -149,15 +140,6 @@ Welke van de opties kan/kunnen goed zijn?
 
 :::::
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
 <!-- Converted from https://tudelft.h5p.com/content/1292802735884992227/embed; review before publishing. -->
 ```{question-multiple-choice}
@@ -174,15 +156,6 @@ Als we de schuifspanning willen berekenen, in welke richting(en) moeten we dat d
 ---
 ```
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
 <!-- Converted from https://tudelft.h5p.com/content/1292802740309219657/embed; review before publishing. -->
 ````{question-short-answer-inline}
@@ -211,15 +184,6 @@ MAP[8;0.5]
 ---
 ````
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
 <!-- Converted from https://tudelft.h5p.com/content/1292802743028408557/embed; review before publishing. -->
 ```{question-short-answer-inline}
@@ -238,15 +202,6 @@ M[100]
 ---
 ```
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
 <!-- Converted from https://tudelft.h5p.com/content/1292802744785292597/embed; review before publishing. -->
 ```{question-short-answer-inline}
@@ -265,12 +220,3 @@ M[200]
 ---
 ```
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end

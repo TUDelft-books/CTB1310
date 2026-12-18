@@ -58,15 +58,6 @@ Wat weet je over de plek van het dwarskrachtencentrum?
 ---
 ```
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
 <!-- Converted from https://tudelft.h5p.com/content/1292807667750446727/embed; review before publishing. -->
 ```{question-short-answer}
@@ -92,15 +83,6 @@ M[16]
 ---
 ```
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
 <!-- Converted from https://tudelft.h5p.com/content/1292807670101120227/embed; review before publishing. -->
 ```{question-multiple-choice}
@@ -117,15 +99,6 @@ Voor de getekende positieve doorsnede, wat wordt de richting van de schuifspanni
 ---
 ```
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
 <!-- Converted from https://tudelft.h5p.com/content/1292807673357356277/embed; review before publishing. -->
 ```{question-short-answer}
@@ -145,15 +118,6 @@ MAP[38;0.5]
 ```
 
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
 
 <!-- Converted from https://tudelft.h5p.com/content/1292807678204941267/embed; review before publishing. -->
@@ -174,12 +138,3 @@ MAP[38;0.5]
 ```
 
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
