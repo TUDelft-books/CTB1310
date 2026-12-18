@@ -1,14 +1,73 @@
 # Instructie
 
-De vorige keer hebben we gekeken naar [schuifspanningen in rechthoekige doorsnedes](../shear_rect/instructie.md). In deze instructie breiden we dat uit naar schuifspanningen in algemene dikwandige doorsnedes. Voor niet-rechthoekige dikwandige doorsnede kunnen we hetzelfde model en [stappenplan](stappenplan_schuifspanningen) gebruiken, echter komen daar een aantal beperkingen bij en moeten we ook rekening houden met schuifspanningen in andere richtingen dan enkel in de $x$- en $z$-richting. De beperkingen worden eerst behandeld, waarna de schuifspanningen in andere richtingen worden besproken en tot slot hoe op basis van symmetrie een deel van de schuifspanningen kunnen worden bepaald.
+De vorige keer hebben we gekeken naar [schuifspanningen in rechthoekige doorsnedes](../shear_rect/instructie.md). In deze instructie breiden we dat uit naar schuifspanningen in algemene dikwandige doorsnedes. Voor niet-rechthoekige dikwandige doorsnede kunnen we hetzelfde model en [stappenplan](stappenplan_schuifspanningen) gebruiken, echter komen daar een aantal beperkingen bij en moeten we ook rekening houden met schuifspanningen in andere richtingen dan enkel in de $x$- en $z$-richting.
 
 :::{note}
 In deze instructie gaan we telkens uit van een belasting in de $z$-richting.
 :::
 
-## Beperkingen van het model
+Het maken van een afschuivend deel werkt net zo goed op niet-rechthoekige dikwandige doorsnede:
 
-Onze schuifspanningsmodel is gebaseerd op een aantal aannames om van snedekrachten naar spanningen te komen. Een meer geavanceerde manier om spanningen in constructies te bepalen is met (complexe) elasticiteitstheorie. Vaak wordt die theorie opgelost met computersimulaties, waarmee spanningen op elk punt in de doorsnede kunnen worden bepaald. Met behulp van deze simulaties zijn de beperkingen van ons model onderzocht.
+```{figure} ./instructie_data/snedes.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+:name: snedes
+```
+
+De schuifspanning die dan wordt berekend zijn nog steeds op de snedevlakken, maar in andere richtingen dan voorheen:
+
+```{figure} ./instructie_data/spanningen.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+```
+
+Voordat we naar de aannames en implicaties kijken, is het handig om eerst het begrip van symmetrie te behandelen.
+
+## Symmetrie
+
+Los van het schuifspanningsmodel, kunnen we vanwege symmetrie op sommige delen van de doorsnede direct de richting bepalen. Op de symmetrieas van een doorsnede moet de schuifspanning namelijk altijd in de richting van de symmetrieas lopen of gelijk zijn aan 0, anders is er geen symmetrisch schuifspanningsverloop mogelijk. Dus voor een doorsnede die belast wordt met een dwarskracht in de $z$-richting, is er symmetrie over de $z$-as en kan de richting en/of waarde op de $z$-as direct worden bepaald.
+
+:::::{grid-center}
+
+::::{grid-item}
+:columns: auto
+
+```{figure} ./instructie_data/werklijn_bekend_1.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+```
+::::
+
+::::{grid-item}
+:columns: auto
+
+```{figure} ./instructie_data/werklijn_bekend_2.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+```
+::::
+:::::
+
+Daarnaast moet het schuifspanningsprofiel symmetrisch zijn over de symmetrieas. Dus voor een doorsnede die belast wordt met een dwarskracht in de $z$-richting, moeten de schuifspanningen symmetrisch zijn over de $z$-as.
+
+:::::{grid-center}
+
+::::{grid-item-card} Symmetrisch schuifspanningsprofiel
+:columns: auto
+
+```{figure} ./instructie_data/spiegel_1.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+```
+::::
+
+::::{grid-item-card} Asymmetrisch schuifspanningsprofiel
+:columns: auto
+
+```{figure} ./instructie_data/spiegel_2.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+```
+::::
+:::::
+
+## Beperkingen voor niet-rechthoekige dikwandige doorsneden
+
+De eerder besproken aannames en beperkingen bij rechthoekige doorsnedes zijn nog steeds geldig. Maar moeten wel anders geïnterpreteerd worden. Om deze aannames te toetsen is een meer geavanceerde manier mogelijk om spanningen in constructies te bepalen is met (complexe) elasticiteitstheorie. Vaak wordt die theorie opgelost met computersimulaties, waarmee spanningen op elk punt in de doorsnede kunnen worden bepaald.
 
 Hieronder is een voorbeeld van simulatie getoond op basis van elasticiteitstheorie op doorsnedeniveau. De vectoren geven de richting aan van de schuifspanningen en de kleur en grootte de absolute waarde (donkerblauw lage waarde, donkerrood hoge waarde).
 
@@ -47,7 +106,7 @@ Hieronder is een voorbeeld van simulatie getoond op basis van elasticiteitstheor
 ````{figure-end}
 ````
 
-De beperkingen van ons model voor niet-rechthoekige dikwandige doorsneden zijn de volgende:
+De beperkingen die we anders moeten interpreteren zijn de volgende:
 
 -   De eerdere aanname waarmee ons model alleen geldig is als de schuifspanningen evenredig verdeeld zijn over het afschuifvlak is voor niet-rechthoekige doorsnedes ook van belang vanwege de variatie in afschuivende delen.
 
@@ -55,74 +114,94 @@ De beperkingen van ons model voor niet-rechthoekige dikwandige doorsneden zijn d
 
     Voor elk afschuivend deel geldt dat het model alleen geldig is als de breedte van de het afschuivend deel veel kleiner is dan de hoogte van de afschuivend deel. Voor niet-rechthoekige doorsneden, die verschillende delen kunnen hebben met verschillende breedte-hoogte verhoudingen, kan deze aanname dus ook zorgen voor een ongeldig model voor een **deel** van de doorsnede. 
 
-    In onderstaande doorsnede is het schuifspanningsmodel alleen geldig in het lijf.
+    :::::{grid-center} 1 2 2 2
 
-    ```{figure} ./instructie_data/samengesteld.svg
+    ::::{grid-item-card} $h \cancel{ \gg} b$
+
+    ```{figure} ./instructie_data/samengesteld_1.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    :name: samengesteld_1
+    ```
+
+    ::::
+
+    ::::{grid-item-card} $h \gg b$
+
+    ```{figure} ./instructie_data/samengesteld_2.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
     ```
+
+    ::::
+    :::::
+
+-   Voor deze delen moeten we het begrip van hoogte en breedte beter definiëren.
+
+    ::::::{assumption}
+    In de aanname dat $h \gg b$, geldt dat $b$ de breedte is langs het afschuifvlak en $h$ de hoogte loodrecht op het afschuifvlak.
+
+    :::::{grid-center} 1 2 2 2
+
+    ::::{grid-item-card} $h \cancel{ \gg} b$
+
+    :::{fetch} {ref}`samengesteld_1`
+    :::
+
+    ::::
+
+    ::::{grid-item-card} $h \gg b$
+
+    ```{figure} ./instructie_data/hb.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+
+    ::::
+    :::::
+
+    ::::::
+
+-   En voor gekromde constructiedelen moeten we deze hoogte en breedte ook opnieuw definiëren:
+
+    ::::::{assumption}
+    In plaats van $h \gg b$ geldt voor gekromde delen van de constructie dat $R \gg b$ moet gelden, met $R$ de straal van kromming van het gekromde deel.
+
+    :::::{grid-center} 1 2 2 2
+
+    ::::{grid-item-card} $R \cancel{ \gg} b$
+
+    ```{figure} ./instructie_data/rondingen_1.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+
+    ::::
+
+    ::::{grid-item-card} $R \gg b$
+
+    ```{figure} ./instructie_data/rondingen_2.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+
+    ::::
+    :::::
+
+    ::::::
 
 -   De overgangen van verschillende delen van een doorsnede zijn echter ook problematisch. Uit elasticiteitstheorie blijkt namelijk dat bij overgangen in breedte de schuifspanningen niet meer evenredig verdeeld.
 
     ::::::{assumption}
-    Het schuifspanningsmodel is daarom niet geldig in de buurt van plotselinge overgangen in breedte van de doorsnede:
+    Het schuifspanningsmodel is daarom niet geldig in de buurt van (plotselinge) overgangen in breedte van de doorsnede:
 
-    ::::{grid-center}
-    :::{grid-item}
-    :columns: auto
-    ```{figure} ./instructie_data/bsprong_1.svg
+    ```{figure} ./instructie_data/bsprong.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
     ```
-    :::
-    :::{grid-item}
-    :columns: auto
-    ```{figure} ./instructie_data/bsprong_2.svg
-    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-    ```
-    ::::
 
     ::::::
 
-## Schuifspanningen in andere richtingen
+## Implicaties voor niet-rechthoekige dikwandige doorsneden
 
-Tot nu toe hebben we enkel snedes genomen horizontaal in het $y,z$-vlak. Echter kan het schuifspanningsmodel ook in andere richtingen worden toegepast. De schuifspanning die dan wordt berekend is de schuifspanning loodrecht op het snedevlak en evenwijdig aan de rand. De eerder besproken aannames en beperkingen blijven daarbij geldig:
+Naast de beperkingen, gelden er een aantal implicaties:
 
-```{figure} ./instructie_data/nonz_2.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-```
-
-Voor degelijke snedes is er één aanname die net iets anders vorm krijgt, specifiek in het geval van ronde delen van de doorsnede:
-
-::::::{assumption}
-In plaats van $h \gg b$ geldt voor gekromde delen van de constructie dat $R \gg b$ moet gelden, met $R$ de straal van kromming van het gekromde deel.
-
-In onderstaande figuur is links de kromming te sterk om een evenredige schuifspanningsverdeling te garanderen, terwijl dat rechts wel het geval is.
-
-:::::{grid-center}
-
-::::{grid-item-card} $R \cancel{ \gg} b$
-:columns: 12 12 6 6
-
-```{figure} ./instructie_data/rondingen_1.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-```
-
-::::
-
-::::{grid-item-card} $R \gg b$
-:columns: 12 12 6 6
-
-```{figure} ./instructie_data/rondingen_2.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-```
-
-::::
-:::::
-
-::::::
-
-Daarnaast gelden een aantal implicaties:
-
--   Voor verticale afschuifvlakken (in horizontale doorsnededelen) geldt dat de schuifspanningen linear verlopen in de horizontale richting van het constructiedeel:
+(richtingen)=
+-   Waar voor een rechthoekige doorsnede een parabolisch verband werd gevonden in de richting van de dwarskracht, vertaalt dat zich voor andere dikwandige constructies in een parabolisch verband over delen die in dezelfde richting lopen als de dwarskracht. In doorsnededelen loodrecht op de richting van de dwarskracht geldt juist dat de schuifspanningen linear verloopt.
 
     :::{figure} ./instructie_data/nonz_1.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
@@ -151,7 +230,91 @@ Daarnaast gelden een aantal implicaties:
 
     ::::::
 
--   In theorie zouden ook niet-vlakke afschuifvlakken kunnen worden genomen, maar dat vereist kennis uit de elasticiteitstheorie om evenredige verdelingen te kunnen garanderen. Daarom beperken we ons tot vlakke afschuifvlakken:
+-   Aangezien de schuifspanningsverdeling niet meer zo simpel is, ligt het maximum van de schuifspanningen niet altijd meer bij het normaalkrachtencentrum. Bij het normaalkrachtencentrum is het statisch moment nog wel het grootst, die lineair schaalt met de grootte schuifspanning. Maar bij een smaller deel van de doorsnede kan de schuifspanningen alsnog groter worden, die invers schaalt met de grootte van de schuifspanning.
+
+    ::::::{grid-center}
+
+    :::::{grid-item-card} Maximum bij normaalkrachtencentrum 
+    :columns: auto
+    ```{figure} ./instructie_data/maximum_NC.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+
+    :::::
+
+    :::::{grid-item-card} Maximum niet bij normaalkrachtencentrum
+    :columns: auto
+    
+
+    ```{figure} ./instructie_data/maximum_niet_NC.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+
+    :::::
+
+    ::::::
+
+-   Soms is het nodig om door meerdere delen van de doorsnede heen te gaan om een afschuivend deel te creëren. Een enkele snede is dan niet genoeg omdat de delen dan nog steeds met elkaar zijn verbonden:
+
+    :::::{grid-center}
+
+    ::::{grid-item-card} Enkele snede niet genoeg
+    :columns: auto
+
+    ```{figure} ./instructie_data/delen_1.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+
+    Dubbele snede is hier vereist:
+
+    ```{figure} ./instructie_data/delen_2.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+    ::::
+
+    ::::{grid-item-card} Enkele snede genoeg
+    :columns: auto
+
+    ```{figure} ./instructie_data/delen_3.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+
+    Aangezien er met één snede twee  
+    afschuivende delen ontstaan.
+    ::::
+
+    :::::
+    
+    Bij een dubbele snede dient deze altijd symmetrisch (ten opzichte van de symmetrische belastingsituatie) te zijn zodat de aanname van $\sigma_{zx} \left(x, y \right) = \sigma_{zx,\rm{gem}}$ blijft gelden.
+
+    :::::{grid-center}
+    
+    ::::{grid-item-card} Correcte symmetrische snede
+    :columns: auto
+
+    ```{figure} ./instructie_data/delen_2.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+    ::::
+
+    ::::{grid-item-card} Verkeerde asymmetrische snede
+    :columns: auto
+
+    ```{figure} ./instructie_data/delen_4.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+    ::::
+
+    :::::
+
+-   Geknikt afschuifvlakken zijn ook toegestaan:
+
+    ```{figure} ./instructie_data/geknikt.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+
+
+-   In theorie zouden ook niet-vlakke afschuifvlakken kunnen worden genomen, maar dat vereist kennis uit de elasticiteitstheorie om evenredige verdelingen te kunnen garanderen:
 
     :::::{grid-center}
 
@@ -172,52 +335,4 @@ Daarnaast gelden een aantal implicaties:
     ::::
     :::::
 
--   Geknikt afschuifvlakken zijn wel toegestaan, zolang elk vlakdeel maar loodrecht op de randen staat en voldoen aan de andere voorwaarden. Als een symmetrische doorsnede symmetrisch wordt doorgesneden, kunnen we uitgaan van een evenredig verdeelde schuifspanning op elk vlakdeel:
-
-    ```{figure} ./instructie_data/geknikt.svg
-    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-    ```
-
-## Symmetrie
-
-Los van het schuifspanningsmodel, kunnen we vanwege symmetrie op sommige delen van de doorsnede direct de richting bepalen. Op de symmetrieas van een doorsnede moet de schuifspanning namelijk altijd in de richting van de symmetrieas lopen of gelijk zijn aan 0, anders is er geen symmetrisch schuifspanningsverloop mogelijk.
-
-:::::{grid-center}
-
-::::{grid-item}
-:columns: auto
-
-```{figure} ./instructie_data/werklijn_bekend_1.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-```
-::::
-
-::::{grid-item}
-:columns: auto
-
-```{figure} ./instructie_data/werklijn_bekend_2.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-```
-::::
-:::::
-
-Daarnaast moet het schuifspanningsprofiel symmetrisch zijn over de symmetrieas:
-
-:::::{grid-center}
-
-::::{grid-item-card} Symmetrisch schuifspanningsprofiel
-:columns: auto
-
-```{figure} ./instructie_data/spiegel_1.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-```
-::::
-
-::::{grid-item-card} Asymmetrisch schuifspanningsprofiel
-:columns: auto
-
-```{figure} ./instructie_data/spiegel_2.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-```
-::::
-:::::
+    Daarom beperken we ons tot vlakke afschuifvlakken en kunnen we het schuifspanningsmodel dus niet op alle doorsnedes toepassen.

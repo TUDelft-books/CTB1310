@@ -421,9 +421,7 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
     ```
 
--   Voor de vorm van het schuifspanningsverloop in de doorsnede is af te leiden dat bij een doorsnede met constante breedte de schuifspanning maximaal is ter hoogte van het normaalkrachtencentrum.
-
-    Daarnaast verloopt deze, specifiek voor rechthoekige delen van doorsnedes, parabolisch.
+-   Het verloop van de schuifspanningen blijkt parabolisch te zijn.
 
     ```{figure} ./instructie_data/parabolisch.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
@@ -442,9 +440,13 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
     \end{align*}
     $$
 
-    Het statisch moment is maximaal ter hoogte van het normaalkrachtencentrum, waar $z=0$. Dus daar is ook de schuifspanning maximaal.
-
     ::::::
+
+-   Uit de vorm van het schuifspanningsverloop is af te leiden dat de schuifspanning maximaal is bij de top van de parabool. Dat is daar waar het statisch moment het grootst is, oftewel bij het normaalkrachtencentrum:
+
+    ```{figure} ./instructie_data/maximum.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
+    ```
 
 -   Tot slot kunnen we de formule simplificeren door het teken direct te relateren aan de richting van de snedekracht. De resultante van de schuifspanning werkt namelijk altijd in de richting van de snedekracht. We kunnen daarmee de formule herschrijven naar: $ \left| \tau_{\rm{gem}} \right|  = \cfrac{\left|  V_{z} \, S_{z}^{\rm{a}}  \right|}{b \, I_{zz}} $.
 
