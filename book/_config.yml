@@ -249,6 +249,7 @@ sphinx:                                              # Options passed on to the 
     - sphinx_reredirects
     - teachbooks_katex
     - sphinx_ub_directives
+    - sphinx_reader_analytics
 
 teachbooks:
   attribution_color: attributiongrey
