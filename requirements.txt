@@ -9,3 +9,4 @@ sphinx-apa-references
 sphinx-reredirects
 sphinx-ub-directives
 git+https://github.com/TeachBooks/TeachBooks-KaTeX
+sphinx-reader-analytics @ git+https://github.com/omarkammouh/sphinx-reader-analytics
