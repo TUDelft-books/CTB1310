@@ -8,7 +8,7 @@ Gegeven is de volgende constructie en doorsnede:
 :columns: auto
 
 ```{figure} ./lesoefening1_data/voorbeeld_1.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2```
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_2
 :figclass: sticky-margin
 ```
 ::::

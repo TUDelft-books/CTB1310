@@ -27,15 +27,9 @@ Positieve doorsnede bij $\rm{A}$
 :::::
 
 ::::::::::{steps}
-:::::::::{step} Bereken de dwarskracht.
+:::::::::{step} Bepaal de vorm van het schuifspanningsprofiel
 
-De dwarskracht in doorsnede $\rm{A}$ is $V_z = 120 \, \rm{kN} \, \positiveshear$.
-
-:::::::::
-
-:::::::::{step} Bepaal de schuifspanning op een aantal karakteristieke afschuivende delen
-
-We kunnen de afschuifvlakken bepalen waar we de schuifspanningen kunnen berekenen. Deze afschuifvlakken moeten loodrecht op de randen worden genomen. Daarnaast mag het afschuifvlak niet genomen worden in de buurt van een overgang in breedte:
+Slechts in een deel van de doorsnede kunnen we de schuifspanningen bepalen. Als we kijken naar welke afschuifvlakken mogelijk zijn moeten rekening houden met dat deze afschuifvlakken moeten loodrecht op de randen worden genomen. Daarnaast mag het afschuifvlak niet genomen worden in de buurt van een overgang in breedte:
 
 :::::{grid-center}
 
@@ -55,12 +49,20 @@ We kunnen de afschuifvlakken bepalen waar we de schuifspanningen kunnen berekene
 ::::
 :::::
 
+Daarmee kunnen we alleen de schuifspanning bepalen in het diagonale gedeelte en is het verloop verder onbekend.
+
+:::::::::
+
+:::::::::{step} Bepaal de schuifspanning op een aantal karakteristieke afschuivende delen
+
+We kunnen beginnen met de dwarskracht in $\rm{A}$: $V_z = 120 \, \rm{kN} \, \left(\positiveshear\right)$.
 
 We kunnen de schuifspanningen dus alleen bepalen in het diagonale gedeelte en dan niet te dicht bij de hoeken. Er wordt gekozen voor een afschuifvlak op een vrij willekeurige hoogte van $\bar{z} = -48 \, \rm{mm}$.
 
 ```{figure} ./instructie_data/snede.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
 ```
+
 
 Nu moeten we eerst de doorsnedegrootheden worden bepaald, beginnend met het oppervlakte $A$.
 
@@ -124,7 +126,7 @@ Het resultaat is dus een evenredig verdeelde schuifspanning op ons schuifvlak. D
 
 :::::::::{step} Leid het teken van de schuifspanningen af aan de hand van de richting van de snedekracht.
 
-We hebben een positieve doorsnede en de het vervormingsteken was $\positiveshear$. Daarmee werkt de dwarskracht dus omhoog, en moet de resultante van de schuifspanning ook omhoog lopen. Vanwege symmetrie moet dat zowel in het linker als rechter gedeelte omhoog lopen. Daarmee is de richting van de schuifspanningen bepaald:
+We hebben een positieve doorsnede en het vervormingsteken was $\positiveshear$. Daarmee werkt de dwarskracht dus omhoog, en moet de resultante van de schuifspanning ook omhoog lopen. Vanwege symmetrie moet dat zowel in het linker als rechter gedeelte omhoog lopen. Daarmee is de richting van de schuifspanningen bepaald:
 
 ```{figure} ./instructie_data/resultaat_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear

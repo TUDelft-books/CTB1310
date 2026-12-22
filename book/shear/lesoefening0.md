@@ -72,6 +72,7 @@ Stel dit stukje balk wordt niet belast in de $z$-richting, maar in de $y$-richti
 ::::{question-multiple-choice-inline}
 :variant: single-select
 :columns: 3
+:label: verloop-spanningen
 
 Het verloop van de spanningen op het $A^{\rm{a}}$-vlak in de richting van $y$ is dan:
 
@@ -98,6 +99,31 @@ Het verloop van de spanningen op het $A^{\parallel}$-vlak in de richting van $z$
 [ ] Parabolisch
 > Voor deze spanning is het de vraag hoe de schuifspanning verloopt in de langsrichting $x$. Hoe is het verloop van de dwarskracht over de lengte van de balk?
 ---
+
+::::
+
+Schets het verloop van de schuifspanningen op het afgeschoven deel in het 3-dimensionale plaatje.
+
+::::{antwoord}
+
+```{figure} ./lesoefening0_data/spanningen_4.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+```
+
+:::{question-multiple-choice-inline}
+:variant: multiple-select
+:columns: 1
+
+Is je tekening correct?
+---
+[x] Geen schuifspanningen in de $z$-richting
+[x] Een parabolisch verloop op de $x$-vlakken in de $y$-richting
+[x] Een constant verloop op het $y$-vlak in de $x$-richting
+[x] Een schuifspanning van $0$ op het vrije uiteinde
+[x] De schuifspanningen wijzen op het snijvalk van de $x$- en $y$-vlakken naar elkaar toe of van elkaar af.
+> In welke richting deze spanning precies wijzen voor deze asymmetrische situatie behandelen we in de volgende les, maar ze moeten in ieder geval naar elkaar toe of van elkaar af wijzen en niet in de $z$-richting.
+---
+:::
 
 ::::
 
@@ -227,17 +253,35 @@ Waar is de schuifspanning maximaal volgens ons schuifspanningsmodel?
 
 ::::
 
-:::{question-no-input-inline}
+Schets het verloop van de schuifspanningen op dit deel van de balk voor de volledige doorsnede in het 3-dimensionale plaatje. Laat daar de spanningen weg daar waar het schuifspanningsmodel niet geldig is.
 
-Schets het verloop van de schuifspanningen op dit deel van de balk in het 3-dimensionale plaatje. Laat daar de spanningen weg daar waar het schuifspanningsmodel niet geldig is. Je hoeft de richting van de schuifspanning niet aan te geven.
----
-=
+::::{antwoord}
+
 ```{figure} ./lesoefening0_data/spanningen_3.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
 ```
----
 
+:::{question-multiple-choice-inline}
+:variant: multiple-select
+:columns: 1
+
+Is je tekening correct?
+---
+[x] Een constante schuifspanning over de breedtes van de delen
+[x] Een lineair verloop in de verticale gedeeltes in een $z$-richting
+> In welke richting deze spanning precies wijzen voor deze asymmetrische situatie behandelen we in de volgende les, maar ze moeten in ieder geval in een $z$-richting wijzen.
+[x] Een parabolisch verloop in het horizontale gedeelte in een $y$-richting
+> In welke richting deze spanning precies wijzen voor deze asymmetrische situatie behandelen we in de volgende les, maar ze moeten in ieder geval in een $y$-richting wijzen.
+[x] Geen schuifspanningen rondom de hoekpunten
+[x] Een schuifspanning van $0$ op de uiteindes van de verticale gedeeltes
+[x] Het maximum van de schuifspanningen halverwege het horizontale gedeelte.
+[x] Grotere spanningen op de rechter doorsnede dan op de linker doorsnede
+---
 :::
+
+::::
+
+
 
 :::::
 

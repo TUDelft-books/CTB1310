@@ -3,7 +3,7 @@
 De vorige keer hebben we gekeken naar [schuifspanningen in rechthoekige doorsnedes](../shear_rect/instructie.md). In deze instructie breiden we dat uit naar schuifspanningen in algemene dikwandige doorsnedes. Voor niet-rechthoekige dikwandige doorsnede kunnen we hetzelfde model en [stappenplan](stappenplan_schuifspanningen) gebruiken, echter komen daar een aantal beperkingen bij en moeten we ook rekening houden met schuifspanningen in andere richtingen dan enkel in de $x$- en $z$-richting.
 
 :::{note}
-In deze instructie gaan we telkens uit van een belasting in de $z$-richting.
+In deze instructie gaan we telkens uit van een dwarskracht in de $z$-richting.
 :::
 
 Het maken van een afschuivend deel werkt net zo goed op niet-rechthoekige dikwandige doorsnede:
@@ -23,47 +23,95 @@ Voordat we naar de aannames en implicaties kijken, is het handig om eerst het be
 
 ## Symmetrie
 
-Los van het schuifspanningsmodel, kunnen we vanwege symmetrie op sommige delen van de doorsnede direct de richting bepalen. Op de symmetrieas van een doorsnede moet de schuifspanning namelijk altijd in de richting van de symmetrieas lopen of gelijk zijn aan 0, anders is er geen symmetrisch schuifspanningsverloop mogelijk. Dus voor een doorsnede die belast wordt met een dwarskracht in de $z$-richting, is er symmetrie over de $z$-as en kan de richting en/of waarde op de $z$-as direct worden bepaald.
+Los van het schuifspanningsmodel, kunnen we vanwege symmetrie op sommige delen van de doorsnede direct de richting bepalen.
 
-:::::{grid-center}
+-   Op de symmetrieas van een doorsnede moet de schuifspanning namelijk altijd in de richting van de symmetrieas lopen of gelijk zijn aan 0, anders is er geen symmetrisch schuifspanningsverloop mogelijk. Dus voor een doorsnede die symmetrisch is rondom de $z$-as en belast worden in de $z$-richting, is er symmetrie over de $z$-as en kan de richting en/of waarde op de symmetrieas/$z$-as direct worden bepaald.
 
-::::{grid-item}
-:columns: auto
+    :::::::{grid-center}
 
-```{figure} ./instructie_data/werklijn_bekend_1.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-```
-::::
+    ::::::{grid-item}
+    :columns: auto
 
-::::{grid-item}
-:columns: auto
+    ```{figure} ./instructie_data/werklijn_bekend_1.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+    ::::::
 
-```{figure} ./instructie_data/werklijn_bekend_2.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-```
-::::
-:::::
+    ::::::{grid-item}
+    :columns: auto
 
-Daarnaast moet het schuifspanningsprofiel symmetrisch zijn over de symmetrieas. Dus voor een doorsnede die belast wordt met een dwarskracht in de $z$-richting, moeten de schuifspanningen symmetrisch zijn over de $z$-as.
+    ```{figure} ./instructie_data/werklijn_bekend_2.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+    ::::::
+    :::::::
 
-:::::{grid-center}
+-   Daarnaast moet het schuifspanningsprofiel symmetrisch zijn over de symmetrieas, wat een indicatie geeft van de richtingen waarin de schuifspanningen werken. Dus voor een doorsnede die symmetrisch is rondom de $z$-as, moeten de schuifspanningen aan beide kanten van de van de $z$-as naar boven / naar beneden of naar de symmetrieas of vanaf lopen.
 
-::::{grid-item-card} Symmetrisch schuifspanningsprofiel
-:columns: auto
+    :::::::{grid-center} 1 2 2 2
 
-```{figure} ./instructie_data/spiegel_1.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-```
-::::
+    ::::::{grid-item-card} Symmetrisch schuifspanningsprofiel
 
-::::{grid-item-card} Asymmetrisch schuifspanningsprofiel
-:columns: auto
+    :::::{grid-center}
+    ::::{grid-item}
+    :columns: auto
+    ```{figure} ./instructie_data/spiegel_1.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+    ::::
 
-```{figure} ./instructie_data/spiegel_2.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
-```
-::::
-:::::
+    ::::{grid-item}
+    :columns: auto
+    ```{figure} ./instructie_data/spiegel_3.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+    ::::
+    :::::
+    ::::::
+
+    ::::::{grid-item-card} Asymmetrisch schuifspanningsprofiel
+
+    :::::{grid-center}
+    ::::{grid-item}
+    :columns: auto
+    ```{figure} ./instructie_data/spiegel_2.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+    ::::
+
+    ::::{grid-item}
+    :columns: auto
+    ```{figure} ./instructie_data/spiegel_4.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+    ::::
+    :::::
+    ::::::
+    :::::::
+
+-   Let op dat de richting van de symmetrieas wel samen moet vallen met de richting van de dwarskracht, anders is er geen symmetrisch schuifspanningsprofiel mogelijk. Als de doorsnede een horizontale symmetrie-as heeft, maar de belasting in de verticale richting werkt is het schuifspanningsprofiel niet symmetrisch over de horizontale as:
+    - De schuifspanningen zijn niet $0$ op de symmetrie-as
+    - De richting van de schuifspanningen is niet symmetrisch over de symmetrie-as
+
+    :::::{grid-center} 1 2 2 2
+
+    ::::{grid-item-card} Horizontaal symmetrieas bij verticale belasting
+
+    ```{figure} ./instructie_data/Asymmetrie_1.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+
+    ::::
+
+    ::::{grid-item-card} Verticale symmetrieas bij verticale belasting
+
+    ```{figure} ./instructie_data/Asymmetrie_2.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+
+    ::::
+    :::::
+
 
 ## Beperkingen voor niet-rechthoekige dikwandige doorsneden
 

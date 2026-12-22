@@ -13,6 +13,7 @@ De opgaves zijn geen onderdeel van de CC BY licentie van dit boek. Op deze opgav
     - [ ] Opgave 5.30
     - [ ] Opgave 5.31
     - [ ] Opgave 5.32a en b
+    :::
 - [ ] Opgave 3 van [het tentamen van constructiemechanica 2 in 2016](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/april2016_opgaven.pdf). Sla opgave b over en ga uit van een oplegreactie bij $\rm{B}$ van $20 \, \rm{kN}$. De uitwerkingen zijn [hier](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/april2016_uitwerkingen.pdf) beschikbaar {cite:p}`Exam_2016`.
 - [ ] Opgave 2a, b en f van [het tentamen van constructiemechanica 2 in 2017](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/april2017_opgaven.pdf). Sla opgave b over en ga uit van een oplegreactie bij $\rm{B}$ van $20 \, \rm{kN}$. De uitwerkingen zijn [hier](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/april2017_uitwerkingen.pdf) beschikbaar {cite:p}`Exam_2017`.
 - [ ] Opgave 3a, b en d van [het tentamen van constructiemechanica 2 in 2018](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/April2018_opgaven.pdf).De uitwerkingen zijn [hier](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/April2018_uitwerkingen.pdf) beschikbaar {cite:p}`Exam_2018`.

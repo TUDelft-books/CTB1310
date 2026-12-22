@@ -36,7 +36,24 @@ Positieve doorsnede in $\rm{D}$
 Bepaal het schuifspanningsverloop op de getoonde doorsnede.
 
 ::::::::::{steps}
-:::::::::{step} Bereken de dwarskracht.
+:::::::::{step} Bepaal de vorm van het schuifspanningsprofiel
+
+We hebben een rechthoekige doorsnede, dus het schuifspanningsprofiel verloopt parabolisch met een maximum ter hoogte van het normaalkrachtencentrum. Als we enkel op dat punt de maximale schuifspanning bepalen, is het hele schuifspanningsverloop gedefinieerd. Op de boven en onderzijde is de schuifspanning $0$:
+
+```{figure} ./instructie_data/parabolisch_2.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
+```
+
+:::::::::
+:::::::::{step} Bepaal de schuifspanning op een aantal karakteristieke afschuivende delen
+
+
+
+De afschuivende deel van de doorsnede is dus het volgende (getekend op het dwarsvlak $y,z$, met nog onbekende spanningen):
+
+```{figure} ./instructie_data/afschuivend_deel.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
+```
 
 Allereerst bepalen we de dwarskracht in doorsnede $\rm{D}$. Daarvoor bepalen we eerst de oplegreacties:
 
@@ -57,21 +74,6 @@ Daarmee kunnen we de dwarskracht in $\rm{D}$ bepalen op een positieve snede:
 $$
 \sum F_{\rm{v}} = 0 \to V_{\rm{D}} = 30 \, \rm{kN} \, \left(\negativeshear\right)
 $$
-
-:::::::::
-:::::::::{step} Bepaal de schuifspanning op een aantal karakteristieke afschuivende delen
-
-Nu kunnen we de schuifspanningen bepalen op karakteristieke afschuivende delen in de doorsnede.
-
-Op de boven en onderzijde is de schuifspanning $0$.
-
-Aangezien we een rechthoekige doorsnede hebben weten we dat het schuifspanningsverloop parabolisch is met een maximum ter hoogte van het normaalkrachtencentrum. Daarom wordt op dat punt de maximale schuifspanning bepaald waarmee het hele schuifspanningsverloop gedefinieerd is.
-
-De afschuivende deel van de doorsnede is dus het volgende (getekend op het dwarsvlak $y,z$, met nog onbekende spanningen):
-
-```{figure} ./instructie_data/afschuivend_deel.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-```
 
 Het statisch moment van het dwarsoppervlakte van dit afschuivende deel is ten opzichte van het normaalkrachtencentrum (precies in het midden):
 
@@ -106,17 +108,10 @@ $$
 :::::::::
 :::::::::{step} Leid het teken van de schuifspanningen af aan de hand van de richting van de snedekracht.
 
-Deze schuifspanning moet omhoog lopen, overeenkomend met de richting van de snedekracht.
-
-:::::::::
-:::::::::{step} Teken het schuifspanningsprofiel in het 2D.
-
-Dat geeft het volgende schuifspanningsverloop in de doorsnede:
+Deze schuifspanning moet omhoog lopen, overeenkomend met de richting van de snedekracht op de positieve doorsnede. Dat geeft het volgende schuifspanningsverloop in de doorsnede:
 
 ```{figure} ./instructie_data/antwoord.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
-
-Schuifspanningsverloop op positieve snede in $\rm{D}$.
 ```
 
 :::::::::

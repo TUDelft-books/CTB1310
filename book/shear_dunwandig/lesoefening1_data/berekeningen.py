@@ -21,9 +21,14 @@ Izz = b * t**3 / 12 + b * t * zc**2 + 2 * t * h**3 / 12 + 2 * t * h * (zc - h/2)
 print(Izz)
 S_a = h * t * (h/2 - zc)
 tau = V * (S_a) / t / Izz
+
+S_b = (h - zc) * t * (h - zc) / 2
+tau2 = V * (S_b) / t / Izz
 sigma = N / A
-print('tau, tau, sigma, sigma:')
+print('tau, tau, tau2, tau2, sigma, sigma:')
 print(tau)
 print(tau.evalf())
+print(tau2)
+print(tau2.evalf())
 print(sigma)
 print(sigma.evalf())

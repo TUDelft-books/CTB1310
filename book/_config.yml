@@ -78,6 +78,10 @@ sphinx:                                              # Options passed on to the 
         "\\positiveshear": "\\overline{\\phantom{I}}|{\\underline{\\phantom{I}}}"
         "\\negativeshear": "{\\underline{\\phantom{I}}}|\\overline{\\phantom{I}}"
     tippy_enable_mathjax: false
+    tippy_skip_anchor_classes:
+      - headerlink
+      - sd-stretched-link
+      - card-navigation-no-tippy
     named_colors_custom_colors: {'attributiongrey':[150,150,150]} # Custom colour for the attribution admonitions
     sphinx_codex_name: "Voorbeeld"
     sphinx_codex_merge_with_proof:     true # default value
@@ -209,6 +213,32 @@ sphinx:                                              # Options passed on to the 
         base: div
         argument: compact-list
     ub_directive_templates:
+      card-navigation:
+        markup: md
+        options:
+          previous: {}
+          next: {}
+        body: |
+          ````{card-footer}
+          :class: card-navigation-footer sd-d-flex-row {% if options.previous %}sd-align-major-justify{% else %}sd-align-major-end{% endif %}
+
+          {% if options.previous %}
+          ```{button-ref} {{ options.previous }}
+          :color: primary
+          :class: card-navigation-no-tippy
+
+          ← Vorige
+          ```
+          {% endif %}
+          {% if options.next %}
+          ```{button-ref} {{ options.next }}
+          :color: primary
+          :class: card-navigation-no-tippy
+
+          Volgende →
+          ```
+          {% endif %}
+          ````
       bronvermelding:
         markup: md
         content: true

@@ -396,6 +396,8 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
     ```
 
+    Het plaatje moet implicieren dat de schuifspanningen constant zijn over de breedte van het afschuivende deel (het scherm in en uit)
+
     :::
 
     :::{grid-item-card} Schuifspanningen in het $y,z$-vlak
@@ -409,7 +411,9 @@ Dus de schuifspanningen op een zijde $90^\circ$ ten opzichte van elkaar zijn gel
     ```{figure-end}
     ```
 
-    Merk op dat de schuifspanningen op de langsoppervlakte van het afgeschoven deel in dit vlak niet zichtbaar zijn omdat ze het scherm in gaan.
+    De pijltjes moeten impliceren dat de verdeling over het hele vlak geldig is.
+
+    Merk daarnaast op dat de schuifspanningen op de langsoppervlakte van het afgeschoven deel in dit vlak niet zichtbaar zijn omdat ze het scherm in gaan.
 
     :::
 
@@ -494,7 +498,7 @@ Nu we het model vastgesteld hebben, kunnen we de volgende aanpak beschrijven voo
 ::::::{stappenplan}
 :name: stappenplan_schuifspanningen
 
-1. Bereken de dwarskracht: Bereken de snedekracht $V_z$ in de doorsnede.
+1. Bepaal de vorm van het schuifspanningsprofiel
 2. Bepaal de schuifspanning op een aantal karakteristieke afschuivende delen: Neem een aantal karakteristieke afschuivende delen waarin de schuifspanningen constant zijn en bepaal de schuifspanningen op deze delen. Het afschuivende deel door het normaalkrachtencentrum geeft de maximale schuifspanning en er zijn geen schuifspanningen op vrije oppervlaktes. De schuifspanningen kunnen berekend worden met $ \left| \tau_{\rm{gem}} \right|  = \cfrac{ \left| V_{z} \, S_{z}^{\rm{a}} \right|}{b  \, I_{zz}}$. Hierin is:
     :::::{grid}
 
@@ -512,7 +516,6 @@ Nu we het model vastgesteld hebben, kunnen we de volgende aanpak beschrijven voo
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_rect
     ```
     :::::
-4. Leid het teken van de schuifspanningen af aan de hand van de richting van de snedekracht.
-3. Teken het schuifspanningsprofiel in het 2D: Voor een rechthoekige doorsnede verloopt dit parabolisch.
+3. Leid het teken van de schuifspanningen af aan de hand van de richting van de snedekracht.
 
 ::::::

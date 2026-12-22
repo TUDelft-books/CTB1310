@@ -1,5 +1,5 @@
 ````{bronvermelding}
-Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CT1000S Structural Mechanics op de Technische Universiteit Delft](https://oit.tudelft.nl/CT1000/2024/week_30/session/intro.html#exam-assignment-3-continuum-mechanics) {cite:p}`CT1000_2024`.
+Deze oefening is gebaseerd op [de tentamenopdracht van CT1000S Structural Mechanics op 14 april 2025](https://oit.tudelft.nl/CT1000/2024/week_30/session/intro.html#exam-assignment-3-continuum-mechanics) {cite:p}`CT1000_2024`.
 
 ````
 
@@ -7,27 +7,42 @@ Deze oefening is gebaseerd op [deze oefening uit het online boek van het vak CT1
 
 Gegeven is de volgende constructie en doorsnede:
 
-```{figure} ./lesoefening1_data/constructie.svg
-:class: sticky-margin
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/continuum
-```
+:::::{grid-center}
 
-Gevraagd is de normaal- en schuifspanning op een positieve snede in staaf $\rm{CD}$ net links van $\rm{D}$ in punt $\rm{E}$.
+::::{grid-item}
+:columns: auto
+
+```{figure} ./lesoefening1_data/constructie.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/continuum
+:figclass: sticky-margin
+```
+::::
+
+::::{grid-item}
+:columns: auto
+
+```{figure-start} ./lesoefening1_data/doorsnede.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/continuum
+:figclass: sticky-margin
+```
+Positieve doorsnede
+```{figure-end}
+```
+::::
+:::::
+
+Gevraagd is de schuifspanningsverdeling op een positieve snede in staaf $\rm{CD}$ net links van $\rm{D}$.
 
 <!-- Converted from https://tudelft.h5p.com/content/1292779192165205097/embed; review before publishing. -->
 ```{question-short-answer}
 :variant: gaps
 
-Bepaal de snedekrachten in staaf $\rm{CD}$ net links van $\rm{D}$ volgens het assenstelsel.
+Bepaal de dwarskracht in staaf $\rm{CD}$ net links van $\rm{D}$ volgens het assenstelsel.
 ---
-M[54]
-M[0]
 M[-72]
 ^^^
 ?
-- $N =$ {gap} $\rm{kN}$
-- $M =$ {gap} $\rm{kNm}$
-- $V =$  {gap} $\rm{kN}$
+$V =$  {gap} $\rm{kN}$
 ---
 ```
 
@@ -75,7 +90,7 @@ Bepaal de doorsnedegrootheden
 ---
 M[10800]
 M[200]
-MRPE[108.043200;0.025;3]
+MRPE[108.0432;0.025;3]
 ^^^
 ?
 - $A =$ {gap} $\rm{mm^2}$
@@ -100,28 +115,50 @@ $$
 
 % solution_end
 
-:::::{exercise}
+::::
 
-Bepaal de normaalspanning en schuifspanning op een positieve snede in staaf $\rm{CD}$ net links van $\rm{D}$ in punt $\rm{E}$. Geef een positief antwoord voor een trekspanning en een positief antwoord voor een schuifspanning die omlaag wijst.
+:::::{exercise}
+Schets het verloop van de schuifspanningen op de positieve doorsnede inclusief richtingen
+:::::
+
+::::{antwoord}
+
+```{figure} ./lesoefening1_data/spanningen.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+```
+
+:::{question-multiple-choice-inline}
+:variant: multiple-select
+:columns: 1
+
+Is je tekening correct?
+---
+[x] Een spanning van $0$ in het midden van het horizontale gedeelte
+[x] Een spanning van $0$ op de uiteindes van het verticale gedeelte
+[x] Een lineair verloop op het horizontale gedeelte
+[x] Een parabolisch verloop op het verticale gedeelte
+[x] Maximale spanningen ter hoogte van het normaalkrachtencentrum
+---
+:::
+
+::::
 
 <!-- Converted from https://tudelft.h5p.com/content/1292779206036944887/embed; review before publishing. -->
-```{question-short-answer-inline}
+```{question-short-answer}
 :variant: gaps
 
 
-Check je resultaten. Rond af op gehele getallen
+Bepaal de absolute waarde van de schuifspanning op in staaf $\rm{CD}$ net links van $\rm{D}$ in punt $\rm{E}$ en de maximale waarde. 
 
 ---
-M[5]
-MRP[-10,0.5]
+MRPE[9.996001599,0.025;3]
+MRPE[13.32800213,0.025;3]
 ^^^
 ?
-- $\sigma =$ {gap} $\rm{MPa}$
-- $\tau \approx$ {gap} $\rm{MPa}$
+$\tau_{\rm{E}} \approx$ {gap} $\rm{MPa}$
+$\tau_{\rm{max}} \approx$ {gap} $\rm{MPa}$
 ---
 ```
-
-:::::
 
 % solution_start
 
@@ -129,7 +166,6 @@ MRP[-10,0.5]
 
 $$
 \begin{align*}
-\sigma &= \frac{54000}{10800} = 5 \, \rm{MPa} \\
 S_{z}^{\rm{a}} &= 2 \cdot (12 \cdot 300 \cdot 50) = 360000 \, \rm{mm}^3 \\
 \tau &= \frac{-72000 \cdot 360000}{(2 \cdot 12)\cdot 108 \cdot 10^6} \approx -10 \, \rm{MPa}
 \end{align*}
@@ -138,3 +174,32 @@ $$
 ::::
 
 % solution_end
+
+:::::{exercise}
+Teken het verloop van de schuifspanningen op de doorsnede inclusief de waardes op de karakteristieke punten. Je hoeft de richting van de schuifspanning niet aan te geven.
+:::::
+
+::::{antwoord}
+
+```{figure} ./lesoefening1_data/spanningen_2.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+```
+
+:::{question-multiple-choice-inline}
+:variant: multiple-select
+:columns: 1
+
+Is je tekening correct?
+---
+[x] Een spanning van $0$ in het midden van het horizontale gedeelte
+[x] Een spanning van $0$ op de uiteindes van het verticale gedeelte
+[x] Een lineair verloop op het horizontale gedeelte
+[x] Een parabolisch verloop op het verticale gedeelte
+[x] Maximale spanning van $\approx 13.3$ $\rm{MPa}$ ter hoogte van het normaalkrachtencentrum
+[x] Spanning van $\approx 10.0$ $\rm{MPa}$ ter hoogte van punt $\rm{E}$
+[x] Spanningen lopen in de richting van de delen.
+[x] Spanningen lopen naar buiten en omhoog
+---
+:::
+
+::::
