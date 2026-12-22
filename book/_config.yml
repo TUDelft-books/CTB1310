@@ -89,6 +89,7 @@ sphinx:                                              # Options passed on to the 
     git_author_aliases:
       ioskam: Iris Oskam
       QuirijnS: Quirijn Stegers
+      Jelke76: Jelke Janssen
     git_author_exclude:
       - 'github-actions[bot]'
       - 'Lanliss'
