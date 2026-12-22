@@ -5,8 +5,8 @@ De opgaves zijn geen onderdeel van de CC BY licentie van dit boek. Op deze opgav
 
 # Extra oefeningen
 
-- [Opgaves in hoofdstuk 5 van het boek Mechanica, spanningen, vervormingen en verplaatsingen](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/files/TM2vraagstukkenbundel.pdf) {cite:p}`Hartsuijker2013`. Antwoorden zijn [hier](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/vol2/Chapter5/) beschikbaar:
-  :::{compact-list}
+-   [Opgaves in hoofdstuk 5 van het boek Mechanica, spanningen, vervormingen en verplaatsingen](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/files/TM2vraagstukkenbundel.pdf) {cite:p}`Hartsuijker2013`. Antwoorden zijn [hier](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/vol2/Chapter5/) beschikbaar:
+    :::{compact-list}
     - [ ] Opgave 5.33a, c en d
     - [ ] Opgave 5.34
     - [ ] Opgave 5.35
