@@ -6,15 +6,15 @@ h = sym.symbols('h', real=True, positive=True)
 h_2 = sym.symbols('h_2', real=True, positive=True)
 
 b = sym.Integer(400)
-b_2 = sym.Integer(300)
-h = sym.Integer(500)
-h_2 = sym.Integer(400)
+b_2 = sym.Integer(250)
+h = sym.Integer(675)
+h_2 = sym.Integer(450)
 
-q = sym.Integer(46000)
+q = sym.Integer(37800)
 L = sym.Integer(5)
 
 tau = sym.symbols('tau', real=True, positive=True)
-# tau = sym.nsimplify(0.5)
+tau = sym.nsimplify(0.5)
 
 A = b * h - (b - b_2) * h_2
 print(f"A = {A} mm^2")

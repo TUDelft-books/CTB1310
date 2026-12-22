@@ -13,4 +13,43 @@ Als je nog geen toegang hebt tot deze toets, registreer je dan via [deze link](h
 
 Gegeven is de volgende constructie en doorsnede:
 
-....
+Gegeven is de volgende constructie en doorsnede:
+
+:::::{grid-center}
+
+::::{grid-item}
+:columns: auto
+
+```{figure} ./COZ1_data/constructie.svg
+:figclass: sticky-margin
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_shear
+```
+
+::::
+::::{grid-item}
+:columns: auto
+
+```{figure} ./COZ1_data/doorsnede.svg
+:figclass: sticky-margin
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/COZ_shear
+```
+::::
+:::::
+
+::::{exercise}
+
+Bepaal de lengte $a$ waarover voorzieningen moeten worden getroffen om de te grote schuifspanningen op te nemen.
+
+::::
+
+
+% solution_start
+
+::::{uitwerking}
+
+...
+
+::::
+
+% solution_end
+

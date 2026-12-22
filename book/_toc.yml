@@ -32,7 +32,6 @@ parts:
     - file: shear/lesoefening2.md
     - file: shear/extra_oefeningen.md
     - file: shear/COZ1.md
-    - file: shear/COZ2.md
   - file: shear_dunwandig/les.md
     sections:
     - file: shear_dunwandig/instructie.md

@@ -205,6 +205,9 @@ sphinx:                                              # Options passed on to the 
         options:
           align: center
           number: true
+      compact-list:
+        base: div
+        argument: compact-list
     ub_directive_templates:
       bronvermelding:
         markup: md

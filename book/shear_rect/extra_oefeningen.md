@@ -5,6 +5,28 @@ De opgaves zijn geen onderdeel van de CC BY licentie van dit boek. Op deze opgav
 
 # Extra oefeningen
 
-- [Opgaves 5.2b, 5.3, 5.13 - 5.28, 5.69 en 5.71 in hoofdstuk 5 van het boek Mechanica, spanningen, vervormingen en verplaatsingen](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/files/TM2vraagstukkenbundel.pdf) {cite:p}`Hartsuijker2013`. Antwoorden zijn [hier](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/vol2/Chapter5/) beschikbaar.
-- Opgave 2 van [het tentamen van constructiemechanica 2 in 2021](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/April2021_opgaven.pdf). De uitwerkingen zijn [hier](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/april2021-uitwerkingen.pdf) beschikbaar {cite:p}`Exam_2021`.
-- Opgave 1c van [het tentamen van constructiemechanica 2 in 2025](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/April2025_opgaven.pdf). De uitwerkingen zijn [hier](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/april2025-uitwerkingen.pdf) beschikbaar {cite:p}`Exam_2025`.
+-   [Opgaves in hoofdstuk 5 van het boek Mechanica, spanningen, vervormingen en verplaatsingen](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/files/TM2vraagstukkenbundel.pdf) {cite:p}`Hartsuijker2013`. Antwoorden zijn [hier](https://icozct.tudelft.nl/TUD_CT/boekantwoorden/vol2/Chapter5/) beschikbaar:
+    :::{compact-list}
+    - [ ] Opgave 5.2
+    - [ ] Opgave 5.3
+    - [ ] Opgave 5.13
+    - [ ] Opgave 5.14
+    - [ ] Opgave 5.15
+    - [ ] Opgave 5.16
+    - [ ] Opgave 5.17
+    - [ ] Opgave 5.18
+    - [ ] Opgave 5.19
+    - [ ] Opgave 5.20
+    - [ ] Opgave 5.21
+    - [ ] Opgave 5.22
+    - [ ] Opgave 5.23
+    - [ ] Opgave 5.24
+    - [ ] Opgave 5.25
+    - [ ] Opgave 5.26
+    - [ ] Opgave 5.27
+    - [ ] Opgave 5.28
+    - [ ] Opgave 5.69
+    - [ ] Opgave 5.71
+    :::
+- [ ] Opgave 2 van [het tentamen van constructiemechanica 2 in 2021](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/April2021_opgaven.pdf). De uitwerkingen zijn [hier](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/april2021-uitwerkingen.pdf) beschikbaar {cite:p}`Exam_2021`.
+- [ ] Opgave 1c van [het tentamen van constructiemechanica 2 in 2025](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/April2025_opgaven.pdf). De uitwerkingen zijn [hier](https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/raw/refs/heads/main/old_exams_CM2/april2025-uitwerkingen.pdf) beschikbaar {cite:p}`Exam_2025`.
