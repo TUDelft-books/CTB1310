@@ -1,0 +1,8 @@
+.compact-list > ul {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 10rem), 1fr));
+}
+
+.compact-list > ul > li {
+  list-style: none;
+}

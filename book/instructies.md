@@ -13,8 +13,18 @@ Dit boek verwijst naar relevante delen van andere literatuur voor extra voorbeel
 - Opnames van colleges (publiek/open beschikbaar) voor het onderwerp schuifspanningen en sympy van het jaar 2025/2026: https://collegerama.tudelft.nl/Mediasite/Channel/public-ctb1310/. Opnames van dit jaar worden na de lessen van dit jaar toegevoegd.
 - ANS: de COZ-opgaves zijn ook opgenomen in ANS waarmee je deze opgaven digitaal kan maken. Tijdens het maken van de opgave krijg je feedback over of je antwoord goed is. Na de deadline van elke COZ-blok worden oplossingen en uitwerkingen ook in dit online boek gepubliceerd. Daarnaast worden de TOZ tussentoetsen en tentamen zowel in dit online boek als in ANS gepubliceerd, waarbij je in ANS ook je eigen indiening kan inzien. De COZ opgaves zijn [hier](https://ans.app/routing/courses/712445) te vinden in ANS. Als je nog geen toegang hebt tot deze toets, registreer je dan via [deze link](https://ans.app/accept/invitations/d2b1d4c9-7986-4fff-9112-9ebcabe0e1b7).
 
-## Fout gevonden? ❓
-Zie je een fout? Klik op {octicon}`mark-github` --> {fa}`lightbulb`, log in met een GitHub-account en meld je probleem. Het wordt snel opgelost!
+## Fout gevonden of heb jeen suggestie? ❓
+Zie je een fout? Klik op  <img src="/_static/feedback.svg" height="1em" class="no-zoomies"> - <img src="/_static/icon_bugdrop.png" height="1em" class="no-zoomies"> `Feedback versturen` en meld je probleem. Het wordt snel opgelost!
+
+## Voortgang opslaan 💾
+
+In dit boek ga je aan de slag met interactieve opgaven en krijg je afvinklijstjes van andere bronnen. Dit boek slaat je voortgang daarvan automatisch op in de lokale opslag van je browser: een kleine opslagruimte op je computer. Je kunt het tabblad dus sluiten en later op dezelfde computer verdergaan. Ook als je een pagina opnieuw laadt of ververst, blijven je wijzigingen bewaard.
+
+Om je voortgang naar een andere computer over te zetten of een reservekopie te bewaren, klik je rechtsboven op het voortgangspictogram {fa}`bars-progress`. Er opent een menu met `Export`, `Import` en `Reset`. Met `Export` download je al je werk als één bestand. Met `Import` zet je dit bestand terug op een andere computer of nadat je je browsergegevens hebt gewist. Met `Reset` zet je één pagina of het hele boek terug naar de oorspronkelijke staat. Je browser kan opgeslagen gegevens verwijderen wanneer je cookies of sitegegevens wist, of wanneer je privé browsen gebruikt.
+
+:::{warning}
+Je kunt `Reset` niet ongedaan maken. Ook door de pagina te verversen krijg je gewist werk niet terug. Denk je dat je je werk later nog nodig hebt? Klik dan eerst op `Export`.
+:::
 
 ## Persoonlijk boek 📝
 Wil je dit TeachBook persoonlijker maken door (privé of publieke) annotaties toe te voegen? Dan raad ik de [Hypothesis-extensie](https://web.hypothes.is/start/) aan. Dit is alleen voor eigen gebruik, ik monitor geen publieke posts op dit platform.
