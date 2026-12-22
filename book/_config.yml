@@ -225,9 +225,11 @@ sphinx:                                              # Options passed on to the 
       - html_image
       - linkify
       - strikethrough
+      - tasklist
       - replacements
     myst_links_external_new_tab: true                # Opens all eternal links in a new tab, configuration part of MyST parser (https://myst-parser.readthedocs.io/en/latest/configuration.html)
     myst_linkify_fuzzy_links: false
+    myst_enable_checkboxes: true
     teachbooks_questions:
       feedbacks:
         multiple-choice:
@@ -251,6 +253,7 @@ sphinx:                                              # Options passed on to the 
     - teachbooks_katex
     - sphinx_ub_directives
     - sphinx_reader_analytics
+    - sphinx_persistence
 
 teachbooks:
   attribution_color: attributiongrey

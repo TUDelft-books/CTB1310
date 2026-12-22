@@ -10,3 +10,4 @@ sphinx-reredirects
 sphinx-ub-directives
 git+https://github.com/TeachBooks/TeachBooks-KaTeX
 sphinx-reader-analytics @ git+https://github.com/omarkammouh/sphinx-reader-analytics
+sphinx-persistence @ git+https://github.com/Tom-van-Woudenberg/sphinx-persistence
