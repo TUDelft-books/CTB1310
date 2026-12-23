@@ -102,31 +102,27 @@ Het verloop van de spanningen op het $A^{\parallel}$-vlak in de richting van $z$
 
 ::::
 
+::::{question-no-input-inline}
+
 Schets het verloop van de schuifspanningen op het afgeschoven deel in het 3-dimensionale plaatje.
 
-::::{antwoord}
-
+---
+=
 ```{figure} ./lesoefening0_data/spanningen_4.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
 ```
 
-:::{question-multiple-choice-inline}
-:variant: multiple-select
-:columns: 1
-
 Is je tekening correct?
+- [ ] Geen schuifspanningen in de $z$-richting
+- [ ] Een parabolisch verloop op de $x$-vlakken in de $y$-richting
+- [ ] Een constant verloop op het $y$-vlak in de $x$-richting
+- [ ] Een schuifspanning van $0$ op het vrije uiteinde
+- [ ] De schuifspanningen wijzen op het snijvalk van de $x$- en $y$-vlakken naar elkaar toe of van elkaar af. In welke richting deze spanning precies wijzen voor deze asymmetrische situatie behandelen we in de volgende les, maar ze moeten in ieder geval naar elkaar toe of van elkaar af wijzen en niet in de $z$-richting.
+- [ ] Even grote spanningen op de rechter doorsnede als op de linker doorsnede
+
 ---
-[x] Geen schuifspanningen in de $z$-richting
-[x] Een parabolisch verloop op de $x$-vlakken in de $y$-richting
-[x] Een constant verloop op het $y$-vlak in de $x$-richting
-[x] Een schuifspanning van $0$ op het vrije uiteinde
-[x] De schuifspanningen wijzen op het snijvalk van de $x$- en $y$-vlakken naar elkaar toe of van elkaar af.
-> In welke richting deze spanning precies wijzen voor deze asymmetrische situatie behandelen we in de volgende les, maar ze moeten in ieder geval naar elkaar toe of van elkaar af wijzen en niet in de $z$-richting.
----
-:::
 
 ::::
-
 
 :::::
 
@@ -201,6 +197,10 @@ Stel dit stukje balk wordt niet belast in de $z$-richting, maar in de $y$-richti
 :figclass: sticky-margin
 ```
 
+:::{note}
+De $x > \Delta x$ heeft gevolgen voor de antwoorden van in ieder geval een deel van de volgende vragen.
+:::
+
 ::::{question-multiple-choice-inline}
 :variant: single-select
 :columns: 3
@@ -250,38 +250,29 @@ Waar is de schuifspanning maximaal volgens ons schuifspanningsmodel?
 :class: no-zoomies
 ```
 ---
-
 ::::
 
+::::{question-no-input-inline}
+
 Schets het verloop van de schuifspanningen op dit deel van de balk voor de volledige doorsnede in het 3-dimensionale plaatje. Laat daar de spanningen weg daar waar het schuifspanningsmodel niet geldig is.
-
-::::{antwoord}
-
+---
+=
 ```{figure} ./lesoefening0_data/spanningen_3.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
 ```
 
-:::{question-multiple-choice-inline}
-:variant: multiple-select
-:columns: 1
-
 Is je tekening correct?
+- [ ] Een constante schuifspanning over de breedtes van de delen
+- [ ] Een lineair verloop in de verticale gedeeltes in een $z$-richting. In welke richting deze spanning precies wijzen voor deze asymmetrische situatie behandelen we in de volgende les, maar ze moeten in ieder geval in een $z$-richting wijzen.
+- [ ] Een parabolisch verloop in het horizontale gedeelte in een $y$-richting. In welke richting deze spanning precies wijzen voor deze asymmetrische situatie behandelen we in de volgende les, maar ze moeten in ieder geval in een $y$-richting wijzen.
+- [ ] Geen schuifspanningen rondom de hoekpunten
+- [ ] Een schuifspanning van $0$ op de uiteindes van de verticale gedeeltes
+- [ ] Het maximum van de schuifspanningen halverwege het horizontale gedeelte.
+- [ ] Grotere spanningen op de rechter doorsnede dan op de linker doorsnede
+
 ---
-[x] Een constante schuifspanning over de breedtes van de delen
-[x] Een lineair verloop in de verticale gedeeltes in een $z$-richting
-> In welke richting deze spanning precies wijzen voor deze asymmetrische situatie behandelen we in de volgende les, maar ze moeten in ieder geval in een $z$-richting wijzen.
-[x] Een parabolisch verloop in het horizontale gedeelte in een $y$-richting
-> In welke richting deze spanning precies wijzen voor deze asymmetrische situatie behandelen we in de volgende les, maar ze moeten in ieder geval in een $y$-richting wijzen.
-[x] Geen schuifspanningen rondom de hoekpunten
-[x] Een schuifspanning van $0$ op de uiteindes van de verticale gedeeltes
-[x] Het maximum van de schuifspanningen halverwege het horizontale gedeelte.
-[x] Grotere spanningen op de rechter doorsnede dan op de linker doorsnede
----
-:::
 
 ::::
-
-
 
 :::::
 

@@ -1,0 +1,161 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<!-- Gegenereerd door Microsoft Visio, SVG Export variant_5.svg Pagina-1 -->
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:ev="http://www.w3.org/2001/xml-events"
+		xmlns:v="http://schemas.microsoft.com/visio/2003/SVGExtensions/" width="3.11962in" height="3.16002in"
+		viewBox="0 0 224.612 227.522" xml:space="preserve" color-interpolation-filters="sRGB" class="st6">
+	<v:documentProperties v:langID="1043" v:metric="true" v:viewMarkup="false"/>
+
+	<style type="text/css">
+	<![CDATA[
+		.st1 {fill:none;stroke:#000000;stroke-linecap:round;stroke-linejoin:round;stroke-width:6}
+		.st2 {marker-end:url(#mrkr5-8);stroke:#31859b;stroke-linecap:round;stroke-linejoin:round;stroke-width:2}
+		.st3 {fill:#31859b;fill-opacity:1;stroke:#31859b;stroke-opacity:1;stroke-width:0.4424778761062}
+		.st4 {marker-start:url(#mrkr5-24);stroke:#31859b;stroke-linecap:round;stroke-linejoin:round;stroke-width:2}
+		.st5 {stroke:#31859b;stroke-linecap:round;stroke-linejoin:round;stroke-width:0.75}
+		.st6 {fill:none;fill-rule:evenodd;font-size:12px;overflow:visible;stroke-linecap:square;stroke-miterlimit:3}
+	]]>
+	</style>
+
+	<defs id="Markers">
+		<g id="lend5">
+			<path d="M 2 1 L 0 0 L 1.98117 -0.993387 C 1.67173 -0.364515 1.67301 0.372641 1.98465 1.00043 " style="stroke:none"/>
+		</g>
+		<marker id="mrkr5-8" class="st3" v:arrowType="5" v:arrowSize="2" v:setback="3.955" refX="-3.955" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend5" transform="scale(-2.26,-2.26) "/>
+		</marker>
+		<marker id="mrkr5-24" class="st3" v:arrowType="5" v:arrowSize="2" v:setback="3.775" refX="3.775" orient="auto"
+				markerUnits="strokeWidth" overflow="visible">
+			<use xlink:href="#lend5" transform="scale(2.26) "/>
+		</marker>
+	</defs>
+	<g v:mID="0" v:index="1" v:groupContext="foregroundPage">
+		<title>Pagina-1</title>
+		<v:pageProperties v:drawingScale="0.0393701" v:pageScale="0.0393701" v:drawingUnits="24" v:shadowOffsetX="8.50394"
+				v:shadowOffsetY="-8.50394"/>
+		<g id="shape1925-1" v:mID="1925" v:groupContext="shape" transform="translate(27.2668,-28.7215)">
+			<title>Blad.1925</title>
+			<path d="M56.69 227.52 L113.39 227.52 L170.08 57.44 L0 57.44 L56.69 227.52 Z" class="st1"/>
+		</g>
+		<g id="shape1926-3" v:mID="1926" v:groupContext="shape" transform="translate(48.5267,242.07) rotate(180)">
+			<title>reactiekracht (scharnier/inwendig).1926</title>
+			<path d="M0 227.52 L13.35 227.52" class="st2"/>
+		</g>
+		<g id="shape1927-9" v:mID="1927" v:groupContext="shape" transform="translate(78.2905,242.07) rotate(180)">
+			<title>reactiekracht (scharnier/inwendig).1927</title>
+			<path d="M0 227.52 L13.35 227.52" class="st2"/>
+		</g>
+		<g id="shape1928-14" v:mID="1928" v:groupContext="shape" transform="translate(108.054,242.07) rotate(180)">
+			<title>reactiekracht (scharnier/inwendig).1928</title>
+			<path d="M0 227.52 L13.35 227.52" class="st2"/>
+		</g>
+		<g id="shape1929-19" v:mID="1929" v:groupContext="shape" transform="translate(137.818,242.07) rotate(180)">
+			<title>reactiekracht (scharnier/inwendig).1929</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1930-25" v:mID="1930" v:groupContext="shape" transform="translate(167.582,242.07) rotate(180)">
+			<title>reactiekracht (scharnier/inwendig).1930</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1931-30" v:mID="1931" v:groupContext="shape" transform="translate(197.346,242.07) rotate(180)">
+			<title>reactiekracht (scharnier/inwendig).1931</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1932-35" v:mID="1932" v:groupContext="shape" transform="translate(119.393,-14.5482)">
+			<title>reactiekracht (scharnier/inwendig).1932</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1933-40" v:mID="1933" v:groupContext="shape" transform="translate(83.9598,-14.5482)">
+			<title>reactiekracht (scharnier/inwendig).1933</title>
+			<path d="M0 227.52 L13.35 227.52" class="st2"/>
+		</g>
+		<g id="shape1934-45" v:mID="1934" v:groupContext="shape" transform="translate(-61.7475,131.334) rotate(-71.5651)">
+			<title>reactiekracht (scharnier/inwendig).1934</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1935-50" v:mID="1935" v:groupContext="shape" transform="translate(140.653,-19.7575)">
+			<title>Blad.1935</title>
+			<path d="M83.58 57.44 L26.89 227.52 L0 218.56" class="st5"/>
+		</g>
+		<g id="shape1936-53" v:mID="1936" v:groupContext="shape" transform="translate(152.289,253.531) rotate(-161.565)">
+			<title>Blad.1936</title>
+			<path d="M0 227.52 L28.35 227.52" class="st5"/>
+		</g>
+		<g id="shape1937-56" v:mID="1937" v:groupContext="shape" transform="translate(-11.7775,-18.5762) rotate(-71.5651)">
+			<title>reactiekracht (scharnier/inwendig).1937</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1938-61" v:mID="1938" v:groupContext="shape" transform="translate(-21.7715,11.4058) rotate(-71.5651)">
+			<title>reactiekracht (scharnier/inwendig).1938</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1939-66" v:mID="1939" v:groupContext="shape" transform="translate(-31.7655,41.3877) rotate(-71.5651)">
+			<title>reactiekracht (scharnier/inwendig).1939</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1940-71" v:mID="1940" v:groupContext="shape" transform="translate(-41.7595,71.3697) rotate(-71.5651)">
+			<title>reactiekracht (scharnier/inwendig).1940</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1941-76" v:mID="1941" v:groupContext="shape" transform="translate(-51.7535,101.352) rotate(-71.5651)">
+			<title>reactiekracht (scharnier/inwendig).1941</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1942-81" v:mID="1942" v:groupContext="shape" transform="translate(286.36,131.334) rotate(71.5651) scale(-1,1)">
+			<title>reactiekracht (scharnier/inwendig).1942</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1943-86" v:mID="1943" v:groupContext="shape" transform="translate(129.016,423.61) rotate(-18.4349) scale(1,-1)">
+			<title>Blad.1943</title>
+			<path d="M0 227.52 L28.35 227.52" class="st5"/>
+		</g>
+		<g id="shape1944-89" v:mID="1944" v:groupContext="shape" transform="translate(0.375,256.243) scale(1,-1)">
+			<title>Blad.1944</title>
+			<path d="M56.69 48.48 L0 218.56 L26.89 227.52" class="st5"/>
+		</g>
+		<g id="shape1945-92" v:mID="1945" v:groupContext="shape" transform="translate(236.39,-18.5762) rotate(71.5651) scale(-1,1)">
+			<title>reactiekracht (scharnier/inwendig).1945</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1946-97" v:mID="1946" v:groupContext="shape" transform="translate(246.384,11.4058) rotate(71.5651) scale(-1,1)">
+			<title>reactiekracht (scharnier/inwendig).1946</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1947-102" v:mID="1947" v:groupContext="shape"
+				transform="translate(256.378,41.3877) rotate(71.5651) scale(-1,1)">
+			<title>reactiekracht (scharnier/inwendig).1947</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1948-107" v:mID="1948" v:groupContext="shape"
+				transform="translate(266.372,71.3697) rotate(71.5651) scale(-1,1)">
+			<title>reactiekracht (scharnier/inwendig).1948</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1949-112" v:mID="1949" v:groupContext="shape"
+				transform="translate(276.366,101.352) rotate(71.5651) scale(-1,1)">
+			<title>reactiekracht (scharnier/inwendig).1949</title>
+			<path d="M7.55 227.52 L7.91 227.52 L21.26 227.52" class="st4"/>
+		</g>
+		<g id="shape1950-117" v:mID="1950" v:groupContext="shape" transform="translate(27.2668,-198.8)">
+			<title>Blad.1950</title>
+			<path d="M170.08 227.52 L170.08 199.18 L0 199.18" class="st5"/>
+		</g>
+		<g id="shape1951-120" v:mID="1951" v:groupContext="shape" transform="translate(-200.255,28.7215) rotate(-90)">
+			<title>Blad.1951</title>
+			<path d="M0 227.52 L28.35 227.52" class="st5"/>
+		</g>
+		<g id="shape1952-123" v:mID="1952" v:groupContext="shape" transform="translate(83.9597,-0.375)">
+			<title>Blad.1952</title>
+			<path d="M56.69 199.18 L56.69 227.52 L0 227.52 L0 199.18" class="st5"/>
+		</g>
+		<g id="shape1954-126" v:mID="1954" v:groupContext="shape" transform="translate(-115.215,28.7215) rotate(-90)">
+			<title>Blad.1954</title>
+			<path d="M0 227.52 L28.35 227.52" class="st5"/>
+		</g>
+		<g id="shape1955-129" v:mID="1955" v:groupContext="shape" transform="translate(-115.215,227.147) rotate(-90)">
+			<title>Blad.1955</title>
+			<path d="M0 227.52 L28.35 227.52" class="st5"/>
+		</g>
+	</g>
+</svg>

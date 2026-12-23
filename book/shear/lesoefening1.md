@@ -45,7 +45,7 @@ Kan je de schuifspanning in het volgende punt bepalen?
 [ ] Alleen de richting is te bepalen
 [ ] Nee, want $h$ is niet veel groter dan $b$
 > De hoogte van dit deel is dan wel niet groter dan de breedte, maar omdat dit punt op de rand ligt is de schuifspanning hier sowieso $0$.
-[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is een knooppunt van verschillende delen of (plotselinge) overgang in breedte
 [ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
 
 ---
@@ -66,7 +66,7 @@ Kan je de schuifspanning in het volgende punt bepalen?
 [ ] Ja
 [ ] Alleen de richting is te bepalen
 [x] Nee, want $h$ is niet veel groter dan $b$
-[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is een knooppunt van verschillende delen of (plotselinge) overgang in breedte
 [ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
 
 ---
@@ -87,7 +87,7 @@ Kan je de schuifspanning in het volgende punt bepalen?
 [ ] Ja
 [ ] Alleen de richting is te bepalen
 [x] Nee, want $h$ is niet veel groter dan $b$
-[x] Nee, want er is een plotselinge overgang in breedte
+[x] Nee, want er is een knooppunt van verschillende delen of (plotselinge) overgang in breedte
 [ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
 
 ---
@@ -108,7 +108,7 @@ Kan je de schuifspanning in het volgende punt bepalen?
 [ ] Ja
 [x] Alleen de richting is te bepalen
 [ ] Nee, want $h$ is niet veel groter dan $b$
-[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is een knooppunt van verschillende delen of (plotselinge) overgang in breedte
 [ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
 
 ---
@@ -129,7 +129,7 @@ Kan je de schuifspanning in het volgende punt bepalen?
 [ ] Ja
 [ ] Alleen de richting is te bepalen
 [x] Nee, want $h$ is niet veel groter dan $b$
-[x] Nee, want er is een plotselinge overgang in breedte
+[x] Nee, want er is een knooppunt van verschillende delen of (plotselinge) overgang in breedte
 [x] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
 
 ---
@@ -150,7 +150,7 @@ Kan je de schuifspanning in het volgende punt bepalen?
 [ ] Ja
 [ ] Alleen de richting is te bepalen
 [ ] Nee, want $h$ is niet veel groter dan $b$
-[x] Nee, want er is een plotselinge overgang in breedte
+[x] Nee, want er is een knooppunt van verschillende delen of (plotselinge) overgang in breedte
 [ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
 
 ---
@@ -171,7 +171,7 @@ Kan je de schuifspanning in het volgende punt bepalen?
 [x] Ja
 [ ] Alleen de richting is te bepalen
 [ ] Nee, want $h$ is niet veel groter dan $b$
-[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is een knooppunt van verschillende delen of (plotselinge) overgang in breedte
 [ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
 
 ---
@@ -192,7 +192,7 @@ Kan je de schuifspanning in het volgende punt bepalen?
 [x] Ja
 [ ] Alleen de richting is te bepalen
 [ ] Nee, want $h$ is niet veel groter dan $b$
-[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is een knooppunt van verschillende delen of (plotselinge) overgang in breedte
 [ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
 
 ---
@@ -213,7 +213,7 @@ Kan je de schuifspanning in het volgende punt bepalen?
 [x] Ja
 [ ] Alleen de richting is te bepalen
 [ ] Nee, want $h$ is niet veel groter dan $b$
-[ ] Nee, want er is een plotselinge overgang in breedte
+[ ] Nee, want er is een knooppunt van verschillende delen of (plotselinge) overgang in breedte
 [ ] Nee, want er is geen vlak afschuifvlak mogelijk die loodrecht op de randen staat
 
 ---

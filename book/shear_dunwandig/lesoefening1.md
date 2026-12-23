@@ -117,33 +117,27 @@ $$
 
 ::::
 
-:::::{exercise}
-Schets het verloop van de schuifspanningen op de positieve doorsnede inclusief richtingen
-:::::
+::::{question-no-input}
 
-::::{antwoord}
+Schets het verloop van de schuifspanningen op de doorsnede. Je hoeft de richtingen van de schuifspanningen niet aan te geven.
 
+---
+=
 ```{figure} ./lesoefening1_data/spanningen.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
 ```
 
-:::{question-multiple-choice-inline}
-:variant: multiple-select
-:columns: 1
-
 Is je tekening correct?
+- [ ] Een spanning van $0$ in het midden van het horizontale gedeelte
+- [ ] Een spanning van $0$ op de uiteindes van het verticale gedeelte
+- [ ] Een lineair verloop op het horizontale gedeelte
+- [ ] Een parabolisch verloop op het verticale gedeelte
+- [ ] Maximale spanningen ter hoogte van het normaalkrachtencentrum
+
 ---
-[x] Een spanning van $0$ in het midden van het horizontale gedeelte
-[x] Een spanning van $0$ op de uiteindes van het verticale gedeelte
-[x] Een lineair verloop op het horizontale gedeelte
-[x] Een parabolisch verloop op het verticale gedeelte
-[x] Maximale spanningen ter hoogte van het normaalkrachtencentrum
----
-:::
 
 ::::
 
-<!-- Converted from https://tudelft.h5p.com/content/1292779206036944887/embed; review before publishing. -->
 ```{question-short-answer}
 :variant: gaps
 
@@ -175,31 +169,26 @@ $$
 
 % solution_end
 
-:::::{exercise}
-Teken het verloop van de schuifspanningen op de doorsnede inclusief de waardes op de karakteristieke punten. Je hoeft de richting van de schuifspanning niet aan te geven.
-:::::
+::::{question-no-input}
 
-::::{antwoord}
+Schets het verloop van de schuifspanningen op de positieve doorsnede inclusief richtingen
 
+---
+=
 ```{figure} ./lesoefening1_data/spanningen_2.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
 ```
 
-:::{question-multiple-choice-inline}
-:variant: multiple-select
-:columns: 1
-
 Is je tekening correct?
+- [ ] Een spanning van $0$ in het midden van het horizontale gedeelte
+- [ ] Een spanning van $0$ op de uiteindes van het verticale gedeelte
+- [ ] Een lineair verloop op het horizontale gedeelte
+- [ ] Een parabolisch verloop op het verticale gedeelte
+- [ ] Maximale spanning van $\approx 13.3$ $\rm{MPa}$ ter hoogte van het normaalkrachtencentrum
+- [ ] Spanning van $\approx 10.0$ $\rm{MPa}$ ter hoogte van punt $\rm{E}$
+- [ ] Spanningen lopen in de richting van de delen.
+- [ ] Spanningen lopen naar buiten en omhoog
+
 ---
-[x] Een spanning van $0$ in het midden van het horizontale gedeelte
-[x] Een spanning van $0$ op de uiteindes van het verticale gedeelte
-[x] Een lineair verloop op het horizontale gedeelte
-[x] Een parabolisch verloop op het verticale gedeelte
-[x] Maximale spanning van $\approx 13.3$ $\rm{MPa}$ ter hoogte van het normaalkrachtencentrum
-[x] Spanning van $\approx 10.0$ $\rm{MPa}$ ter hoogte van punt $\rm{E}$
-[x] Spanningen lopen in de richting van de delen.
-[x] Spanningen lopen naar buiten en omhoog
----
-:::
 
 ::::

@@ -74,3 +74,28 @@ Omdat we daarmee de schuifspanning overal in de doorsnede kunnen bepalen, kunnen
 ::::
 :::::
 ::::::
+
+Daarnaast heeft de eis dat het afschuifvlak loodrecht op de randen staat tot gevolg dat de schuifspanningen altijd in de richting van de wand lopen. Er is namelijk geen dikte van de wand waarover de schuifspanningen van richting kunnen veranderen:
+
+::::::{grid-center} 1 2 2 2
+
+:::::{grid-item-card} Schuifspanningen in de richting van de wand
+
+```{figure} ./instructie_data/dunwandig.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
+```
+
+:::::
+
+:::::{grid-item-card} Schuifspanningen niet in de richting van de wand
+
+````{figure} ./instructie_data/dikwandig.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
+````
+
+:::{note}
+Deze schuifspanningsverdeling kan niet met ons schuifspanningsmodel worden gevonden maar moet met een andere methode worden bepaald.
+:::
+
+:::::
+::::::

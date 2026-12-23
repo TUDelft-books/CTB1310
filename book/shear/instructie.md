@@ -133,6 +133,7 @@ Hieronder is een voorbeeld van simulatie getoond op basis van elasticiteitstheor
 :columns: auto
 ```{image} ./instructie_data/RC-B_05_34_1.png
 :width: 200px
+:name: RC-B_05_34_1
 ```
 ::::
 
@@ -233,7 +234,7 @@ De beperkingen die we anders moeten interpreteren zijn de volgende:
 
     ::::::
 
--   De overgangen van verschillende delen van een doorsnede zijn echter ook problematisch. Uit elasticiteitstheorie blijkt namelijk dat bij overgangen in breedte de schuifspanningen niet meer evenredig verdeeld.
+-   Daar waar delen bij elkaar komen of van breedte veranderen is het schuifspanningsmodel ook problematisch. Uit elasticiteitstheorie blijkt namelijk dat daar de schuifspanningen niet meer evenredig verdeeld zijn.
 
     ::::::{assumption}
     Het schuifspanningsmodel is daarom niet geldig in de buurt van (plotselinge) overgangen in breedte van de doorsnede:
@@ -277,6 +278,8 @@ Naast de beperkingen, gelden er een aantal implicaties:
     Waarmee de spanning alleen maar toeneemt door de lineair toenemende waarde van $A^{\rm{a}}$.
 
     ::::::
+
+    Voor diagonale gedeeltes blijkt ook een parabolisch verloop te gelden.
 
 -   Aangezien de schuifspanningsverdeling niet meer zo simpel is, ligt het maximum van de schuifspanningen niet altijd meer bij het normaalkrachtencentrum. Bij het normaalkrachtencentrum is het statisch moment nog wel het grootst, die lineair schaalt met de grootte schuifspanning. Maar bij een smaller deel van de doorsnede kan de schuifspanningen alsnog groter worden, die invers schaalt met de grootte van de schuifspanning.
 
@@ -333,7 +336,7 @@ Naast de beperkingen, gelden er een aantal implicaties:
 
     :::::
     
-    Bij een dubbele snede dient deze altijd symmetrisch (ten opzichte van de symmetrische belastingsituatie) te zijn zodat de aanname van $\sigma_{zx} \left(x, y \right) = \sigma_{zx,\rm{gem}}$ blijft gelden.
+    Bij een meervourdige snede moet de aanname van $\sigma_{zx} \left(x, y \right) = \sigma_{zx,\rm{gem}}$ nog wel blijven gelden. Dat houdt in ieder geval in dat deze altijd symmetrisch (ten opzichte van de symmetrische belastingsituatie) moet zijn, maar ook dat voor complexere doorsnedes een afschuivend deel niet altijd mogelijk is.
 
     :::::{grid-center}
     
@@ -349,6 +352,14 @@ Naast de beperkingen, gelden er een aantal implicaties:
     :columns: auto
 
     ```{figure} ./instructie_data/delen_4.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
+    ```
+    ::::
+
+    ::::{grid-item-card} Geen snede mogelijk
+    :columns: auto
+
+    ```{figure} ./instructie_data/delen_5.svg
     :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear
     ```
     ::::
