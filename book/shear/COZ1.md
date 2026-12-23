@@ -43,13 +43,4 @@ Bepaal de lengte $a$ waarover voorzieningen moeten worden getroffen om de te gro
 ::::
 
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
