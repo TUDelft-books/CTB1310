@@ -43,6 +43,8 @@ parts:
   - file: shear_force_center/les.md
     sections:
     - file: shear_force_center/instructie.md
+    - file: shear_force_center/voorbeeld.md
+    - file: shear_force_center/extra_instructie.md
     - file: shear_force_center/lesoefening1.md
     - file: shear_force_center/extra_oefeningen.md
   - file: torsie_krachten/les.md

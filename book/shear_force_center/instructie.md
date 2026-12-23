@@ -1,10 +1,6 @@
 # Instructie
 
-Tot nu toe hebben we enkel gerekend aan buigende momenten. Echter, op en in sommige constructies komen ook wringende momenten voor. Waar buigende momenten om de lokale $y$- of $z$-as werken en zorgen voor verplaatsingen in de $z$ ($M_z$) en $y$ ($M_y$) richting, werken wringende momenten om de $x$-as van de doorsnede en zorgen voor rotaties om de $x$-as ($M_{\rm{t}}$, met de $\rm{t}$ van 'torsion'). Deze rotaties om de $x$-as noemen we verwringing.
-
-:::::{example}
-
-In onderstaande figuur is een voorbeeld gegeven van een doorsnede die wordt belast met een wringend moment $M_{\rm{t}}$ en daardoor verwringt.
+Tot nu toe hebben we enkel gerekend aan buigende momenten. Echter, op en in sommige constructies komen ook wringende momenten voor. Waar buigende momenten om de lokale $y$- of $z$-as werken en zorgen voor verplaatsingen in de $z$ ($M_z$) en $y$ ($M_y$) richting, werken wringende momenten om de $x$-as van de doorsnede en zorgen voor rotaties om de $x$-as ($M_{\rm{t}}$, met de $\rm{t}$ van 'torsion'). Deze rotaties om de $x$-as noemen we verwringing:
 
 ```{figure} ./instructie_data/torsion.png
 :bib: shear_force_center
@@ -12,272 +8,288 @@ In onderstaande figuur is een voorbeeld gegeven van een doorsnede die wordt bela
 :placement: caption
 :name: torsional_displacement
 :class: dark-light
+:width: 400px
 ```
 
-:::::
+Echter, voordat we gaan kijken naar het zogenaamde 'dwarskrachtencentrum', bekijken we eerst welke vervormingen kunnen plaatsvinden in een doorsnede bij belasting in $x$-richting en $z$-richting.
 
-## Model locatie dwarskrachtencentrum
+::::::{grid-center} 1
 
-Bij buiging hebben we het normaalkrachtencentrum gezien: het punt in de doorsnede waaromheen de momenten worden berekend en waarbij een normaalkracht geen kromming veroorzaakt. Op eenzelfde manier is er ook een dwarskrachtencentrum: het punt in de doorsnede waaromheen de wringende momenten worden berekend en waarbij een dwarskracht niet voor verwringing zorgt. Echter is er een gesloten afleiding voor de locatie van het dwarskrachtencentrum niet mogelijk zoals bij het normaalkrachtencentrum. We zullen bekijken waarom dat zo is en hoe we de locatie van het dwarskrachtencentrum dan wel kunnen bepalen op basis van experimentele data en aannames.
+:::::{grid-item-card} Vervormingen en spanningen door belasting in $x$-richting
 
-::::::{grid} 1 2 2 2
-:gutter: 1 1 1 2
+Voor een willekeurige belasting in $x$-richting kunnen we de volgende vervormingen onderscheiden:
 
-:::::{grid-item-card} Vervormingen door belasting in $x$-richting
-:columns: 12 12 4 4
+::::{grid-center}
 
-Over het algemeen zorgt een belasting in de $x$-richting naast extensie, met rek $\varepsilon$ en normaalspanningen $\sigma$:
+:::{grid-item-card} Extensie $\varepsilon$
+:columns: auto
 
 ```{figure} ./instructie_data/rek.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+:name: rek
 ```
 
-Ook voor buiging, met op infinitesimaal niveau kromming $\kappa$ en buigspanningen $\sigma$:
+:::
+
+:::{grid-item-card} Kromming $\kappa_z$
+:columns: auto
 
 ```{figure} ./instructie_data/kromming.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+:name: kromming
 ```
 
+:::
+
+::::
+
+Er kan ook nog kromming in de $y$-richting optreden, maar die richting houden we voor deze vergelijking even buiten beschouwing.
 
 :::::
 
-:::::{grid-item-card} Vervormingen door belasting in $z$-richting
-:columns: 12 12 8 8
+:::::{grid-item-card} Vervormingen en spanningen door belasting in $z$-richting
 
-Over het algemeen zorgt een belasting in de z- of y-richting naast afschuiving, met afschuifrekken $\gamma$ en schuifspanningen $\tau$ (die we beide over het algemeen verwaarlozen):
+Voor een willekeurige belasting in $z$-richting kunnen we de volgende vervormingen onderscheiden:
 
+::::{grid-center}
+
+:::{grid-item-card} Afschuiving $\gamma_z$
+:columns: auto
 ```{figure} ./instructie_data/gamma_z.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+:name: gamma_z
 ```
 
-Ook voor verwringing, $\chi$, en schuifspanningen $\tau$. Deze rekken en spanningen zijn echter meestal niet verwaarloosbaar:
+Deze vervorming wordt  
+meestal verwaarloosd.
+:::
+
+:::{grid-item-card} Verwringing $\chi$
+:columns: auto
 
 ```{figure} ./instructie_data/gamma_t.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+:name: gamma_t
 ```
 
-Daarnaast hebben we ook nog de schuifspanningen $\tau$ ten gevolge van buiging en de kromming $\kappa$ van opeenvolgende doorsnedes zoals we die al kennen uit de vorige lessen:
+:::
 
-```{figure} ./instructie_data/kromming_tau.svg
+:::{grid-item-card} Kromming $\kappa_z$
+:columns: auto
+
+```{figure} ./instructie_data/kromming.svg
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+:name: kromming_2
 ```
 
-Uit experimenten zijn de de draaiing van een doorsnede en buiging duidelijk zichtbaar.
+:::
+::::
 
-::::{example}
+:::::
+::::::
 
-In onderstaande figuur is een voorbeeld getoond van een doorsnede die belast wordt in de $z$-richting waarbij zowel buiging als verwringing van de doorsnede optreedt.
+Deze vervormingen kunnen zichtbaar gemaakt worden in een experiment waarbij we balkjes die slechts in één richting symmetrisch als uitkragend ligger belasten met een kracht op het uiteinde:
 
-```{figure} ./instructie_data/C5-A2a-1-300x258.jpeg
+```{figure} ./instructie_data/C5-A1.jpg
 :bib: shear_force_center
 :show: author, license, copyright, source, date
 :placement: caption
+:class: dark-light
+:width: 400px
 :name: shear_center_fig_1
-:class: dark-light
 ```
 
+Uit dat experiment blijkt echter iets bijzonders, er is een punt waar:
+
+::::::{grid-center} 1 2 2 2
+:::::{grid-item}
+-   We de dwarskracht kunnen laten aangrijpen op een punt zodat deze geen verwringing veroorzaakt. In onderstaande figuur wordt de doorsnede belast met treedt er alleen kromming op omdat het uiteinde van het balkje alleen verticaal zakt:
+    ```{figure} ./instructie_data/C5-A2b-300x262.jpeg
+    :bib: shear_force_center
+    :show: author, license, copyright, source, date
+    :placement: caption
+    :name: shear_center_fig_2
+    :class: dark-light
+    ```
+:::::
+:::::{grid-item}
+-   Als we ook een wringend moment introduceren er geen extra kromming optreedt. In onderstaande figuur wordt de doorsnede belast met wringend moment en een gelijke dwarskracht, waarbij zowel de kromming als de verwringing zichtbaar zijn. De verwringing is zichtbaar aan de verdraaiing van de doorsnede. Echter treedt echter geen extra kromming op ten opzichte van de situatie met alleen de dwarskracht:
+    ```{figure} ./instructie_data/C5-A2c.jpg
+    :bib: shear_force_center
+    :show: author, license, copyright, source, date
+    :placement: caption
+    :class: dark-light
+    ```
+:::::
+::::::
+
+Dat punt is het dwarskrachtencentrum, welke we in deze instructie gaan afleiden. We zullen dat eerst doen voor algemene doorsnedes waarbij we een vergelijkbare afleiding proberen te volgen als met het normaalkrachtencentrum met behulp van de constitutieve relaties. We zullen zien dat die afleiding niet werkt. Vervolgens volgen we de afleiding voor doorsnedes waar het schuifspanningsprofiel wel volledig kunnen modelleren.
+
+## Model dwarskrachtencentrum op basis van constitutieve relaties
+
+We beginnen dus met het model op basis van de constituties relaties, die het verband leggen tussen snedekrachten en vervormingen op doorsnedeniveau. We maken hier een vergelijking tussen de vervormingen bij belasting in $x$-richting (waarvoor de relaties bekend zijn) en $z$-richting (waarvoor de relaties nog niet bekend zijn). We zullen zien dat er een groot verschil is tussen deze twee situaties.
+
+::::::{grid-center} 1 2 2 2
+
+:::::{grid-item-card} Relatie tussen snedekrachten en vervormingen bij belasting in $x$-richting
+:columns: 12 12 6 6
+
+De relatie tussen snedekrachten tussen normaalkracht, moment, rek en kromming kan voor een willekeurige referentiepunt worden uitgedrukt:
+
+```{figure-start} ./instructie_data/N_willekeurig.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+```
+- $\bar{M}_{\bar{z}} = ES_{\bar{z}} \bar{\varepsilon} + EI_{\bar{zz}} \kappa_{\bar{z}}$
+- $\bar{N} = EA \bar{\varepsilon} + ES_{\bar{z}} \kappa_{\bar{z}}$
+```{figure-end}
+```
+
+:::{note}
+De vervormingen zijn niet getoond in dit figuur, maar beide vervormingen zijn gelijktijdig: [rek](#rek) en [kromming](#kromming).
+:::
+
+We kunnen met de relatie $z_{\rm{N.C.}} = \cfrac{S_z}{A}$ het punt vinden waarop $S_z = 0$. Als we dat punt (het normaalkrachtencentrum) als referentiepunt nemen, zijn de twee snedekrachten en de vervormingen ongekoppeld:
+
+::::{grid-center}
+
+:::{grid-item}
+:columns: auto
+
+```{figure-start} ./instructie_data/N_NC_1.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+```
+$M_z = \cancel{ES_z \varepsilon} + EI_{zz} \kappa_z$
+```{figure-end}
+```
+
+:::
+:::{grid-item}
+:columns: auto
+
+```{figure-start} ./instructie_data/N_NC_2.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+```
+$N = EA \varepsilon + \cancel{ES_z \kappa_z}$
+```{figure-end}
+```
+
+:::
 ::::
+
+Het normaalkrachtencentrum is dus een handig punt om ons referentiepunt te maken:
+
+- We laten hier de normaalkracht aangrijpen zodat deze geen kromming en daarmee ook extra buigende momenten veroorzaakt.
+- We rekenen het buigend moment uit ten opzichte van dit punt zodat deze geen rek veroorzaakt en daarmee ook geen extra normaalkracht.
+
+:::::
+
+:::::{grid-item-card} Niet-bestaande relatie tussen snedekrachten en vervormingen bij belasting in $z$-richting
+:columns: 12 12 6 6
+
+Een zelfde aanpak zouden we kunnen proberen voor om een relatie te vinden tussen dwarskracht, wringend moment, afschuifrekken, verwringing en kromming voor een willekeurig referentiepunt. Echter, het is wiskundig niet mogelijk om dit verband op te lossen voor een willekeurige doorsnede:
+
+```{figure-start} ./instructie_data/V_willekeurig.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+```
+- $V_{\bar{z}} = ... \gamma_{\bar{z}} + ...  \bar{\chi} + ...  \kappa_{\bar{z}}$
+- $\bar{M}_{\rm{t}} = ... \gamma_{\bar{z}} + ... \bar{\chi} + ... \kappa_{\bar{z}}$
+```{figure-end}
+```
+
+:::{note}
+Wederom zijn de vervormingen zijn niet getoond in dit figuur, maar alle vervormingen treden gelijktijdig: [verwringing](#gamma_t) en [kromming](#kromming_2), waarbij [afschuiving](#gamma_z) wordt verwaarloosd.
+:::
+
+**Áls** het verband wel zou bestaan zouden we we dezelfde logica kunnen toepassen op een punt te vinden waarop geldt $... \gamma + ...  \chi = 0$ én $...  \chi + ... \kappa_z = 0$. Bij dat punt (het dwarskrachtencentrum) zouden de snedekrachten en vervormingen ongekoppeld zijn:
+
+::::{grid-center}
+
+:::{grid-item}
+:columns: auto
+
+```{figure-start} ./instructie_data/V_DC_1.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+```
+$M_{\rm{t}} = \cancel{...  \gamma} + ... \chi + \cancel{...  \kappa_z}$
+```{figure-end}
+```
+
+:::
+
+:::{grid-item}
+:columns: auto
+
+```{figure-start} ./instructie_data/V_DC_2.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+```
+$V_z = \cancel{... \gamma + ... \chi} + ...  \kappa_z$
+```{figure-end}
+```
+
+:::
+::::
+
+Op basis van onze wiskundige relaties kunnen we dus **niet** bewijzen dat er een punt is waar de snedekrachten in $z$-richting en de vervormingen ongekoppeld zijn. **Als** dat wel gelukt was hadden we met het dwarskrachtencentrumeen nieuw referentiepunt:
+
+- We hadden hier de dwarskracht kunnen laten aangrijpen zodat deze geen verwringing en daarmee ook geen extra wringende momenten zou veroorzaken.
+- We hadden het wringende moment ten opzichte van dit punt kunnen uitrekenen zodat deze geen kromming veroorzaakt en daarmee ook geen extra dwarskracht.
 
 :::::
 ::::::
 
-::::::{grid} 1 2 2 2
-:gutter: 1 1 1 2
+Wiskundig kunnen we dit probleem dus niet oplossen. 
 
-:::::{grid-item-card} Normaalkrachtencentrum volgt uit constitutieve relaties
-:columns: 12 12 4 4
+## Model dwarskrachtencentrum op basis van resultantes
 
-Om de plek van het normaalkrachtencentrum te vinden kunnen we de relatie tussen normaalkracht, moment, rek en kromming uitdrukken voor een willekeurige referentiepunt. Dat geeft onder andere $N = EA \epsilon + ES_z \kappa_z$:
+Als alternatief model kunnen we kijken naar doorsnedes waarvan het volledige schuifspanningsprofiel bekend is. We hebben eerder gezien dat ons schuifspanningsmodel voor schuifspanningen ten gevolge van buiging aan veel eisen moet voldoen. Als dat het geval is hebben we een relatie tussen snedekrachten $V_z$ en spanningen $\tau$. 
 
-```{figure} ./instructie_data/N_willekeurig.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-Als we als referentiepunt voor deze relatie het normaalkrachtencentrum nemen is deze per definitie $S_z = 0$, dus zorgt een normaalkracht inderdaad enkel voor rek en niet voor kromming:
-
-```{figure} ./instructie_data/N_NC.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-:::::
-
-:::::{grid-item-card} Dwarskrachtencentrum volgt **niet** uit constitutieve relaties
-:columns: 12 12 8 8
-
-Een zelfde aanpak zouden we kunnen proberen voor om een relatie te vinden tussen dwarskracht, wringend moment, afschuifrekken, verwringing en kromming voor een willekeurig referentiepunt. Echter, er is geen algemene vergelijking om dit verband te vinden. Als de vergelijkingen er zou zijn zou die de vorm hebben: $V = \underbrace{... \cdot \gamma}_{\rm{verwaarloosd}} + ... \cdot \chi + ... \cdot \kappa_z$.
-
-```{figure} ./instructie_data/V_willekeurig.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-Als we dezelfde logica zouden toepassen zou het dwarskrachtencentrum het punt zijn waar alleen de term met de kromming overblijft, oftewel: $V = \underbrace{... \cdot \gamma + ... \cdot \chi}_{\rm{=} \, 0} + ... \cdot \kappa_z$.
-
-```{figure} ./instructie_data/V_DC.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-Uit experimenten blijkt dat er een punt is waar dit geldt, maar er is geen algemene afleiding mogelijk zoals bij het normaalkrachtencentrum en dus ook geen formule voor het bepalen van de locatie van het dwarskrachtencentrum.
-
-::::{example}
-
-Hieronder is een voorbeeld getoond van een doorsnede die belast wordt met enkel een dwarskracht en waarbij enkel buiging optreedt en geen verwringing.
-
-```{figure} ./instructie_data/C5-A2b-300x262.jpeg
-:bib: shear_force_center
-:show: author, license, copyright, source, date
-:placement: caption
-:name: shear_center_fig_2
-:class: dark-light
-```
-::::
-
-:::::
-::::::
-
-:::::::{grid} 1 2 2 2
-:gutter: 1 1 1 2
+:::::::{grid-center} 1 2 2 2
 
 ::::::{grid-item-card} Normaalkrachtencentrum als resultante normaalspanningen
-:columns: 12 12 4 4
 
-Bij een belasting in het normaalkrachtencentrum is er dus enkel rek en geen buiging. De ligging van het normaalkrachtencentrum nu gecontroleerd worden door deze gelijk te stellen aan het aangrijpingspunt van de resultante ({numref}`fig:normal_force_center_force`) van de normaalspanningen ({numref}`fig:normal_force_center_stresses`).
-
-::::{grid-center} 2 2 2 2
-
-:::{grid-item}
-:columns: auto
-
-```{figure} ./instructie_data/NC_2.svg
-:name: fig:normal_force_center_force
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-:::
-
-:::{grid-item}
-:columns: auto
+Als we de normaalspanningen ten gevolge van enkel een willekeurige normaalkracht uitrekenen $\left( \text{ met } \cfrac{N}{A} \right)$ krijgen we een herkenbare verdeling.
 
 ```{figure} ./instructie_data/NC_1.svg
-:name: fig:normal_force_center_stresses
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
 ```
 
-:::
+Van deze uniforme verdeling van normaalspanningen weten we dat daar geen buigend moment aanwezig is.
 
-::::
+Het normaalkrachtencentrum kunnen we dan ook vinden door de ligging van de resultante van de normaalspanningen te bepalen. De definitie van het normaalkrachtencentrum was namelijk: Het punt waar de normaalkracht aangrijpt (de resultante van de normaalspanningen) zonder dat dat extra buigende momenten veroorzaakt. Dus andersom geldt dan ook: als we een spanningsprofiel nemen wat past bij de situatie zonder buigend moment, is de resultante van die spanningen het normaalkrachtencentrum:
 
-In dit geval zijn er geen buigspanningen.
+```{figure} ./instructie_data/NC_2.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+```
 
 ::::::
 
 ::::::{grid-item-card} Dwarskrachtencentrum als resultante schuifspanningen
-:columns: 12 12 8 8
 
-Hoewel we enkel experimenteel weten dat er een punt is waar een dwarskracht enkel voor buiging zorgt, kunnen we de ligging van het dwarskrachtencentrum wel vinden door deze gelijk te stellen aan het aangrijpingspunt van de resultante ({numref}`fig:shear_center_force`) van de schuifspanningen ({numref}`fig:shear_center_stresses`) ten gevolge van enkel buiging.
-
-::::{grid-center} 2 2 2 2
-
-:::{grid-item}
-:columns: auto
-
-```{figure} ./instructie_data/DC_2.svg
-:name: fig:shear_center_force
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-:::
-
-:::{grid-item}
-:columns: auto
+Op vergelijkbare wijze kunnen we het dwarskrachtencentrum vinden door de schuifspanningen ten gevolge van een willekeurige dwarskracht uit te rekenen $\left( \text{ met } \cfrac{\left|V_z S_z^{\left(\rm{a}\right)}\right|}{b I_{zz}} \right)$, daarmee krijgen we een herkenbare verdeling:
 
 ```{figure} ./instructie_data/DC_1.svg
-:name: fig:shear_center_stresses
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
 ```
 
-:::
+Van deze verdeling weten we dat die hoort bij de situatie waarbij er geen verwringing optreedt.
 
-::::
 
-We kunnen echter niet garanderen dat er geen afschuiving- of schuifspanningen ten gevolge van afschuiving of verwringing aanwezig zijn in de doorsnede.
+Het dwarskrachtencentrum kunnen we dan ook vinden door de ligging van de resultante van de schuifspanningen te bepalen. De definitie van het dwarskrachtencentrum was namelijk: Het punt waar de dwarskracht aangrijpt (de resultante van de schuifspanningen) zonder dat dat extra wringende momenten veroorzaakt. Dus andersom geldt dan ook: als we een spanningsprofiel nemen wat past bij de situatie zonder wringend moment, is de resultante van die spanningen het dwarskrachtencentrum:
+
+```{figure} ./instructie_data/DC_2.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+```
+
+Aangezien de dwarskracht geen aangrijpingspunt heeft, maar enkel een werklijn, kan op basis van een enkele dwarskracht enkel de werklijn van de resulante van de schijfspanningen gevonden worden. Voor het daadwerkelijke dwarskrachtencentrum kan een willekeurige dwarskracht gebruikt worden met een andere werklijn. Daarmee kan het snijpunt van de twee werklijnen gevonden worden, dat is het dwarskrachtencentrum.
 
 ::::::
 :::::::
 
-## Implicaties model dwarskrachtencentrum
+Ons model op basis van resultantes heeft een grote beperking: We kunnen het model enkel toepassen op doorsnedes waarbij het volledige schuifspanningsprofiel bekend is, anders kunnen we de resultante niet bepalen.
 
-### Volledige symmetrische doorsnedes
-We hebben gevonden dat we het dwarskrachtencentrum kunnen vinden door de locatie te vinden van de resultante van de schuifspanningen. Voor volledig symmetrische doorsnedes betekent dit dat het dwarskrachtencentrum in het midden ligt, ook al is het niet mogelijk om de schuifspanning te bepalen.
+-   Het berekenen van de resultante van de schuifspanningen ten gevolge van buiging kan enkel gedaan worden voor simpele symmetrische dikwandige of dunwandige doorsneden waarbij de schuifspanningen benaderd kunnen worden met het model afgeleid in de vorige lessen.
 
-Deze volledige symmetrische doorsnedes zijn de enige doorsnedes waarbij het dwarskrachtencentrum op dezelfde plek ligt als het normaalkrachtencentrum.
-
-::::::{example}
-
-Voor de volgende twee doorsnedes is dat het geval:
-
-::::{grid-center} 2 2 2 2
-
-:::{grid-item}
-:columns: auto
-
-```{figure} ./instructie_data/DC_rond_1.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-:::
-
-:::{grid-item}
-:columns: auto
-
-```{figure} ./instructie_data/DC_rond_2.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-:::
-::::
-
-::::::
-
-### Gedeeltelijk symmetrische doorsnedes
-
-Voor doorsnedes die slechts in één richting symmetrisch is ligt het dwarskrachtencentrum op de symmetrieas. Voor de andere richting moet de locatie bepaald worden door de resultante van de schuifspanningen in die richting te bepalen. Het snijpunt van de symmetrieas en de werklijn van de resultante is dan het dwarskrachtencentrum.
-
-::::::{example}
-
-De volgende twee doorsnedes zijn symmtrisch in de $z$-richting, het dwarskrachtencentrum ligt dan op de symmetrieas.
-
-::::{grid-center} 2 2 2 2
-
-:::{grid-item}
-:columns: auto
-
-```{figure} ./instructie_data/DC_symmetrie_1.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-:::
-
-:::{grid-item}
-:columns: auto
-
-```{figure} ./instructie_data/DC_symmetrie_2.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-:::
-::::
-
-::::::
-
-### Schuifspanningsmodel niet geldig
-
-Het berekenen van de resultante van de schuifspanningen ten gevolge van buiging kan enkel gedaan worden voor simpele symmetrische dikwandige of dunwandige doorsneden waarbij de schuifspanningen benaderd kunnen worden met het model afgeleid in de vorige lessen.
-
-::::::{example}
-
-Voor de volgende doorsnedes is ons schuifspanningsmodel maar beperkt geldig, dus kunnen we de locatie van het dwarskrachtencentrum niet exact bepalen. Echter geldt vanwege symmetrie nog wel dat het dwarskrachtencentrum ergens op de symmetrieas ligt.
-
-::::{grid-center} 2 2 2 2
+::::{grid-center}
 
 :::{grid-item}
 :columns: auto
@@ -298,240 +310,99 @@ Voor de volgende doorsnedes is ons schuifspanningsmodel maar beperkt geldig, dus
 :::
 ::::
 
-::::::
+Enkel in het geval van symmetrie is het volledige schuifspanningprofiel niet altijd nodig:
 
-### Dunwandige doorsnedes met twee rechte randen
-Voor simpele dunwandige doorsnedes bestaand uit slechts twee rechte randen kan het dwarskrachtencentrum direct gevonden worden omdat de resultante van de schuifspanningen dan altijd aangrijpt in het verbindingspunt van de twee randen.
+-   Voor volledig symmetrische doorsnedes moet het dwarskrachtencentrum in het midden ligt, anders krijgen we een asymmetrisch dwarskrachtencentrum voor een symmetrische doorsnede:
 
-::::::{example}
+    ::::{grid-center}
 
-Voor de twee doorsnedes hieronder geldt dat het dwarskrachtencentrum direct gevonden kan worden.
+    :::{grid-item}
+    :columns: auto
 
-::::{grid-center} 2 2 2 2
+    ```{figure} ./instructie_data/DC_rond_1.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+    ```
 
-:::{grid-item}
-:columns: auto
+    :::
 
-```{figure} ./instructie_data/dunwandig_DC_1.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
+    :::{grid-item}
+    :columns: auto
 
-:::
+    ```{figure} ./instructie_data/DC_rond_2.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+    ```
 
-:::{grid-item}
-:columns: auto
+    :::
+    ::::
 
-```{figure} ./instructie_data/dunwandig_DC_2.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
+-   Voor doorsnedes die slechts in één richting symmetrisch zijn ligt het dwarskrachtencentrum op de symmetrieas. Voor de andere richting moet de locatie nog steeds bepaald worden met het model op basis van resultantes.
 
-:::
-::::
+    ::::{grid-center}
 
-::::::
+    :::{grid-item}
+    :columns: auto
 
-Daarmee kunnen we de volgende aanpak beschrijven voor het bepalen van het dwarskrachtencentrum:
+    ```{figure} ./instructie_data/DC_symmetrie_1.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+    ```
 
-::::::{stappenplan} Dwarskrachtencentrum
-:name: alg:dc
+    :::
 
-1. Voor elke richting die geen symmetrieas heeft:
-2. Bepaal voor een willekeurige snedekracht in die richting het schuifspanningsverloop in de doorsnede ten gevolge van enkel buiging.
-3. Bepaal de werklijn van de resultante van deze schuifspanningen.
-4. Het dwarskrachtencentrum is het snijpunt van deze werklijn met de symmetrieas (indien aanwezig) of de werklijn in de andere richting.
+    :::{grid-item}
+    :columns: auto
 
-::::::
+    ```{figure} ./instructie_data/DC_symmetrie_2.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+    ```
 
-## Voorbeeld
+    :::
+    ::::
 
-Het bepalen van het dwarskrachtencentrum wordt getoond in het volgende voorbeeld.
+Daarnaast zijn er nog een aantal implicaties van dit model:
 
-::::::{example}
+-   Waar bij het normaalkrachtencentrum de waarde van de spanning wegvalt uit de locatie van de resultante is dat voor schuifspanningen niet het geval.
 
-Gegevens is de volgende constructie en doorsnede:
+    Voor normaalspanningen geldt dat de ligging van de resultante volgt uit $z_{\rm{resultante}} = \cfrac{\int_A \sigma z \, dA}{\int_A \sigma \, dA}$ en $y_{\rm{resultante}} = \cfrac{\int_A \sigma y \, dA}{\int_A \sigma \, dA}$. Voor een uniforme spanning valt de $\sigma$ uit de integraal en kan weggestreept worden, dat geeft: $\cfrac{S_z}{A}$ en $\cfrac{S_y}{A}$.
 
-::::{grid-center} 2 2 2 2
+    De werklijn van de resultante van de schuifspanningen ten gevolge van een verticale dwarskracht volgt uit  $y_{\rm{resultante}} = \cfrac{\int_A \tau\left(y,z\right) y  \, dA}{\int_A \tau \left(y,z\right) \, dA}$. Omdat de spanning niet uniform verdeeld is is dat niet zomaar te versimpelen tot $\cfrac{S_y}{A}$. Daarom blijft het berekenen van het dwarskrachtencentrum altijd meer werk dan het berekenen van het normaalkrachtencentrum.
 
-:::{grid-item}
-:columns: auto
+-   Voor simpele dunwandige doorsnedes bestaand uit slechts twee rechte randen kan het dwarskrachtencentrum direct gevonden worden. De schuifspanningen lopen namelijk voor elke willekeurige belastingsituatie in de richting van de wanden. De werklijnen van de resultante van deze schuifspanningen lopen dus ook in de richting van de wanden, waarvan het snijpunt direct vast staat.
 
-```{figure} ./instructie_data/constructie.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-:::
+    ::::{grid-center}
 
-:::{grid-item}
-:columns: auto
+    :::{grid-item}
+    :columns: auto
 
-```{figure} ./instructie_data/doorsnede.svg
-:class: sticky-margin
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-:::
+    ```{figure} ./instructie_data/dunwandig_DC_1.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+    ```
 
-::::
+    :::
 
-De doorsnede is symmetrisch in de $y$-richting, maar niet in de $z$-richting. We weten daarmee dat het dwarskrachtencentrum op de verticale symmetrieas ligt:
+    :::{grid-item}
+    :columns: auto
 
-```{figure} ./instructie_data/voorbeeld_symmetrie.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
+    ```{figure} ./instructie_data/dunwandig_DC_2.svg
+    :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+    ```
 
-Om de ligging op de symmetrieas te bepalen moeten we de schuifspanningen ten gevolge van kromming in de $y$-richting bepalen. De grootte van de kromming is niet relevant omdat we enkel de werklijn van de resultante zoeken. In ons schuifspanningsmodel kunnen we dus een willekeurige waarde kiezen voor de dwarskracht in de $y$-richting. We kiezen hiervoor een waarde van $128 \, \rm{kN}$, enkel omdat deze waarde op mooie gehele waardes uitkomt. Over het algemeen weet je dat niet bij een berekening.
+    :::
+    ::::
 
-Als we een dwarskracht in de $y$-richting op deze doorsnede aannemen kunnen we zonder een berekening te maken al het volgende zeggen over de schuifspanningen in de verschillende delen van de doorsnede:
+### Stappenplan
 
-- Op de vrije uiteindes van de flens is de schuifspanning gelijk aan 0
-- De verticale flens zal een lineair verloop van de schuifspanning hebben in de verticale richting.
-- Het horizontale lijf zal een parabolisch verloop van de schuifspanning hebben in de horizontale richting.
-- Het maximum van de schuifspanning zit ter breedte van het normaalkrachtencentrum die op de symmetrieas ligt omdat daar het statisch moment van het afschuivend gedeelte het grootst is.
-- Vanwege de stroming van de schuifstroom zal de schuifspanning vanuit de vrije uiteindes naar het lijf stromen, daar samenvoegen en in de andere flenzen weer splitsen en naar de vrije uiteindes stromen.
+Nu we het model vasgesteld hebben, kunnen we de volgende aanpak beschrijven voor het bepalen van het dwarskrachtencentrum.
 
-```{figure} ./instructie_data/voorbeeld_verloop.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
+::::::{stappenplan}
 
-Om de daadwerkelijke waardes te berekenen hebben we in ieder geval het traagheidsmoment $I_{yy}$ nodig. De hoogte van het zwaartepunt in de $z$-richting hebben we daarvoor niet nodig.
+1. Identificeer de symmetrieassen van de doorsnede.
+2. Voor elke richting die geen symmetrieas heeft:
 
-$$
-\begin{align*}
-I_{yy} = & 2 \cdot \left(\underbrace{\cfrac{1}{12}\cdot \left(160+40\right)\cdot 8^3}_{\rm{wordt}   \, \rm{verwaarloosd}} +\left(40+160\right) \cdot 8 \cdot  200^2 \right)\ \\
-& + \cfrac{1}{12}\cdot 8 \cdot 400^3\\
-\approx & 170.\bar{6} \cdot 10^6 \, \rm{mm^4}
-\end{align*}
-$$
+   {style=lower-roman}
+   1. Bepaal voor een willekeurige snedekracht in die richting het schuifspanningsverloop in de doorsnede ten gevolge van enkel buiging.
+   2. Bepaal de werklijn van de resultante van deze schuifspanningen.
 
-Uit het eerder bepaalde verloop blijkt dat een aantal punten interessant zijn om de schuifspanning te bepalen:
-
-- Ter breedte van het normaalkrachtencentrum
-- Rondom de aansluiting van het lijf met de flens
-
-Beginnend met de schuifspanning op het afschuifvlak net boven de aansluiting van het lijf met de flens:
-
-```{figure} ./instructie_data/S1.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-$$
-\begin{align*}
-S_{y}^{\rm{a}} &= 8 \cdot 40 \cdot \left(-200\right) = -64000 \, \rm{mm^3} \\
-\tau &\approx \cfrac{\left| 128000 \cdot \left(-64000\right)\right|}{8 \cdot  170.\bar{6} \cdot 10^6 } \approx 6 \, \rm{MPa}
-\end{align*}
-$$
-
-Vervolgens de schuifspanning op het afschuifvlak net onder de aansluiting van het lijf met de flens:
-
-```{figure} ./instructie_data/S2.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-$$
-\begin{align*}
-S_{y}^{\rm{a}} &= 8 \cdot 160 \cdot \left(-200\right) = -256000 \, \rm{mm^3} \\
-\tau &\approx \cfrac{\left| 128000 \cdot \left(-256000\right)\right|}{8 \cdot  170.\bar{6} \cdot 10^6 } \approx 24 \, \rm{MPa}
-\end{align*}
-$$
-
-Vervolgens de schuifspanning op het afschuifvlak net links van de aansluiting van het lijf met de flens:
-
-```{figure} ./instructie_data/S3.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-$$
-\begin{align*}
-S_{y}^{\rm{a}} &= -64000 + \left(-256000\right) = -320000 \, \rm{mm^3} \\
-\tau &\approx \cfrac{\left| 128000 \cdot \left(-320000\right)\right|}{8 \cdot  170.\bar{6} \cdot 10^6 } \approx 30 \, \rm{MPa}
-\end{align*}
-$$
-
-En tot slot de schuifspanning op het afschuifvlak ter breedte van het normaalkrachtencentrum:
-
-```{figure} ./instructie_data/S4.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-$$
-\begin{align*}
-S_{y}^{\rm{a}} &= -320000 + 8 \cdot 200 \cdot \left(-100\right) = -480000 \, \rm{mm^3} \\
-\tau &\approx \cfrac{\left| 128000 \cdot \left(-480000\right)\right|}{8 \cdot  170.\bar{6} \cdot 10^6 } \approx 45 \, \rm{MPa}
-\end{align*}
-$$
-
-Dit geeft het volgende schuifspanningsverloop:
-
-```{figure} ./instructie_data/conclusie.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
-```
-
-Om de locatie van het dwarskrachtencentrum te bepalen moeten we nu de werklijn van de resultante van deze schuifspanningen bepalen. Daarvoor kunnen we eerst de resultante kracht op elk deel van de doorsnede bepalen:
-
-```{figure} ./instructie_data/resultantes.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
-```
-
-Beginnend met $F_1$, de kracht op het bovenste deel van de flens is:
-
-$$
-F_1 \approx \frac{1}{2} \cdot 8 \cdot 40 \cdot 6 \approx 960 \, \rm{N}
-$$
-
-Vervolgens $F_2$, de kracht op het onderste deel van de flens is:
-
-$$
-F_2 \approx \frac{1}{2} \cdot 8 \cdot 160 \cdot 24 \approx 15360 \, \rm{N}
-$$
-
-Vervolgens $F_3$, de kracht op het linker deel van het lijf is. Deze kan bepaald worden door de schuifspanningsverdeling op te delen in een rechthoek en parabolisch deel:
-
-```{figure} ./instructie_data/parabool.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
-```
-
-$$
-F_3 \approx 8 \cdot 400 \cdot 30 + \frac{2}{3} \cdot 8 \cdot 400 \cdot \left(45-30\right) \approx 128000 \, \rm{N}
-$$
-
-:::::{note}
-Deze waarde had je ook kunnen vinden door gelijk te stellen aan de totale dwarskracht van $128 \, \rm{kN}$: het lijf draagt immers de volledige dwarskracht in $y$-richting.
-:::::
-
-Vervolgens kan de werklijn van de resultante gevonden worden. De totale kracht is $128 \, \rm{kN}$ in horizontale richting en $0 \, \rm{N}$ in verticale richting. De werklijn kan daarmee gevonden worden:
-
-```{figure} ./instructie_data/werklijn_onb.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
-```
-
-$$
-\begin{align*}
-\left. \sum T \right| _{\rm{lijf}}^{\rm{spanningen}} &= \left. \sum T \right| _{\rm{lijf}}^{128 \, \rm{kN}}\\
--128 \cdot z_{\rm{D.C.}} &= 0.96 \cdot 200 + 0.96 \cdot 200 - 15.36 \cdot 200 - 15.36 \cdot 200 \\
-z_{\rm{D.C.}} &= 45 \, \rm{mm}
-\end{align*}
-$$
-
-Dus de horizontale werklijn van de resultante van de schuifspanningen grijpt $45 \, \rm{mm}$ boven het lijf aan:
-
-```{figure} ./instructie_data/werklijn_bek.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
-```
-
-Daarmee kan de locatie van het dwarskrachtencentrum worden bepaald door het snijpunt van deze werklijn met de symmetrieas te bepalen:
-
-```{figure} ./instructie_data/DC_oplossing.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_dunwandig
-```
+3. Het dwarskrachtencentrum is het snijpunt van deze werklijn met de symmetrieas (indien aanwezig) of de werklijn in de andere richting.
 
 ::::::
 
-```{hide-sticky-margin}
-```
-
-## Alternatieve afleiding
-In hoofdstuk 5.5 van het boek Mechanica, spanningen, vervormingen en verplaatsingen {cite:p}`Hartsuijker2013` wordt er gesproken over 'geen torsie'. Dit moet geïnterpreteerd worden als geen draaiing van de doorsnede. Het betekent niet dat er geen torsieafschuifrek is. Later wordt ook gesteld dat er enkel spanningen ten gevolge van buiging optreden als de dwarskracht in het dwarskrachtencentrum aangrijpt, dat kan niet zomaar gesteld worden zoals hierboven beschreven.
-
-## Meer voorbeelden
-In hoofdstuk 5.5 van het boek Mechanica, spanningen, vervormingen en verplaatsingen {cite:p}`Hartsuijker2013` worden meer voorbeelden gegeven van het bepalen van het dwarskrachtencentrum.
-
-## Instructies in collegevorm
-Dit onderwerp is [in les 8](https://collegerama.tudelft.nl/Mediasite/Channel/public-ctb1310/watch/197a0582e28f4491b77d90db256fde721d) gepresenteerd in collegevorm van 8:50 tot 58:00.
