@@ -11,7 +11,7 @@ Tot nu toe hebben we enkel gerekend aan buigende momenten. Echter, op en in somm
 :width: 400px
 ```
 
-Echter, voordat we gaan kijken naar het zogenaamde 'dwarskrachtencentrum', bekijken we eerst welke vervormingen kunnen plaatsvinden in een doorsnede bij belasting in $x$-richting en $z$-richting.
+Voordat we gaan kijken naar het zogenaamde 'dwarskrachtencentrum', maken we eerst een overzicht van welke vervormingen kunnen plaatsvinden in een doorsnede bij belasting in $x$-richting en $z$-richting.
 
 ::::::{grid-center} 1
 
@@ -88,7 +88,7 @@ meestal verwaarloosd.
 :::::
 ::::::
 
-Deze vervormingen kunnen zichtbaar gemaakt worden in een experiment waarbij we balkjes die slechts in één richting symmetrisch als uitkragend ligger belasten met een kracht op het uiteinde:
+De vervormingen in de $z$-richting kunnen zichtbaar gemaakt worden in een experiment waarbij we balkjes die slechts in één richting symmetrisch als uitkragend ligger belasten met een kracht op het uiteinde:
 
 ```{figure} ./instructie_data/C5-A1.jpg
 :bib: shear_force_center
@@ -261,6 +261,8 @@ Het normaalkrachtencentrum kunnen we dan ook vinden door de ligging van de resul
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
 ```
 
+De normaalkracht heeft een aangrijpingspunt in de doorsnede: op een ander punt zou de normaalkracht een extra buigend moment veroorzaken. Daarom kan het normaalkrachtencentrum direct worden gevonden door de resultante van de normaalspanningen te bepalen.
+
 ::::::
 
 ::::::{grid-item-card} Dwarskrachtencentrum als resultante schuifspanningen
@@ -280,37 +282,16 @@ Het dwarskrachtencentrum kunnen we dan ook vinden door de ligging van de resulta
 :source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
 ```
 
-Aangezien de dwarskracht geen aangrijpingspunt heeft, maar enkel een werklijn, kan op basis van een enkele dwarskracht enkel de werklijn van de resulante van de schijfspanningen gevonden worden. Voor het daadwerkelijke dwarskrachtencentrum kan een willekeurige dwarskracht gebruikt worden met een andere werklijn. Daarmee kan het snijpunt van de twee werklijnen gevonden worden, dat is het dwarskrachtencentrum.
+Er is echter nog wel een probleem. De dwarskracht heeft namelijk geen aangrijpingspunt in de doorsnede maar enkel een werklijn: als de dwarskracht op ander punt zou aangrijpen over dezelfde werklijn is het schuifspanningsprofiel exact hetzelfde. Op basis van een enkele dwarskracht kan daarom ook alleen maar een werklijn van de resultante van de schijfspanningen gevonden worden. Voor het daadwerkelijke dwarskrachtencentrum kan een willekeurige dwarskracht gebruikt worden met een andere richting, leidend tot een nieuwe werklijn van de resultante van de bijbehorende schuifspanningen. Het snijpunt van de twee werklijnen is dan het dwarskrachtencentrum:
+
+```{figure} ./instructie_data/DC_3.svg
+:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
+```
 
 ::::::
 :::::::
 
-Ons model op basis van resultantes heeft een grote beperking: We kunnen het model enkel toepassen op doorsnedes waarbij het volledige schuifspanningsprofiel bekend is, anders kunnen we de resultante niet bepalen.
-
--   Het berekenen van de resultante van de schuifspanningen ten gevolge van buiging kan enkel gedaan worden voor simpele symmetrische dikwandige of dunwandige doorsneden waarbij de schuifspanningen benaderd kunnen worden met het model afgeleid in de vorige lessen.
-
-::::{grid-center}
-
-:::{grid-item}
-:columns: auto
-
-```{figure} ./instructie_data/DC_niet_1.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-:::
-
-:::{grid-item}
-:columns: auto
-
-```{figure} ./instructie_data/DC_niet_2.svg
-:source: https://github.com/Structural-Mechanics-CEG/mechanics-figures-source/tree/main/shear_force_center_2
-```
-
-:::
-::::
-
-Enkel in het geval van symmetrie is het volledige schuifspanningprofiel niet altijd nodig:
+Ons model op basis van resultantes heeft een grote beperking: We kunnen het model enkel toepassen op doorsnedes waarbij het volledige schuifspanningsprofiel bekend is, anders kunnen we de resultante niet bepalen. Gelukkig is het in het geval van symmetrie niet nodig het volledige schuifspanningprofiel te bepalen:
 
 -   Voor volledig symmetrische doorsnedes moet het dwarskrachtencentrum in het midden ligt, anders krijgen we een asymmetrisch dwarskrachtencentrum voor een symmetrische doorsnede:
 
@@ -335,7 +316,7 @@ Enkel in het geval van symmetrie is het volledige schuifspanningprofiel niet alt
     :::
     ::::
 
--   Voor doorsnedes die slechts in één richting symmetrisch zijn ligt het dwarskrachtencentrum op de symmetrieas. Voor de andere richting moet de locatie nog steeds bepaald worden met het model op basis van resultantes.
+-   Voor doorsnedes die slechts in één richting symmetrisch zijn ligt het dwarskrachtencentrum op de symmetrieas. Voor de andere richting moet de locatie nog steeds bepaald worden met het model op basis van resultantes, als dat mogelijk is.
 
     ::::{grid-center}
 
@@ -364,7 +345,7 @@ Daarnaast zijn er nog een aantal implicaties van dit model:
 
     Voor normaalspanningen geldt dat de ligging van de resultante volgt uit $z_{\rm{resultante}} = \cfrac{\int_A \sigma z \, dA}{\int_A \sigma \, dA}$ en $y_{\rm{resultante}} = \cfrac{\int_A \sigma y \, dA}{\int_A \sigma \, dA}$. Voor een uniforme spanning valt de $\sigma$ uit de integraal en kan weggestreept worden, dat geeft: $\cfrac{S_z}{A}$ en $\cfrac{S_y}{A}$.
 
-    De werklijn van de resultante van de schuifspanningen ten gevolge van een verticale dwarskracht volgt uit  $y_{\rm{resultante}} = \cfrac{\int_A \tau\left(y,z\right) y  \, dA}{\int_A \tau \left(y,z\right) \, dA}$. Omdat de spanning niet uniform verdeeld is is dat niet zomaar te versimpelen tot $\cfrac{S_y}{A}$. Daarom blijft het berekenen van het dwarskrachtencentrum altijd meer werk dan het berekenen van het normaalkrachtencentrum.
+    De werklijn van de resultante van de schuifspanningen ten gevolge van een verticale dwarskracht volgt uit  $y_{\rm{resultante}} = \cfrac{\int_A \tau\left(y,z\right) y  \, dA}{\int_A \tau \left(y,z\right) \, dA}$. Omdat de spanning niet uniform verdeeld is is dat niet zomaar te versimpelen tot iets als $\cfrac{S_y}{A}$. Daarom blijft het berekenen van het dwarskrachtencentrum altijd meer werk dan het berekenen van het normaalkrachtencentrum.
 
 -   Voor simpele dunwandige doorsnedes bestaand uit slechts twee rechte randen kan het dwarskrachtencentrum direct gevonden worden. De schuifspanningen lopen namelijk voor elke willekeurige belastingsituatie in de richting van de wanden. De werklijnen van de resultante van deze schuifspanningen lopen dus ook in de richting van de wanden, waarvan het snijpunt direct vast staat.
 
