@@ -102,6 +102,7 @@ sphinx:                                              # Options passed on to the 
       - f0a1d66a90208b3bb9e35c865722e754704b78b1
       - d658b14d8547d4cdb8aefd14656621c24d407595
       - 5115391a37215d42e6a33c80bae0dd3a8031eb12
+      - 0783610cac29061af67d5f98ec74c3c421adfd55
     myst_links_external_new_tab: true
     metadata_figure_settings:
       source:
