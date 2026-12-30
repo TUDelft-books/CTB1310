@@ -1,7 +1,7 @@
 # CTB1310 - Constructiemechanica 2
 
 ## Contributors
-- Tom van Woudenberg
+- Tom van Woudenberg - Verhoef
 
 ## Reuse content
 Feel free to reuse this content or contribute to it. Please give appropriate credit, provide a link to the license, and indicate if changes were made ([CC BY 4.0 License](https://creativecommons.org/licenses/by/4.0/))
