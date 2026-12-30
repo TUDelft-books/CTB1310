@@ -97,33 +97,6 @@ $I_{\rm{zz}} \approx $ {gap} $\rm{dm}^4$
 ```
 
 
-% solution_start
-
-::::{uitwerking}
-
-Voor de oppervlakte van de dikwandige ring geldt de volgende formule:
-
-$$
-\begin{align*}
-A &= \alpha \left( r_2^2 - r_1^2 \right) \\
-&= \pi \cdot \left(300^2 - 150^2\right) \\
-&= 67500 \pi \, \rm{mm^2}
-\end{align*}
-$$
-
-Voor het berekenen van het traagheidsmoment van de dikwandige ring geldt het volgende:
-
-$$
-\begin{align*}
-I &= \cfrac{\pi}{4} \left(r_2^4 - r_1^4 \right) \\
-&= \cfrac{\pi}{4} \left(300^4 - 150^4 \right) \\
-&\approx 59.6 \, \rm{dm^4}
-\end{align*}
-$$
-
-::::
-
-% solution_end
 
 :::::{exercise}
 
@@ -224,27 +197,6 @@ $\left| S^{\rm{a}}_z \right| =$ {gap} $\rm{dm}^3$
 
 :::::
 
-% solution_start
-
-:::{uitwerking}
-
-$$
-\begin{align*}
-S_z^{\rm{a}}&= \int\limits_{A^{\rm{a}}} z dA^{\rm{a}} \\
-&=\int_{\varphi}^{\pi-\varphi}\int_{150}^{300}
-r^2\sin\theta\,dr\,d\theta\\
-&=\left[\frac{r^3}{3}\right]_{150}^{300}
-\left[-\cos\left(\theta\right)\right]_{\varphi}^{\pi-\varphi}\\
-&=\frac{300^3-150^3}{3} \cdot \left(-\cos\left(\pi-\varphi\right)- \left( -\cos\left(\varphi\right)\right)\right)\\
-&=\frac{300^3-150^3}{3} \cdot 2 \cdot \cos\left(\varphi\right)\\
-&= 15.75 \cdot 10^6 \cdot \cos \left( \varphi \right) \, \rm{mm}^3\\
-&= 15.75 \cdot \cos \left( \varphi \right) \, \rm{dm}^3
-\end{align*}
-$$
-
-:::
-
-% solution_end
 
 
 ```{question-short-answer}
@@ -263,33 +215,6 @@ MAP[56;0.025]
 ---
 ```
 
-% solution_start
-
-::::{uitwerking}
-
-De maximale schuifspanning bevindt zich ter hoogte van het normaalkrachtcentrum in $\rm{z} = 0$ met $\varphi = 0$:
-
-$$
-S_{z}^{\rm{a}} = 15.75 \cos \left( 0 \right) = 15.75 \, \rm{dm^3}
-$$
-
-De dwarskracht is gegeven, deze is $2025 \pi \, \rm{kN}$.
-
-Uiteindelijk kunnen we dan de maximale schuifspanning bepalen:
-
-$$
-\begin{align*}
-\tau_{\rm{max}} &= \cfrac{V_{z} \cdot S_{z}^{\rm{a}}}{b \cdot I_{zz}} \\
-&= \cfrac{2025 \pi \cdot 10^3 \, \cdot 15.75 \cdot 10^6}{\left(2 \cdot 150\right) \cdot 59.6 \cdot 10^8} \\
-&= 56 \, \rm{MPa}
-\end{align*}
-$$
-
-Omdat de dwarskracht naar beneden wijst is de schuifspanning ook omlaag gericht.
-
-::::
-
-% solution_end
 
 
 ```{question-short-answer}
@@ -305,21 +230,3 @@ $\varphi =$ {gap} $\rm{rad}$
 ---
 ```
 
-% solution_start
-
-::::{uitwerking}
-
-We willen de hoek $\varphi$ vinden uit de formule van het statisch moment waarbij de schuifspanning precies gehalveerd is ten opzichte van de maximale schuifspanning. 
-
-$$
-\begin{align*}
-\frac{1}{2} \cdot \cfrac{V_{z} \cdot 15.75 \cdot 10^6}{b \cdot I_{zz}} &= \cfrac{V_{z} \cdot 15.75 \cdot 10^6 \cos \left( \varphi \right)}{b \cdot I_{zz}} \\
-\frac{1}{2} &= \cos \left( \varphi \right) \\
-\varphi &= - \frac{1}{3} \pi
-\end{align*}
-$$
-
-
-::::
-
-% solution_end

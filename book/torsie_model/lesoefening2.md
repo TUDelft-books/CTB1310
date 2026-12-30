@@ -57,15 +57,6 @@ Wat weet je over de plek van het dwarskrachtencentrum?
 ---
 ```
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
 :::::{exercise}
 
@@ -131,15 +122,6 @@ $A_z \approx$ {gap} $\rm{kN}$
 ---
 ```
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
 <!-- Converted from https://tudelft.h5p.com/content/1292807712204917507/embed; review before publishing. -->
 ```{question-short-answer}
@@ -174,15 +156,6 @@ MAP[-811;0.5]
 ---
 ```
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
 <!-- Converted from https://tudelft.h5p.com/content/1292807713455844057/embed; review before publishing. -->
 ```{question-multiple-choice}
@@ -198,15 +171,6 @@ Voor de getekende doorsnede, wat wordt de richting van de schuifspanning ten gev
 ---
 ```
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
 
 <!-- Converted from https://tudelft.h5p.com/content/1292807721415937837/embed; review before publishing. -->
 ```{question-short-answer}
@@ -225,12 +189,3 @@ MAP[12;0.5]
 ---
 ```
 
-% solution_start
-
-::::{uitwerking}
-
-...
-
-::::
-
-% solution_end
