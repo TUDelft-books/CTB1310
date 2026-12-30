@@ -94,6 +94,7 @@ sphinx:                                              # Options passed on to the 
       ioskam: Iris Oskam
       QuirijnS: Quirijn Stegers
       Jelke76: Jelke Janssen
+      Tom van Woudenberg: Tom van Woudenberg - Verhoef
     git_author_exclude:
       - 'github-actions[bot]'
       - 'Lanliss'
